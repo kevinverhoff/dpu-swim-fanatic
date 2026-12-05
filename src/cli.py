@@ -18,18 +18,20 @@ from .report import generate_markdown_report, write_dashboard_payload
 from .utils import format_time
 
 
+def _is_meet_active_window(m_cfg: dict[str, Any], today: datetime.date) -> bool:
+    """Return True if `today` falls within [start_date - 1 day, end_date + 2 days] of `m_cfg`."""
+    try:
+        start = datetime.date.fromisoformat(m_cfg["start_date"]) - datetime.timedelta(days=1)
+        end = datetime.date.fromisoformat(m_cfg["end_date"]) + datetime.timedelta(days=2)
+        return start <= today <= end
+    except Exception:
+        return False
+
+
 def is_within_active_meet_window(settings: dict[str, Any], today_str: str | None = None) -> bool:
     """Return True if today falls within [start_date - 1 day, end_date + 2 days] of any configured meet."""
     today = datetime.date.fromisoformat(today_str) if today_str else datetime.date.today()
-    for m in settings.get("meets", []):
-        try:
-            start = datetime.date.fromisoformat(m["start_date"]) - datetime.timedelta(days=1)
-            end = datetime.date.fromisoformat(m["end_date"]) + datetime.timedelta(days=2)
-            if start <= today <= end:
-                return True
-        except Exception:
-            continue
-    return False
+    return any(_is_meet_active_window(m, today) for m in settings.get("meets", []))
 
 
 def run_pipeline(
@@ -108,20 +110,31 @@ def run_pipeline(
             print(f"  -> Loading local meet data from {local_override}...")
             meet_raw = json.loads(local_override.read_text(encoding="utf-8"))
 
-        # 3. Query SwimCloud JSON API for the meet (always re-queries unless --use-cache is passed so late weekend uploads are captured)
+        # 3. Query SwimCloud JSON API for the meet (only for active-window meets or uncached meets unless --refresh-benchmarks is passed)
+        meet_active = _is_meet_active_window(m_cfg, datetime.date.today())
         if (not meet_raw or not meet_raw.get("splashes")) and sc_id and not use_cached_benchmarks:
-            print(f"  -> Querying SwimCloud JSON API for {mname} (Meet #{sc_id})...")
-            try:
-                sc_data = fetch_swimcloud_meet_for_team(
-                    settings=settings,
-                    swimcloud_meet_id=int(sc_id),
-                    meet_id=mid,
-                    meet_name=mname,
-                )
-                if sc_data.get("splashes"):
-                    meet_raw = sc_data
-            except Exception as e:
-                print(f"  [warn] SwimCloud meet fetch failed for {mname}: {e}")
+            if not meet_active and out_meet_cache.exists() and not force_benchmarks:
+                try:
+                    cached_meet = json.loads(out_meet_cache.read_text(encoding="utf-8"))
+                    if cached_meet.get("splashes"):
+                        meet_raw = cached_meet
+                        print(f"  -> Loaded cached past SwimCloud meet data for {mname} ({len(meet_raw['splashes'])} splashes)")
+                except Exception:
+                    pass
+
+            if not meet_raw or not meet_raw.get("splashes"):
+                print(f"  -> Querying SwimCloud JSON API for {mname} (Meet #{sc_id})...")
+                try:
+                    sc_data = fetch_swimcloud_meet_for_team(
+                        settings=settings,
+                        swimcloud_meet_id=int(sc_id),
+                        meet_id=mid,
+                        meet_name=mname,
+                    )
+                    if sc_data.get("splashes"):
+                        meet_raw = sc_data
+                except Exception as e:
+                    print(f"  [warn] SwimCloud meet fetch failed for {mname}: {e}")
 
         # 4. Fallback to cached meet splashes if network was unavailable or offline mode
         if (not meet_raw or not meet_raw.get("splashes")) and out_meet_cache.exists():
@@ -143,6 +156,16 @@ def run_pipeline(
                 "is_live_or_active": False,
                 "splashes": [],
             }
+
+        # Avoid overwriting a fuller cached meet with a partial rate-limited fetch
+        if out_meet_cache.exists() and meet_raw.get("splashes"):
+            try:
+                prev_cached = json.loads(out_meet_cache.read_text(encoding="utf-8"))
+                if len(prev_cached.get("splashes", [])) > len(meet_raw["splashes"]):
+                    print(f"  [warn] Keeping fuller cached data for {mname} ({len(prev_cached['splashes'])} > {len(meet_raw['splashes'])})")
+                    meet_raw = prev_cached
+            except Exception:
+                pass
 
         if meet_raw.get("splashes") or not out_meet_cache.exists():
             out_meet_cache.parent.mkdir(parents=True, exist_ok=True)
