@@ -89,6 +89,16 @@
   },
   "meets": [
     {
+      "id": "2026-wabash-vs-depauw",
+      "name": "Wabash vs. DePauw",
+      "host": "Wabash College (Crawfordsville, IN)",
+      "start_date": "2026-12-04",
+      "end_date": "2026-12-04",
+      "source_type": "swimcloud",
+      "live_url": null,
+      "swimcloud_meet_id": 415836
+    },
+    {
       "id": "2026-total-performance",
       "name": "2026 Total Performance Invitational",
       "host": "Kenyon College (Gambier, OH)",
