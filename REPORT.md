@@ -1,5 +1,5 @@
 # DePauw Swim Fanatic — Best Performances Report (2026-27)
-**Last Updated:** `Dec 04, 2026 at 10:00 PM ET`  
+**Last Updated:** `Dec 04, 2026 at 10:16 PM ET`  
 _Ordered by: 1) NCAA DIII Rank (Top 24 Individual / Top 16 Relays highlighted, shown through Top 50) · 2) NCAA B-Cut · 3) 2025-26 NCAA Qualifier Line · 4) NCAC Rank (Top 16 Individual / Top 8 Relays)_
 
 ## Kenyon College First Chance Meet
@@ -28,7 +28,7 @@ _No swims currently loaded or matching thresholds for this meet yet._
 _No swims currently loaded or matching thresholds for this meet yet._
 
 ## Wabash vs. DePauw
-- **Source**: SwimCloud API (Meet #415836) | **Swims Evaluated**: 52 | **Notable / On-Bubble**: **8** (🇺🇸 NCAA DIII Top 24/16: **0** [Top 50: **0**], 🏅 NCAA B-Cut: **0**, 🏆 NCAA Qualifier Line: **0**, 🐯 NCAC Top 16/8: **1** [Top 8 A-Final: **1**], 🔥 On the Bubble: **4**, ⭐ DePauw PB: **1**, ⚡ Season Best: **3**)
+- **Source**: SwimCloud API (Meet #415836) | **Swims Evaluated**: 58 | **Notable / On-Bubble**: **10** (🇺🇸 NCAA DIII Top 24/16: **0** [Top 50: **0**], 🏅 NCAA B-Cut: **0**, 🏆 NCAA Qualifier Line: **0**, 🐯 NCAC Top 16/8: **1** [Top 8 A-Final: **1**], 🔥 On the Bubble: **4**, ⭐ DePauw PB: **2**, ⚡ Season Best: **5**)
 
 | Gender | Swimmer / Relay | Event | Fastest Time | Round (Prelim / Finals) | Season Best | Lifetime Best (DPU) | NCAA DIII Rank | NCAA B-Cut (Delta) | NCAA Qualifier Line (Delta) | NCAC Rank | Notable Badges |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -37,8 +37,10 @@ _No swims currently loaded or matching thresholds for this meet yet._
 | Men | **Tyler Farkas** | 100 Breast | **`57.28`** | Finals | `57.20` (`+0.08s`) | `57.09` (`+0.19s`) | — | `54.98` (`+2.30s`) | `54.36` (`+2.92s`) | — | Bubble: NCAC Top 16 (+0.27s) |
 | Men | **Tyler Farkas** | 200 Breast | **`2:08.06`** | Finals | `2:07.32` (`+0.74s`) | `2:04.65` (`+3.41s`) | — | `2:00.83` (`+7.23s`) | `1:59.20` (`+8.86s`) | — | Bubble: NCAC Top 16 (+1.23s) |
 | Men | **Brady Wright** | 1000 Free | **`9:55.79`** | Finals | `9:48.41` (`+7.38s`) | `9:48.41` (`+7.38s`) | — | — | — | — | Bubble: NCAC Top 16 (+6.43s) |
+| Men | **Camden Bailey** | 100 Fly | **`53.40`** | Finals | `53.40` (**SB**) | `53.40` (**PB**) | — | `48.48` (`+4.92s`) | `48.02` (`+5.38s`) | — | ⭐ DePauw PB |
 | Men | **Camden Stutsman** | 1000 Free | **`10:24.40`** | Finals | `10:24.40` (**SB**) | `10:24.40` (**PB**) | — | — | — | — | ⭐ DePauw PB |
 | Men | **Connor Overgaard** | 50 Free | **`22.60`** | Finals | `22.60` (**SB**) | `22.45` (`+0.15s`) | — | `20.33` (`+2.27s`) | `20.05` (`+2.55s`) | — | ⚡ Season Best |
+| Men | **George Kallas** | 100 Fly | **`54.31`** | Finals | `54.31` (**SB**) | `52.18` (`+2.13s`) | — | `48.48` (`+5.83s`) | `48.02` (`+6.29s`) | — | ⚡ Season Best |
 | Men | **Will Gardy** | 100 Fly | **`57.62`** | Finals | `57.62` (**SB**) | `54.82` (`+2.80s`) | — | `48.48` (`+9.14s`) | `48.02` (`+9.60s`) | — | ⚡ Season Best |
 
 ## 2026 Total Performance Invitational
