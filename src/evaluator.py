@@ -263,6 +263,10 @@ def evaluate_meet_swims(
             primary_tier = "NCAC_TOP"
         elif is_on_bubble:
             primary_tier = "BUBBLE"
+        elif is_pb:
+            primary_tier = "PB"
+        elif is_sb:
+            primary_tier = "SB"
         else:
             primary_tier = "OTHER"
 
@@ -333,7 +337,7 @@ def evaluate_meet_swims(
             e["d3_rank"] if e["d3_rank"] is not None else 999,
             0 if e["is_ncaa_b_cut"] else 1,
             0 if e["is_nationals_invite"] else 1,
-            0 if e["is_ncac_top"] else (1 if e["is_on_bubble"] else 2),
+            0 if e["is_ncac_top"] else (1 if e["is_on_bubble"] else (2 if e["is_pb"] else (3 if e["is_sb"] else 4))),
             e["ncac_rank"] if e["ncac_rank"] is not None else 999,
             e["nationals_b_cut_delta_sec"] if e["nationals_b_cut_delta_sec"] is not None else 999.0,
             e["event_order"],

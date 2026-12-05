@@ -367,7 +367,7 @@
         <div class="control-group">
           <label for="tier-select">Performance Filter</label>
           <select id="tier-select" onchange="renderSwims()">
-            <option value="NOTABLE">All Notable &amp; Bubble Swims</option>
+            <option value="NOTABLE">All Notable, PB/SB &amp; Bubble Swims</option>
             <option value="D3_HIGHLIGHT">🌟 NCAA DIII Top 24 (Relays Top 16)</option>
             <option value="D3_TOP50">🇺🇸 NCAA DIII Top 50</option>
             <option value="NCAA_BCUT">🏅 NCAA B-Cut</option>
@@ -966,11 +966,13 @@
         ncac: baseFiltered.filter(e => e.is_ncac_top).length,
         ncac_a: baseFiltered.filter(e => e.is_ncac_a_final).length,
         bubble: baseFiltered.filter(e => e.is_on_bubble).length,
+        pb: baseFiltered.filter(e => e.is_pb).length,
+        sb: baseFiltered.filter(e => e.is_sb).length,
       };
 
       document.getElementById("kpi-container").innerHTML = `
         <div class="kpi-card ${tier === 'NOTABLE' ? 'active' : ''}" onclick="setTierFilter('NOTABLE')">
-          <div class="kpi-label">All Notable &amp; Bubble</div>
+          <div class="kpi-label">All Notable &amp; PB/SB</div>
           <div class="kpi-value">${counts.notable}</div>
           <div class="kpi-sub">of ${counts.total} evaluated swims</div>
         </div>
@@ -998,6 +1000,16 @@
           <div class="kpi-label">🔥 On The Bubble</div>
           <div class="kpi-value" style="color:#c084fc">${counts.bubble}</div>
           <div class="kpi-sub">Within 1.5% of a benchmark</div>
+        </div>
+        <div class="kpi-card ${tier === 'PB' ? 'active' : ''}" onclick="setTierFilter('PB')">
+          <div class="kpi-label">⭐ DePauw PB</div>
+          <div class="kpi-value" style="color:#fbbf24">${counts.pb}</div>
+          <div class="kpi-sub">Fastest time at DePauw</div>
+        </div>
+        <div class="kpi-card ${tier === 'SB' ? 'active' : ''}" onclick="setTierFilter('SB')">
+          <div class="kpi-label">⚡ Season Best</div>
+          <div class="kpi-value" style="color:#38bdf8">${counts.sb}</div>
+          <div class="kpi-sub">Fastest in 2026-27 season</div>
         </div>
       `;
 

@@ -44,7 +44,9 @@ def generate_markdown_report(
             f"🏅 NCAA B-Cut: **{s['ncaa_b_cut']}**, "
             f"🏆 NCAA Qualifier Line: **{s['nationals_invite']}**, "
             f"🐯 NCAC Top 16/8: **{s['ncac_top']}** [Top 8 A-Final: **{s['ncac_a_final']}**], "
-            f"🔥 On the Bubble: **{s['on_bubble']}**)"
+            f"🔥 On the Bubble: **{s['on_bubble']}**, "
+            f"⭐ DePauw PB: **{s.get('pb_count', 0)}**, "
+            f"⚡ Season Best: **{s.get('sb_count', 0)}**)"
         )
         lines.append("")
 
