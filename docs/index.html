@@ -375,6 +375,8 @@
             <option value="NCAC_TOP">🐯 NCAC Top 16 (Relays Top 8)</option>
             <option value="NCAC_A">⭐ NCAC Top 8 (A-Final / Scoring Relay)</option>
             <option value="BUBBLE">🔥 On the Bubble (Within 1.5%)</option>
+            <option value="PB">⭐ DePauw Lifetime Best (PB)</option>
+            <option value="SB">⚡ Season Best (SB)</option>
             <option value="ALL">Show Every Meet Swim</option>
           </select>
         </div>
@@ -403,6 +405,8 @@
               <th>Event</th>
               <th>Fastest Time</th>
               <th>Session (Prelim / Finals)</th>
+              <th>Season Best</th>
+              <th>Lifetime Best (DPU)</th>
               <th>NCAA DIII Rank</th>
               <th>NCAA B-Cut</th>
               <th>NCAA Qualifier Line</th>
@@ -1006,12 +1010,14 @@
         if (tier === "NCAC_TOP") return e.is_ncac_top;
         if (tier === "NCAC_A") return e.is_ncac_a_final;
         if (tier === "BUBBLE") return e.is_on_bubble;
+        if (tier === "PB") return e.is_pb;
+        if (tier === "SB") return e.is_sb;
         return true;
       });
 
       const tbody = document.getElementById("swims-tbody");
       if (!rows.length) {
-        tbody.innerHTML = `<tr><td colspan="9" class="empty-state">No swims match the current filter criteria. Try switching the Performance Filter to "Show Every Meet Swim" or selecting another meet.</td></tr>`;
+        tbody.innerHTML = `<tr><td colspan="11" class="empty-state">No swims match the current filter criteria. Try switching the Performance Filter to "Show Every Meet Swim" or selecting another meet.</td></tr>`;
         return;
       }
 
@@ -1067,6 +1073,18 @@
           `<span class="badge ${b.tone}">${b.label}</span>`
         ).join("");
 
+        const sbHtml = (e.sb_time_str && e.sb_time_str !== "—")
+          ? (e.is_sb
+              ? `<span class="rank-cell" style="color:#38bdf8">${e.sb_time_str}</span><span class="cutoff-sub"><span class="delta-neg">SB ⚡</span></span>`
+              : `<span class="rank-cell">${e.sb_time_str}</span><span class="cutoff-sub"><span class="delta-pos">${e.sb_delta_str}</span></span>`)
+          : `<span class="rank-cell">—</span>`;
+
+        const pbHtml = (e.pb_time_str && e.pb_time_str !== "—")
+          ? (e.is_pb
+              ? `<span class="rank-cell" style="color:#fbbf24">${e.pb_time_str}</span><span class="cutoff-sub"><span class="delta-neg">PB ⭐</span></span>`
+              : `<span class="rank-cell">${e.pb_time_str}</span><span class="cutoff-sub"><span class="delta-pos">${e.pb_delta_str}</span></span>`)
+          : `<span class="rank-cell">—</span>`;
+
         const rowClass = e.is_d3_highlight ? ` class="row-d3-highlight"` : "";
 
         return `
@@ -1083,6 +1101,8 @@
               <span class="round-pill${prelimFastFlag}">${roundLabel}</span>
               ${splitsHtml}
             </td>
+            <td>${sbHtml}</td>
+            <td>${pbHtml}</td>
             <td>${d3RankHtml}</td>
             <td>${bCutHtml}</td>
             <td>${natHtml}</td>

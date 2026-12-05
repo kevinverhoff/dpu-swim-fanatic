@@ -19,7 +19,7 @@ HEADERS = {
 def fetch_swimcloud_top_times(
     event_code: str,
     gender: str,
-    season_id: int,
+    season_id: Optional[int] = None,
     region: Optional[str] = None,
     team_id: Optional[int] = None,
     dont_group: bool = False,
@@ -31,9 +31,10 @@ def fetch_swimcloud_top_times(
         params: dict[str, Any] = {
             "event": event_code,
             "gender": gender,
-            "season_id": season_id,
             "page": page,
         }
+        if season_id is not None:
+            params["season_id"] = season_id
         if region:
             params["region"] = region
         if team_id:
@@ -231,3 +232,96 @@ def load_or_refresh_benchmarks(
         cache_path.parent.mkdir(parents=True, exist_ok=True)
         cache_path.write_text(json.dumps(benchmarks, indent=2), encoding="utf-8")
     return benchmarks
+
+
+def _extract_swimmer_bests(raw_results: list[dict[str, Any]]) -> dict[str, dict[str, Any]]:
+    """Extract fastest time per swimmer (keyed by lowercase display_name) from grouped SwimCloud results."""
+    bests: dict[str, dict[str, Any]] = {}
+    for item in raw_results:
+        sec = parse_time(item.get("eventtime"))
+        if sec is None:
+            continue
+        swimmer_obj = item.get("swimmer") or {}
+        name = (swimmer_obj.get("display_name") or item.get("display_name") or "").strip()
+        if not name:
+            continue
+        key = name.lower()
+        if key not in bests or sec < bests[key]["time_sec"]:
+            bests[key] = {
+                "name": name,
+                "time_sec": sec,
+                "time_str": format_time(sec),
+                "date": item.get("dateofswim") or "",
+                "meet_id": item.get("meet_id"),
+                "meet_name": item.get("name") or item.get("meet_name") or "",
+            }
+    return bests
+
+
+def load_or_refresh_team_bests(
+    settings: dict[str, Any],
+    cache_path: Path,
+    force_refresh: bool = False,
+    max_age_hours: float = 6.0,
+) -> dict[str, Any]:
+    """Fetch and cache DePauw's Season Bests (current season) and Lifetime Bests (all-time DePauw)."""
+    if not force_refresh and cache_path.exists():
+        try:
+            cached = json.loads(cache_path.read_text(encoding="utf-8"))
+            age_hours = (time.time() - cached.get("fetched_at", 0)) / 3600.0
+            if age_hours <= max_age_hours and cached.get("pb") and cached.get("sb"):
+                return cached
+        except Exception:
+            pass
+
+    team_id = int(settings["team"]["swimcloud_team_id"])
+    season_id = int(settings["seasons"]["swimcloud_season_id"])
+
+    team_bests: dict[str, Any] = {
+        "fetched_at": time.time(),
+        "season": settings["seasons"]["current_season"],
+        "pb": {"F": {}, "M": {}},
+        "sb": {"F": {}, "M": {}},
+    }
+
+    populated = 0
+    for gender in ("F", "M"):
+        for ev in settings["events"]:
+            if ev.get("is_relay"):
+                continue
+            ev_id = ev["id"]
+            ev_code = ev["swimcloud_code"]
+
+            try:
+                pb_raw = fetch_swimcloud_top_times(
+                    ev_code, gender, season_id=None, team_id=team_id, max_pages=3
+                )
+            except Exception as e:
+                print(f"[warn] Team PB fetch failed for {gender} {ev_id}: {e}")
+                pb_raw = []
+
+            try:
+                sb_raw = fetch_swimcloud_top_times(
+                    ev_code, gender, season_id=season_id, team_id=team_id, max_pages=1
+                )
+            except Exception as e:
+                print(f"[warn] Team SB fetch failed for {gender} {ev_id}: {e}")
+                sb_raw = []
+
+            pb_map = _extract_swimmer_bests(pb_raw)
+            sb_map = _extract_swimmer_bests(sb_raw)
+            if pb_map or sb_map:
+                populated += 1
+            team_bests["pb"][gender][ev_id] = pb_map
+            team_bests["sb"][gender][ev_id] = sb_map
+
+    if populated == 0 and cache_path.exists():
+        try:
+            return json.loads(cache_path.read_text(encoding="utf-8"))
+        except Exception:
+            pass
+
+    if populated > 0:
+        cache_path.parent.mkdir(parents=True, exist_ok=True)
+        cache_path.write_text(json.dumps(team_bests, indent=2), encoding="utf-8")
+    return team_bests

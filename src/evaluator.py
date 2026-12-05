@@ -38,6 +38,7 @@ def evaluate_meet_swims(
     meet_data: dict[str, Any],
     benchmarks: dict[str, Any],
     settings: dict[str, Any],
+    team_bests: Optional[dict[str, Any]] = None,
 ) -> dict[str, Any]:
     """Group meet splashes by (gender, event_id, swimmer_name), pick fastest swim,
     record prelim/finals history, and classify against NCAA D3 rank, NCAA B-Cut,
@@ -218,6 +219,41 @@ def evaluate_meet_swims(
             for bt in bubble_targets:
                 badges.append({"id": "bubble", "label": f"Bubble: {bt}", "tone": "purple"})
 
+        # Season Best (SB) & DePauw Lifetime Best (PB)
+        pb_time_sec = None
+        pb_time_str = "—"
+        pb_delta_sec = None
+        pb_delta_str = "—"
+        is_pb = False
+
+        sb_time_sec = None
+        sb_time_str = "—"
+        sb_delta_sec = None
+        sb_delta_str = "—"
+        is_sb = False
+
+        if not is_relay and team_bests:
+            sw_key = swimmer_name.lower()
+            pb_rec = team_bests.get("pb", {}).get(gender, {}).get(event_id, {}).get(sw_key)
+            sb_rec = team_bests.get("sb", {}).get(gender, {}).get(event_id, {}).get(sw_key)
+            if pb_rec:
+                pb_time_sec = pb_rec["time_sec"]
+                pb_time_str = pb_rec["time_str"]
+                is_pb = best_sec <= pb_time_sec + 1e-6
+                pb_delta_sec = round(best_sec - pb_time_sec, 2)
+                pb_delta_str = "PB" if is_pb else format_delta(best_sec, pb_time_sec)
+            if sb_rec:
+                sb_time_sec = sb_rec["time_sec"]
+                sb_time_str = sb_rec["time_str"]
+                is_sb = best_sec <= sb_time_sec + 1e-6
+                sb_delta_sec = round(best_sec - sb_time_sec, 2)
+                sb_delta_str = "SB" if is_sb else format_delta(best_sec, sb_time_sec)
+
+        if is_pb:
+            badges.append({"id": "pb", "label": "⭐ DePauw PB", "tone": "gold"})
+        elif is_sb:
+            badges.append({"id": "sb", "label": "⚡ Season Best", "tone": "blue"})
+
         # Primary tier classification
         if is_d3_highlight or is_ncaa_b_cut or is_nationals_invite:
             primary_tier = "D3_HIGHLIGHT"
@@ -270,6 +306,16 @@ def evaluate_meet_swims(
             "is_ncac_top": is_ncac_top,
             "is_ncac_a_final": is_ncac_a_final,
             "is_on_bubble": is_on_bubble,
+            "pb_time_sec": pb_time_sec,
+            "pb_time_str": pb_time_str,
+            "pb_delta_sec": pb_delta_sec,
+            "pb_delta_str": pb_delta_str,
+            "is_pb": is_pb,
+            "sb_time_sec": sb_time_sec,
+            "sb_time_str": sb_time_str,
+            "sb_delta_sec": sb_delta_sec,
+            "sb_delta_str": sb_delta_str,
+            "is_sb": is_sb,
             "is_notable": primary_tier != "OTHER",
             "primary_tier": primary_tier,
             "badges": badges,
@@ -306,6 +352,8 @@ def evaluate_meet_swims(
         "ncac_top": sum(1 for e in evaluated_entries if e["is_ncac_top"]),
         "ncac_a_final": sum(1 for e in evaluated_entries if e["is_ncac_a_final"]),
         "on_bubble": sum(1 for e in evaluated_entries if e["is_on_bubble"]),
+        "pb_count": sum(1 for e in evaluated_entries if e["is_pb"]),
+        "sb_count": sum(1 for e in evaluated_entries if e["is_sb"]),
     }
 
     return {

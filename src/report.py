@@ -55,10 +55,10 @@ def generate_markdown_report(
             continue
 
         lines.append(
-            "| Gender | Swimmer / Relay | Event | Fastest Time | Round (Prelim / Finals) | NCAA DIII Rank | NCAA B-Cut (Delta) | NCAA Qualifier Line (Delta) | NCAC Rank | Notable Badges |"
+            "| Gender | Swimmer / Relay | Event | Fastest Time | Round (Prelim / Finals) | Season Best | Lifetime Best (DPU) | NCAA DIII Rank | NCAA B-Cut (Delta) | NCAA Qualifier Line (Delta) | NCAC Rank | Notable Badges |"
         )
         lines.append(
-            "| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |"
+            "| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |"
         )
 
         for e in notable:
@@ -86,13 +86,24 @@ def generate_markdown_report(
             )
             ncac_col = f"**#{e['ncac_rank']}**" if e["ncac_rank"] else "—"
 
+            sb_col = (
+                f"`{e['sb_time_str']}` (**SB**)"
+                if e.get("is_sb") and e.get("sb_time_str", "—") != "—"
+                else (f"`{e['sb_time_str']}` (`{e['sb_delta_str']}`)" if e.get("sb_time_str", "—") != "—" else "—")
+            )
+            pb_col = (
+                f"`{e['pb_time_str']}` (**PB**)"
+                if e.get("is_pb") and e.get("pb_time_str", "—") != "—"
+                else (f"`{e['pb_time_str']}` (`{e['pb_delta_str']}`)" if e.get("pb_time_str", "—") != "—" else "—")
+            )
+
             badge_str = " · ".join(b["label"] for b in e["badges"])
             swimmer_disp = e["swimmer_name"]
             if e["year"]:
                 swimmer_disp += f" ({e['year']})"
 
             lines.append(
-                f"| {e['gender_label']} | **{swimmer_disp}** | {e['event_label']} | **`{e['best_time_str']}`** | {rounds_detail} | {d3_col} | {b_cut_col} | {nat_col} | {ncac_col} | {badge_str} |"
+                f"| {e['gender_label']} | **{swimmer_disp}** | {e['event_label']} | **`{e['best_time_str']}`** | {rounds_detail} | {sb_col} | {pb_col} | {d3_col} | {b_cut_col} | {nat_col} | {ncac_col} | {badge_str} |"
             )
 
         lines.append("")

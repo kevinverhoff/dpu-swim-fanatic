@@ -10,11 +10,12 @@ import sys
 from pathlib import Path
 from typing import Any
 
-from .benchmarks import load_or_refresh_benchmarks
+from .benchmarks import load_or_refresh_benchmarks, load_or_refresh_team_bests
 from .meets import fetch_hytek_realtime_meet, fetch_swimcloud_meet_for_team
 from .evaluator import evaluate_meet_swims
 from .selection import run_ncaa_selection_simulation
 from .report import generate_markdown_report, write_dashboard_payload
+from .utils import format_time
 
 
 def is_within_active_meet_window(settings: dict[str, Any], today_str: str | None = None) -> bool:
@@ -53,7 +54,15 @@ def run_pipeline(
         force_refresh=force_benchmarks and not use_cached_benchmarks,
         max_age_hours=9999.0 if use_cached_benchmarks else 0.25,
     )
+    team_bests_path = repo_root / "data" / "cache" / "team_bests.json"
+    team_bests = load_or_refresh_team_bests(
+        settings=settings,
+        cache_path=team_bests_path,
+        force_refresh=force_benchmarks and not use_cached_benchmarks,
+        max_age_hours=9999.0 if use_cached_benchmarks else 6.0,
+    )
 
+    raw_meets: list[dict[str, Any]] = []
     evaluated_meets: list[dict[str, Any]] = []
     team_codes = settings["team"]["hytek_codes"]
 
@@ -139,14 +148,40 @@ def run_pipeline(
             out_meet_cache.parent.mkdir(parents=True, exist_ok=True)
             out_meet_cache.write_text(json.dumps(meet_raw, indent=2), encoding="utf-8")
 
-        evaluated = evaluate_meet_swims(meet_raw, benchmarks, settings)
+        raw_meets.append(meet_raw)
+
+    # Merge any faster individual swims from this season's fetched meets into team_bests (covers live Hy-Tek meets not yet on SwimCloud)
+    for m_raw in raw_meets:
+        for sp in m_raw.get("splashes", []):
+            if sp.get("is_relay"):
+                continue
+            g = sp["gender"]
+            eid = sp["event_id"]
+            name = sp["swimmer_name"]
+            sec = sp["time_sec"]
+            sw_key = name.lower()
+            for bucket in ("sb", "pb"):
+                ev_map = team_bests.setdefault(bucket, {}).setdefault(g, {}).setdefault(eid, {})
+                if sw_key not in ev_map or sec < ev_map[sw_key]["time_sec"]:
+                    ev_map[sw_key] = {
+                        "name": name,
+                        "time_sec": sec,
+                        "time_str": format_time(sec),
+                        "date": sp.get("date") or "",
+                        "meet_id": m_raw["meet_id"],
+                        "meet_name": m_raw["meet_name"],
+                    }
+
+    for meet_raw in raw_meets:
+        mname = meet_raw["meet_name"]
+        evaluated = evaluate_meet_swims(meet_raw, benchmarks, settings, team_bests=team_bests)
         evaluated_meets.append(evaluated)
         s = evaluated["summary"]
         print(
             f"     {mname}: {s['total_swims']} unique swimmer/event entries -> "
             f"{s['notable_swims']} notable (D3 Top 24/16: {s['d3_highlight']} [Top 50: {s['d3_top50']}], "
             f"NCAA B-Cut: {s['ncaa_b_cut']}, Qualifier Line: {s['nationals_invite']}, "
-            f"NCAC Top 16/8: {s['ncac_top']}, Bubble: {s['on_bubble']})"
+            f"NCAC Top 16/8: {s['ncac_top']}, Bubble: {s['on_bubble']}, PB: {s['pb_count']}, SB: {s['sb_count']})"
         )
 
     print("[3/4] Running NCAA DIII Championship Selection Simulation ('If Selection Were Today')...")

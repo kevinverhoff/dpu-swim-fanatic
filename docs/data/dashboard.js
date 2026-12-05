@@ -1,6 +1,6 @@
 window.DPU_SWIM_DATA = {
-  "generated_at": "2026-12-05T02:02:13Z",
-  "generated_at_et": "Dec 04, 2026 at 09:02 PM ET",
+  "generated_at": "2026-12-05T02:10:55Z",
+  "generated_at_et": "Dec 04, 2026 at 09:10 PM ET",
   "team": {
     "name": "DePauw University",
     "short_name": "DePauw",
@@ -30,8 +30,8 @@ window.DPU_SWIM_DATA = {
   "benchmarks": {
     "season": "2026-27",
     "swimcloud_season_id": 30,
-    "fetched_epoch": 1796435320,
-    "fetched_iso": "2026-12-05T01:48:40Z",
+    "fetched_epoch": 1796436539,
+    "fetched_iso": "2026-12-05T02:08:59Z",
     "events": {
       "F": {
         "50_FREE": {
@@ -59199,7 +59199,9 @@ window.DPU_SWIM_DATA = {
         "nationals_invite": 0,
         "ncac_top": 1,
         "ncac_a_final": 1,
-        "on_bubble": 4
+        "on_bubble": 4,
+        "pb_count": 1,
+        "sb_count": 3
       },
       "entries": [
         {
@@ -59240,6 +59242,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": true,
           "is_on_bubble": false,
+          "pb_time_sec": null,
+          "pb_time_str": "\u2014",
+          "pb_delta_sec": null,
+          "pb_delta_str": "\u2014",
+          "is_pb": false,
+          "sb_time_sec": null,
+          "sb_time_str": "\u2014",
+          "sb_delta_sec": null,
+          "sb_delta_str": "\u2014",
+          "is_sb": false,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -59288,6 +59300,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": true,
+          "pb_time_sec": 50.27,
+          "pb_time_str": "50.27",
+          "pb_delta_sec": 1.12,
+          "pb_delta_str": "+1.12s",
+          "is_pb": false,
+          "sb_time_sec": 50.27,
+          "sb_time_str": "50.27",
+          "sb_delta_sec": 1.12,
+          "sb_delta_str": "+1.12s",
+          "is_sb": false,
           "is_notable": true,
           "primary_tier": "BUBBLE",
           "badges": [
@@ -59336,6 +59358,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": true,
+          "pb_time_sec": 57.09,
+          "pb_time_str": "57.09",
+          "pb_delta_sec": 0.19,
+          "pb_delta_str": "+0.19s",
+          "is_pb": false,
+          "sb_time_sec": 57.2,
+          "sb_time_str": "57.20",
+          "sb_delta_sec": 0.08,
+          "sb_delta_str": "+0.08s",
+          "is_sb": false,
           "is_notable": true,
           "primary_tier": "BUBBLE",
           "badges": [
@@ -59384,6 +59416,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": true,
+          "pb_time_sec": 124.65,
+          "pb_time_str": "2:04.65",
+          "pb_delta_sec": 3.41,
+          "pb_delta_str": "+3.41s",
+          "is_pb": false,
+          "sb_time_sec": 127.32,
+          "sb_time_str": "2:07.32",
+          "sb_delta_sec": 0.74,
+          "sb_delta_str": "+0.74s",
+          "is_sb": false,
           "is_notable": true,
           "primary_tier": "BUBBLE",
           "badges": [
@@ -59432,6 +59474,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": true,
+          "pb_time_sec": 588.41,
+          "pb_time_str": "9:48.41",
+          "pb_delta_sec": 7.38,
+          "pb_delta_str": "+7.38s",
+          "is_pb": false,
+          "sb_time_sec": 588.41,
+          "sb_time_str": "9:48.41",
+          "sb_delta_sec": 7.38,
+          "sb_delta_str": "+7.38s",
+          "is_sb": false,
           "is_notable": true,
           "primary_tier": "BUBBLE",
           "badges": [
@@ -59480,6 +59532,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 21.25,
+          "pb_time_str": "21.25",
+          "pb_delta_sec": 0.5,
+          "pb_delta_str": "+0.50s",
+          "is_pb": false,
+          "sb_time_sec": 21.3,
+          "sb_time_str": "21.30",
+          "sb_delta_sec": 0.45,
+          "sb_delta_str": "+0.45s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -59522,6 +59584,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 21.41,
+          "pb_time_str": "21.41",
+          "pb_delta_sec": 0.47,
+          "pb_delta_str": "+0.47s",
+          "is_pb": false,
+          "sb_time_sec": 21.44,
+          "sb_time_str": "21.44",
+          "sb_delta_sec": 0.44,
+          "sb_delta_str": "+0.44s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -59564,6 +59636,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 46.38,
+          "pb_time_str": "46.38",
+          "pb_delta_sec": 0.3,
+          "pb_delta_str": "+0.30s",
+          "is_pb": false,
+          "sb_time_sec": 46.38,
+          "sb_time_str": "46.38",
+          "sb_delta_sec": 0.3,
+          "sb_delta_str": "+0.30s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -59606,9 +59688,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 22.45,
+          "pb_time_str": "22.45",
+          "pb_delta_sec": 0.15,
+          "pb_delta_str": "+0.15s",
+          "is_pb": false,
+          "sb_time_sec": 22.6,
+          "sb_time_str": "22.60",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-wabash-vs-depauw",
@@ -59648,6 +59746,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 22.05,
+          "pb_time_str": "22.05",
+          "pb_delta_sec": 0.55,
+          "pb_delta_str": "+0.55s",
+          "is_pb": false,
+          "sb_time_sec": 22.16,
+          "sb_time_str": "22.16",
+          "sb_delta_sec": 0.44,
+          "sb_delta_str": "+0.44s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -59690,6 +59798,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 22.32,
+          "pb_time_str": "22.32",
+          "pb_delta_sec": 0.53,
+          "pb_delta_str": "+0.53s",
+          "is_pb": false,
+          "sb_time_sec": 22.69,
+          "sb_time_str": "22.69",
+          "sb_delta_sec": 0.16,
+          "sb_delta_str": "+0.16s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -59732,6 +59850,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 47.19,
+          "pb_time_str": "47.19",
+          "pb_delta_sec": 0.3,
+          "pb_delta_str": "+0.30s",
+          "is_pb": false,
+          "sb_time_sec": 47.19,
+          "sb_time_str": "47.19",
+          "sb_delta_sec": 0.3,
+          "sb_delta_str": "+0.30s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -59774,6 +59902,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 22.52,
+          "pb_time_str": "22.52",
+          "pb_delta_sec": 0.72,
+          "pb_delta_str": "+0.72s",
+          "is_pb": false,
+          "sb_time_sec": 22.65,
+          "sb_time_str": "22.65",
+          "sb_delta_sec": 0.59,
+          "sb_delta_str": "+0.59s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -59816,6 +59954,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 47.43,
+          "pb_time_str": "47.43",
+          "pb_delta_sec": 0.8,
+          "pb_delta_str": "+0.80s",
+          "is_pb": false,
+          "sb_time_sec": 47.43,
+          "sb_time_str": "47.43",
+          "sb_delta_sec": 0.8,
+          "sb_delta_str": "+0.80s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -59858,6 +60006,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 46.07,
+          "pb_time_str": "46.07",
+          "pb_delta_sec": 2.27,
+          "pb_delta_str": "+2.27s",
+          "is_pb": false,
+          "sb_time_sec": 46.18,
+          "sb_time_str": "46.18",
+          "sb_delta_sec": 2.16,
+          "sb_delta_str": "+2.16s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -59900,6 +60058,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 47.17,
+          "pb_time_str": "47.17",
+          "pb_delta_sec": 1.87,
+          "pb_delta_str": "+1.87s",
+          "is_pb": false,
+          "sb_time_sec": 47.54,
+          "sb_time_str": "47.54",
+          "sb_delta_sec": 1.5,
+          "sb_delta_str": "+1.50s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -59942,6 +60110,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 57.25,
+          "pb_time_str": "57.25",
+          "pb_delta_sec": 2.19,
+          "pb_delta_str": "+2.19s",
+          "is_pb": false,
+          "sb_time_sec": 57.25,
+          "sb_time_str": "57.25",
+          "sb_delta_sec": 2.19,
+          "sb_delta_str": "+2.19s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -59984,6 +60162,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 51.41,
+          "pb_time_str": "51.41",
+          "pb_delta_sec": 2.86,
+          "pb_delta_str": "+2.86s",
+          "is_pb": false,
+          "sb_time_sec": 51.41,
+          "sb_time_str": "51.41",
+          "sb_delta_sec": 2.86,
+          "sb_delta_str": "+2.86s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -60026,6 +60214,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 101.53,
+          "pb_time_str": "1:41.53",
+          "pb_delta_sec": 3.23,
+          "pb_delta_str": "+3.23s",
+          "is_pb": false,
+          "sb_time_sec": 101.53,
+          "sb_time_str": "1:41.53",
+          "sb_delta_sec": 3.23,
+          "sb_delta_str": "+3.23s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -60068,6 +60266,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 102.01,
+          "pb_time_str": "1:42.01",
+          "pb_delta_sec": 2.76,
+          "pb_delta_str": "+2.76s",
+          "is_pb": false,
+          "sb_time_sec": 102.01,
+          "sb_time_str": "1:42.01",
+          "sb_delta_sec": 2.76,
+          "sb_delta_str": "+2.76s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -60110,6 +60318,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 58.64,
+          "pb_time_str": "58.64",
+          "pb_delta_sec": 2.24,
+          "pb_delta_str": "+2.24s",
+          "is_pb": false,
+          "sb_time_sec": 59.61,
+          "sb_time_str": "59.61",
+          "sb_delta_sec": 1.27,
+          "sb_delta_str": "+1.27s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -60152,6 +60370,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 54.31,
+          "pb_time_str": "54.31",
+          "pb_delta_sec": 1.08,
+          "pb_delta_str": "+1.08s",
+          "is_pb": false,
+          "sb_time_sec": 54.8,
+          "sb_time_str": "54.80",
+          "sb_delta_sec": 0.59,
+          "sb_delta_str": "+0.59s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -60194,6 +60422,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 55.86,
+          "pb_time_str": "55.86",
+          "pb_delta_sec": 0.29,
+          "pb_delta_str": "+0.29s",
+          "is_pb": false,
+          "sb_time_sec": 55.86,
+          "sb_time_str": "55.86",
+          "sb_delta_sec": 0.29,
+          "sb_delta_str": "+0.29s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -60236,6 +60474,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 59.75,
+          "pb_time_str": "59.75",
+          "pb_delta_sec": 3.18,
+          "pb_delta_str": "+3.18s",
+          "is_pb": false,
+          "sb_time_sec": 62.02,
+          "sb_time_str": "1:02.02",
+          "sb_delta_sec": 0.91,
+          "sb_delta_str": "+0.91s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -60278,6 +60526,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 53.75,
+          "pb_time_str": "53.75",
+          "pb_delta_sec": 3.71,
+          "pb_delta_str": "+3.71s",
+          "is_pb": false,
+          "sb_time_sec": 54.6,
+          "sb_time_str": "54.60",
+          "sb_delta_sec": 2.86,
+          "sb_delta_str": "+2.86s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -60320,6 +60578,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 55.37,
+          "pb_time_str": "55.37",
+          "pb_delta_sec": 1.96,
+          "pb_delta_str": "+1.96s",
+          "is_pb": false,
+          "sb_time_sec": 56.9,
+          "sb_time_str": "56.90",
+          "sb_delta_sec": 0.43,
+          "sb_delta_str": "+0.43s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -60362,9 +60630,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 54.82,
+          "pb_time_str": "54.82",
+          "pb_delta_sec": 2.8,
+          "pb_delta_str": "+2.80s",
+          "is_pb": false,
+          "sb_time_sec": 57.62,
+          "sb_time_str": "57.62",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-wabash-vs-depauw",
@@ -60404,6 +60688,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 105.39,
+          "pb_time_str": "1:45.39",
+          "pb_delta_sec": 3.34,
+          "pb_delta_str": "+3.34s",
+          "is_pb": false,
+          "sb_time_sec": 105.39,
+          "sb_time_str": "1:45.39",
+          "sb_delta_sec": 3.34,
+          "sb_delta_str": "+3.34s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -60446,6 +60740,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 57.41,
+          "pb_time_str": "57.41",
+          "pb_delta_sec": 1.6,
+          "pb_delta_str": "+1.60s",
+          "is_pb": false,
+          "sb_time_sec": 58.63,
+          "sb_time_str": "58.63",
+          "sb_delta_sec": 0.38,
+          "sb_delta_str": "+0.38s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -60488,6 +60792,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 113.01,
+          "pb_time_str": "1:53.01",
+          "pb_delta_sec": 5.59,
+          "pb_delta_str": "+5.59s",
+          "is_pb": false,
+          "sb_time_sec": 113.01,
+          "sb_time_str": "1:53.01",
+          "sb_delta_sec": 5.59,
+          "sb_delta_str": "+5.59s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -60530,6 +60844,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 125.19,
+          "pb_time_str": "2:05.19",
+          "pb_delta_sec": 6.08,
+          "pb_delta_str": "+6.08s",
+          "is_pb": false,
+          "sb_time_sec": 125.19,
+          "sb_time_str": "2:05.19",
+          "sb_delta_sec": 6.08,
+          "sb_delta_str": "+6.08s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -60572,6 +60896,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 64.3,
+          "pb_time_str": "1:04.30",
+          "pb_delta_sec": 1.41,
+          "pb_delta_str": "+1.41s",
+          "is_pb": false,
+          "sb_time_sec": 64.98,
+          "sb_time_str": "1:04.98",
+          "sb_delta_sec": 0.73,
+          "sb_delta_str": "+0.73s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -60614,6 +60948,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 115.87,
+          "pb_time_str": "1:55.87",
+          "pb_delta_sec": 4.46,
+          "pb_delta_str": "+4.46s",
+          "is_pb": false,
+          "sb_time_sec": 117.13,
+          "sb_time_str": "1:57.13",
+          "sb_delta_sec": 3.2,
+          "sb_delta_str": "+3.20s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -60656,6 +61000,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 115.35,
+          "pb_time_str": "1:55.35",
+          "pb_delta_sec": 4.8,
+          "pb_delta_str": "+4.80s",
+          "is_pb": false,
+          "sb_time_sec": 115.35,
+          "sb_time_str": "1:55.35",
+          "sb_delta_sec": 4.8,
+          "sb_delta_str": "+4.80s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -60698,6 +61052,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 105.15,
+          "pb_time_str": "1:45.15",
+          "pb_delta_sec": 6.04,
+          "pb_delta_str": "+6.04s",
+          "is_pb": false,
+          "sb_time_sec": 109.06,
+          "sb_time_str": "1:49.06",
+          "sb_delta_sec": 2.13,
+          "sb_delta_str": "+2.13s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -60740,6 +61104,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 115.09,
+          "pb_time_str": "1:55.09",
+          "pb_delta_sec": 7.24,
+          "pb_delta_str": "+7.24s",
+          "is_pb": false,
+          "sb_time_sec": 119.12,
+          "sb_time_str": "1:59.12",
+          "sb_delta_sec": 3.21,
+          "sb_delta_str": "+3.21s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -60782,6 +61156,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 118.54,
+          "pb_time_str": "1:58.54",
+          "pb_delta_sec": 4.85,
+          "pb_delta_str": "+4.85s",
+          "is_pb": false,
+          "sb_time_sec": 118.54,
+          "sb_time_str": "1:58.54",
+          "sb_delta_sec": 4.85,
+          "sb_delta_str": "+4.85s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -60824,6 +61208,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 120.05,
+          "pb_time_str": "2:00.05",
+          "pb_delta_sec": 3.41,
+          "pb_delta_str": "+3.41s",
+          "is_pb": false,
+          "sb_time_sec": 122.17,
+          "sb_time_str": "2:02.17",
+          "sb_delta_sec": 1.29,
+          "sb_delta_str": "+1.29s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -60866,6 +61260,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 126.29,
+          "pb_time_str": "2:06.29",
+          "pb_delta_sec": 9.6,
+          "pb_delta_str": "+9.60s",
+          "is_pb": false,
+          "sb_time_sec": 126.97,
+          "sb_time_str": "2:06.97",
+          "sb_delta_sec": 8.92,
+          "sb_delta_str": "+8.92s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -60908,6 +61312,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 129.31,
+          "pb_time_str": "2:09.31",
+          "pb_delta_sec": 7.06,
+          "pb_delta_str": "+7.06s",
+          "is_pb": false,
+          "sb_time_sec": 131.32,
+          "sb_time_str": "2:11.32",
+          "sb_delta_sec": 5.05,
+          "sb_delta_str": "+5.05s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -60950,6 +61364,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 116.95,
+          "pb_time_str": "1:56.95",
+          "pb_delta_sec": 8.61,
+          "pb_delta_str": "+8.61s",
+          "is_pb": false,
+          "sb_time_sec": 122.93,
+          "sb_time_str": "2:02.93",
+          "sb_delta_sec": 2.63,
+          "sb_delta_str": "+2.63s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -60992,6 +61416,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 108.25,
+          "pb_time_str": "1:48.25",
+          "pb_delta_sec": 7.55,
+          "pb_delta_str": "+7.55s",
+          "is_pb": false,
+          "sb_time_sec": 108.25,
+          "sb_time_str": "1:48.25",
+          "sb_delta_sec": 7.55,
+          "sb_delta_str": "+7.55s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -61034,6 +61468,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 118.05,
+          "pb_time_str": "1:58.05",
+          "pb_delta_sec": 7.38,
+          "pb_delta_str": "+7.38s",
+          "is_pb": false,
+          "sb_time_sec": 120.54,
+          "sb_time_str": "2:00.54",
+          "sb_delta_sec": 4.89,
+          "sb_delta_str": "+4.89s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -61076,6 +61520,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 123.82,
+          "pb_time_str": "2:03.82",
+          "pb_delta_sec": 2.6,
+          "pb_delta_str": "+2.60s",
+          "is_pb": false,
+          "sb_time_sec": 123.82,
+          "sb_time_str": "2:03.82",
+          "sb_delta_sec": 2.6,
+          "sb_delta_str": "+2.60s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -61118,6 +61572,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 281.26,
+          "pb_time_str": "4:41.26",
+          "pb_delta_sec": 9.48,
+          "pb_delta_str": "+9.48s",
+          "is_pb": false,
+          "sb_time_sec": 281.26,
+          "sb_time_str": "4:41.26",
+          "sb_delta_sec": 9.48,
+          "sb_delta_str": "+9.48s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -61160,6 +61624,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 277.81,
+          "pb_time_str": "4:37.81",
+          "pb_delta_sec": 13.92,
+          "pb_delta_str": "+13.92s",
+          "is_pb": false,
+          "sb_time_sec": 277.81,
+          "sb_time_str": "4:37.81",
+          "sb_delta_sec": 13.92,
+          "sb_delta_str": "+13.92s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -61202,6 +61676,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 138.19,
+          "pb_time_str": "2:18.19",
+          "pb_delta_sec": 7.9,
+          "pb_delta_str": "+7.90s",
+          "is_pb": false,
+          "sb_time_sec": 139.12,
+          "sb_time_str": "2:19.12",
+          "sb_delta_sec": 6.97,
+          "sb_delta_str": "+6.97s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -61244,6 +61728,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 285.55,
+          "pb_time_str": "4:45.55",
+          "pb_delta_sec": 14.23,
+          "pb_delta_str": "+14.23s",
+          "is_pb": false,
+          "sb_time_sec": 296.11,
+          "sb_time_str": "4:56.11",
+          "sb_delta_sec": 3.67,
+          "sb_delta_str": "+3.67s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -61286,6 +61780,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 298.51,
+          "pb_time_str": "4:58.51",
+          "pb_delta_sec": 18.44,
+          "pb_delta_str": "+18.44s",
+          "is_pb": false,
+          "sb_time_sec": 298.51,
+          "sb_time_str": "4:58.51",
+          "sb_delta_sec": 18.44,
+          "sb_delta_str": "+18.44s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -61328,6 +61832,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 582.86,
+          "pb_time_str": "9:42.86",
+          "pb_delta_sec": 16.99,
+          "pb_delta_str": "+16.99s",
+          "is_pb": false,
+          "sb_time_sec": 595.51,
+          "sb_time_str": "9:55.51",
+          "sb_delta_sec": 4.34,
+          "sb_delta_str": "+4.34s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -61370,9 +61884,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 624.4,
+          "pb_time_str": "10:24.40",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 624.4,
+          "sb_time_str": "10:24.40",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-wabash-vs-depauw",
@@ -61412,6 +61942,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 629.76,
+          "pb_time_str": "10:29.76",
+          "pb_delta_sec": 23.92,
+          "pb_delta_str": "+23.92s",
+          "is_pb": false,
+          "sb_time_sec": 636.66,
+          "sb_time_str": "10:36.66",
+          "sb_delta_sec": 17.02,
+          "sb_delta_str": "+17.02s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -61434,7 +61974,9 @@ window.DPU_SWIM_DATA = {
         "nationals_invite": 2,
         "ncac_top": 43,
         "ncac_a_final": 21,
-        "on_bubble": 28
+        "on_bubble": 28,
+        "pb_count": 60,
+        "sb_count": 83
       },
       "entries": [
         {
@@ -61475,6 +62017,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": true,
           "is_on_bubble": false,
+          "pb_time_sec": 1016.34,
+          "pb_time_str": "16:56.34",
+          "pb_delta_sec": 15.2,
+          "pb_delta_str": "+15.20s",
+          "is_pb": false,
+          "sb_time_sec": 1031.54,
+          "sb_time_str": "17:11.54",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "D3_HIGHLIGHT",
           "badges": [
@@ -61497,6 +62049,11 @@ window.DPU_SWIM_DATA = {
               "id": "ncac_top",
               "label": "NCAC #2 (Top 8)",
               "tone": "tiger"
+            },
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
             }
           ]
         },
@@ -61538,6 +62095,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": true,
           "is_on_bubble": false,
+          "pb_time_sec": 110.69,
+          "pb_time_str": "1:50.69",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 110.69,
+          "sb_time_str": "1:50.69",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "D3_HIGHLIGHT",
           "badges": [
@@ -61560,6 +62127,11 @@ window.DPU_SWIM_DATA = {
               "id": "ncac_top",
               "label": "NCAC #2 (Top 8)",
               "tone": "tiger"
+            },
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
             }
           ]
         },
@@ -61601,6 +62173,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": true,
           "is_on_bubble": false,
+          "pb_time_sec": 1053.06,
+          "pb_time_str": "17:33.06",
+          "pb_delta_sec": 4.98,
+          "pb_delta_str": "+4.98s",
+          "is_pb": false,
+          "sb_time_sec": 1058.04,
+          "sb_time_str": "17:38.04",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "D3_HIGHLIGHT",
           "badges": [
@@ -61613,6 +62195,11 @@ window.DPU_SWIM_DATA = {
               "id": "ncac_top",
               "label": "NCAC #5 (Top 8)",
               "tone": "tiger"
+            },
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
             }
           ]
         },
@@ -61659,6 +62246,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": true,
           "is_on_bubble": true,
+          "pb_time_sec": null,
+          "pb_time_str": "\u2014",
+          "pb_delta_sec": null,
+          "pb_delta_str": "\u2014",
+          "is_pb": false,
+          "sb_time_sec": null,
+          "sb_time_str": "\u2014",
+          "sb_delta_sec": null,
+          "sb_delta_str": "\u2014",
+          "is_sb": false,
           "is_notable": true,
           "primary_tier": "D3_TOP50",
           "badges": [
@@ -61722,6 +62319,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": true,
           "is_on_bubble": true,
+          "pb_time_sec": null,
+          "pb_time_str": "\u2014",
+          "pb_delta_sec": null,
+          "pb_delta_str": "\u2014",
+          "is_pb": false,
+          "sb_time_sec": null,
+          "sb_time_str": "\u2014",
+          "sb_delta_sec": null,
+          "sb_delta_str": "\u2014",
+          "is_sb": false,
           "is_notable": true,
           "primary_tier": "D3_TOP50",
           "badges": [
@@ -61785,6 +62392,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": true,
           "is_on_bubble": true,
+          "pb_time_sec": null,
+          "pb_time_str": "\u2014",
+          "pb_delta_sec": null,
+          "pb_delta_str": "\u2014",
+          "is_pb": false,
+          "sb_time_sec": null,
+          "sb_time_str": "\u2014",
+          "sb_delta_sec": null,
+          "sb_delta_str": "\u2014",
+          "is_sb": false,
           "is_notable": true,
           "primary_tier": "D3_TOP50",
           "badges": [
@@ -61848,6 +62465,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": true,
           "is_on_bubble": true,
+          "pb_time_sec": null,
+          "pb_time_str": "\u2014",
+          "pb_delta_sec": null,
+          "pb_delta_str": "\u2014",
+          "is_pb": false,
+          "sb_time_sec": null,
+          "sb_time_str": "\u2014",
+          "sb_delta_sec": null,
+          "sb_delta_str": "\u2014",
+          "is_sb": false,
           "is_notable": true,
           "primary_tier": "D3_TOP50",
           "badges": [
@@ -61906,6 +62533,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": true,
           "is_on_bubble": true,
+          "pb_time_sec": 56.19,
+          "pb_time_str": "56.19",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 56.19,
+          "sb_time_str": "56.19",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "D3_TOP50",
           "badges": [
@@ -61933,6 +62570,11 @@ window.DPU_SWIM_DATA = {
               "id": "bubble",
               "label": "Bubble: NCAA Qualifier Line (+0.36s)",
               "tone": "purple"
+            },
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
             }
           ]
         },
@@ -61974,6 +62616,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": true,
           "is_on_bubble": true,
+          "pb_time_sec": 293.02,
+          "pb_time_str": "4:53.02",
+          "pb_delta_sec": 10.53,
+          "pb_delta_str": "+10.53s",
+          "is_pb": false,
+          "sb_time_sec": 303.55,
+          "sb_time_str": "5:03.55",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "D3_TOP50",
           "badges": [
@@ -62001,6 +62653,11 @@ window.DPU_SWIM_DATA = {
               "id": "bubble",
               "label": "Bubble: NCAA Qualifier Line (+3.80s)",
               "tone": "purple"
+            },
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
             }
           ]
         },
@@ -62042,6 +62699,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": true,
           "is_on_bubble": true,
+          "pb_time_sec": 126.61,
+          "pb_time_str": "2:06.61",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 126.61,
+          "sb_time_str": "2:06.61",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "D3_TOP50",
           "badges": [
@@ -62059,6 +62726,11 @@ window.DPU_SWIM_DATA = {
               "id": "bubble",
               "label": "Bubble: DIII Top 24 (+0.78s)",
               "tone": "purple"
+            },
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
             }
           ]
         },
@@ -62105,6 +62777,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": true,
           "is_on_bubble": true,
+          "pb_time_sec": null,
+          "pb_time_str": "\u2014",
+          "pb_delta_sec": null,
+          "pb_delta_str": "\u2014",
+          "is_pb": false,
+          "sb_time_sec": null,
+          "sb_time_str": "\u2014",
+          "sb_delta_sec": null,
+          "sb_delta_str": "\u2014",
+          "is_sb": false,
           "is_notable": true,
           "primary_tier": "D3_TOP50",
           "badges": [
@@ -62168,6 +62850,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": true,
           "is_on_bubble": false,
+          "pb_time_sec": null,
+          "pb_time_str": "\u2014",
+          "pb_delta_sec": null,
+          "pb_delta_str": "\u2014",
+          "is_pb": false,
+          "sb_time_sec": null,
+          "sb_time_str": "\u2014",
+          "sb_delta_sec": null,
+          "sb_delta_str": "\u2014",
+          "is_sb": false,
           "is_notable": true,
           "primary_tier": "D3_TOP50",
           "badges": [
@@ -62226,6 +62918,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": true,
           "is_on_bubble": false,
+          "pb_time_sec": null,
+          "pb_time_str": "\u2014",
+          "pb_delta_sec": null,
+          "pb_delta_str": "\u2014",
+          "is_pb": false,
+          "sb_time_sec": null,
+          "sb_time_str": "\u2014",
+          "sb_delta_sec": null,
+          "sb_delta_str": "\u2014",
+          "is_sb": false,
           "is_notable": true,
           "primary_tier": "D3_TOP50",
           "badges": [
@@ -62284,6 +62986,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": true,
           "is_on_bubble": false,
+          "pb_time_sec": null,
+          "pb_time_str": "\u2014",
+          "pb_delta_sec": null,
+          "pb_delta_str": "\u2014",
+          "is_pb": false,
+          "sb_time_sec": null,
+          "sb_time_str": "\u2014",
+          "sb_delta_sec": null,
+          "sb_delta_str": "\u2014",
+          "is_sb": false,
           "is_notable": true,
           "primary_tier": "D3_TOP50",
           "badges": [
@@ -62342,6 +63054,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": true,
           "is_on_bubble": false,
+          "pb_time_sec": null,
+          "pb_time_str": "\u2014",
+          "pb_delta_sec": null,
+          "pb_delta_str": "\u2014",
+          "is_pb": false,
+          "sb_time_sec": null,
+          "sb_time_str": "\u2014",
+          "sb_delta_sec": null,
+          "sb_delta_str": "\u2014",
+          "is_sb": false,
           "is_notable": true,
           "primary_tier": "D3_TOP50",
           "badges": [
@@ -62395,6 +63117,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": true,
           "is_on_bubble": true,
+          "pb_time_sec": 125.36,
+          "pb_time_str": "2:05.36",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 125.36,
+          "sb_time_str": "2:05.36",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "D3_TOP50",
           "badges": [
@@ -62412,6 +63144,11 @@ window.DPU_SWIM_DATA = {
               "id": "bubble",
               "label": "Bubble: DIII Top 24 (+1.36s)",
               "tone": "purple"
+            },
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
             }
           ]
         },
@@ -62458,6 +63195,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": true,
           "is_on_bubble": false,
+          "pb_time_sec": null,
+          "pb_time_str": "\u2014",
+          "pb_delta_sec": null,
+          "pb_delta_str": "\u2014",
+          "is_pb": false,
+          "sb_time_sec": null,
+          "sb_time_str": "\u2014",
+          "sb_delta_sec": null,
+          "sb_delta_str": "\u2014",
+          "is_sb": false,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -62506,6 +63253,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": true,
           "is_on_bubble": false,
+          "pb_time_sec": 150.01,
+          "pb_time_str": "2:30.01",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 150.01,
+          "sb_time_str": "2:30.01",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -62513,6 +63270,11 @@ window.DPU_SWIM_DATA = {
               "id": "ncac_top",
               "label": "NCAC #7 (Top 8)",
               "tone": "tiger"
+            },
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
             }
           ]
         },
@@ -62554,6 +63316,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": true,
           "is_on_bubble": false,
+          "pb_time_sec": 58.27,
+          "pb_time_str": "58.27",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 58.27,
+          "sb_time_str": "58.27",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -62561,6 +63333,11 @@ window.DPU_SWIM_DATA = {
               "id": "ncac_top",
               "label": "NCAC #8 (Top 8)",
               "tone": "tiger"
+            },
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
             }
           ]
         },
@@ -62602,6 +63379,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": true,
           "is_on_bubble": false,
+          "pb_time_sec": 278.16,
+          "pb_time_str": "4:38.16",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 278.16,
+          "sb_time_str": "4:38.16",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -62609,6 +63396,11 @@ window.DPU_SWIM_DATA = {
               "id": "ncac_top",
               "label": "NCAC #8 (Top 8)",
               "tone": "tiger"
+            },
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
             }
           ]
         },
@@ -62650,6 +63442,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": true,
           "is_on_bubble": false,
+          "pb_time_sec": 152.26,
+          "pb_time_str": "2:32.26",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 152.26,
+          "sb_time_str": "2:32.26",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -62657,6 +63459,11 @@ window.DPU_SWIM_DATA = {
               "id": "ncac_top",
               "label": "NCAC #8 (Top 8)",
               "tone": "tiger"
+            },
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
             }
           ]
         },
@@ -62698,6 +63505,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": false,
           "is_on_bubble": true,
+          "pb_time_sec": 49.55,
+          "pb_time_str": "49.55",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 49.55,
+          "sb_time_str": "49.55",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -62710,6 +63527,11 @@ window.DPU_SWIM_DATA = {
               "id": "bubble",
               "label": "Bubble: DIII Top 24 (+0.67s)",
               "tone": "purple"
+            },
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
             }
           ]
         },
@@ -62751,6 +63573,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 52.38,
+          "pb_time_str": "52.38",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 52.38,
+          "sb_time_str": "52.38",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -62758,6 +63590,11 @@ window.DPU_SWIM_DATA = {
               "id": "ncac_top",
               "label": "NCAC #9 (Top 16)",
               "tone": "green"
+            },
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
             }
           ]
         },
@@ -62799,6 +63636,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 67.26,
+          "pb_time_str": "1:07.26",
+          "pb_delta_sec": 0.02,
+          "pb_delta_str": "+0.02s",
+          "is_pb": false,
+          "sb_time_sec": 67.28,
+          "sb_time_str": "1:07.28",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -62806,6 +63653,11 @@ window.DPU_SWIM_DATA = {
               "id": "ncac_top",
               "label": "NCAC #9 (Top 16)",
               "tone": "green"
+            },
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
             }
           ]
         },
@@ -62847,6 +63699,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 113.06,
+          "pb_time_str": "1:53.06",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 113.06,
+          "sb_time_str": "1:53.06",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -62854,6 +63716,11 @@ window.DPU_SWIM_DATA = {
               "id": "ncac_top",
               "label": "NCAC #9 (Top 16)",
               "tone": "green"
+            },
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
             }
           ]
         },
@@ -62895,6 +63762,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 24.05,
+          "pb_time_str": "24.05",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 24.05,
+          "sb_time_str": "24.05",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -62902,6 +63779,11 @@ window.DPU_SWIM_DATA = {
               "id": "ncac_top",
               "label": "NCAC #10 (Top 16)",
               "tone": "green"
+            },
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
             }
           ]
         },
@@ -62943,6 +63825,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 50.27,
+          "pb_time_str": "50.27",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 50.27,
+          "sb_time_str": "50.27",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -62950,6 +63842,11 @@ window.DPU_SWIM_DATA = {
               "id": "ncac_top",
               "label": "NCAC #12 (Top 16)",
               "tone": "green"
+            },
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
             }
           ]
         },
@@ -62991,6 +63888,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 113.01,
+          "pb_time_str": "1:53.01",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 113.01,
+          "sb_time_str": "1:53.01",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -62998,6 +63905,11 @@ window.DPU_SWIM_DATA = {
               "id": "ncac_top",
               "label": "NCAC #12 (Top 16)",
               "tone": "green"
+            },
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
             }
           ]
         },
@@ -63039,6 +63951,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 130.26,
+          "pb_time_str": "2:10.26",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 130.26,
+          "sb_time_str": "2:10.26",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -63046,6 +63968,11 @@ window.DPU_SWIM_DATA = {
               "id": "ncac_top",
               "label": "NCAC #12 (Top 16)",
               "tone": "green"
+            },
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
             }
           ]
         },
@@ -63087,6 +64014,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 127.95,
+          "pb_time_str": "2:07.95",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 127.95,
+          "sb_time_str": "2:07.95",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -63094,6 +64031,11 @@ window.DPU_SWIM_DATA = {
               "id": "ncac_top",
               "label": "NCAC #12 (Top 16)",
               "tone": "green"
+            },
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
             }
           ]
         },
@@ -63135,6 +64077,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 285.47,
+          "pb_time_str": "4:45.47",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 285.47,
+          "sb_time_str": "4:45.47",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -63142,6 +64094,11 @@ window.DPU_SWIM_DATA = {
               "id": "ncac_top",
               "label": "NCAC #12 (Top 16)",
               "tone": "green"
+            },
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
             }
           ]
         },
@@ -63183,6 +64140,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 125.19,
+          "pb_time_str": "2:05.19",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 125.19,
+          "sb_time_str": "2:05.19",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -63190,6 +64157,11 @@ window.DPU_SWIM_DATA = {
               "id": "ncac_top",
               "label": "NCAC #13 (Top 16)",
               "tone": "green"
+            },
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
             }
           ]
         },
@@ -63231,6 +64203,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 131.08,
+          "pb_time_str": "2:11.08",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 131.08,
+          "sb_time_str": "2:11.08",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -63238,6 +64220,11 @@ window.DPU_SWIM_DATA = {
               "id": "ncac_top",
               "label": "NCAC #13 (Top 16)",
               "tone": "green"
+            },
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
             }
           ]
         },
@@ -63279,6 +64266,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 308.28,
+          "pb_time_str": "5:08.28",
+          "pb_delta_sec": 5.79,
+          "pb_delta_str": "+5.79s",
+          "is_pb": false,
+          "sb_time_sec": 314.07,
+          "sb_time_str": "5:14.07",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -63286,6 +64283,11 @@ window.DPU_SWIM_DATA = {
               "id": "ncac_top",
               "label": "NCAC #13 (Top 16)",
               "tone": "green"
+            },
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
             }
           ]
         },
@@ -63327,6 +64329,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 283.5,
+          "pb_time_str": "4:43.50",
+          "pb_delta_sec": 2.08,
+          "pb_delta_str": "+2.08s",
+          "is_pb": false,
+          "sb_time_sec": 285.58,
+          "sb_time_str": "4:45.58",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -63334,6 +64346,11 @@ window.DPU_SWIM_DATA = {
               "id": "ncac_top",
               "label": "NCAC #13 (Top 16)",
               "tone": "green"
+            },
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
             }
           ]
         },
@@ -63375,6 +64392,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 68.14,
+          "pb_time_str": "1:08.14",
+          "pb_delta_sec": 0.89,
+          "pb_delta_str": "+0.89s",
+          "is_pb": false,
+          "sb_time_sec": 69.03,
+          "sb_time_str": "1:09.03",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -63382,6 +64409,11 @@ window.DPU_SWIM_DATA = {
               "id": "ncac_top",
               "label": "NCAC #14 (Top 16)",
               "tone": "green"
+            },
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
             }
           ]
         },
@@ -63423,6 +64455,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 132.25,
+          "pb_time_str": "2:12.25",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 132.25,
+          "sb_time_str": "2:12.25",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -63430,6 +64472,11 @@ window.DPU_SWIM_DATA = {
               "id": "ncac_top",
               "label": "NCAC #14 (Top 16)",
               "tone": "green"
+            },
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
             }
           ]
         },
@@ -63471,6 +64518,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 315.56,
+          "pb_time_str": "5:15.56",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 315.56,
+          "sb_time_str": "5:15.56",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -63478,6 +64535,11 @@ window.DPU_SWIM_DATA = {
               "id": "ncac_top",
               "label": "NCAC #14 (Top 16)",
               "tone": "green"
+            },
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
             }
           ]
         },
@@ -63519,6 +64581,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 59.31,
+          "pb_time_str": "59.31",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 59.31,
+          "sb_time_str": "59.31",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -63526,6 +64598,11 @@ window.DPU_SWIM_DATA = {
               "id": "ncac_top",
               "label": "NCAC #15 (Top 16)",
               "tone": "green"
+            },
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
             }
           ]
         },
@@ -63567,6 +64644,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 112.79,
+          "pb_time_str": "1:52.79",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 112.79,
+          "sb_time_str": "1:52.79",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -63574,6 +64661,11 @@ window.DPU_SWIM_DATA = {
               "id": "ncac_top",
               "label": "NCAC #15 (Top 16)",
               "tone": "green"
+            },
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
             }
           ]
         },
@@ -63615,6 +64707,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 249.32,
+          "pb_time_str": "4:09.32",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 249.32,
+          "sb_time_str": "4:09.32",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -63622,6 +64724,11 @@ window.DPU_SWIM_DATA = {
               "id": "ncac_top",
               "label": "NCAC #15 (Top 16)",
               "tone": "green"
+            },
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
             }
           ]
         },
@@ -63663,6 +64770,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 51.2,
+          "pb_time_str": "51.20",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 51.2,
+          "sb_time_str": "51.20",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -63670,6 +64787,11 @@ window.DPU_SWIM_DATA = {
               "id": "ncac_top",
               "label": "NCAC #16 (Top 16)",
               "tone": "green"
+            },
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
             }
           ]
         },
@@ -63711,6 +64833,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 115.97,
+          "pb_time_str": "1:55.97",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 115.97,
+          "sb_time_str": "1:55.97",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -63718,6 +64850,11 @@ window.DPU_SWIM_DATA = {
               "id": "ncac_top",
               "label": "NCAC #16 (Top 16)",
               "tone": "green"
+            },
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
             }
           ]
         },
@@ -63759,6 +64896,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": true,
+          "pb_time_sec": 20.85,
+          "pb_time_str": "20.85",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 20.85,
+          "sb_time_str": "20.85",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "BUBBLE",
           "badges": [
@@ -63766,6 +64913,11 @@ window.DPU_SWIM_DATA = {
               "id": "bubble",
               "label": "Bubble: NCAC Top 16 (+0.13s)",
               "tone": "purple"
+            },
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
             }
           ]
         },
@@ -63807,6 +64959,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": true,
+          "pb_time_sec": 46.07,
+          "pb_time_str": "46.07",
+          "pb_delta_sec": 0.11,
+          "pb_delta_str": "+0.11s",
+          "is_pb": false,
+          "sb_time_sec": 46.18,
+          "sb_time_str": "46.18",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "BUBBLE",
           "badges": [
@@ -63814,6 +64976,11 @@ window.DPU_SWIM_DATA = {
               "id": "bubble",
               "label": "Bubble: NCAC Top 16 (+0.60s)",
               "tone": "purple"
+            },
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
             }
           ]
         },
@@ -63855,6 +65022,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": true,
+          "pb_time_sec": 51.41,
+          "pb_time_str": "51.41",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 51.41,
+          "sb_time_str": "51.41",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "BUBBLE",
           "badges": [
@@ -63862,6 +65039,11 @@ window.DPU_SWIM_DATA = {
               "id": "bubble",
               "label": "Bubble: NCAC Top 16 (+0.21s)",
               "tone": "purple"
+            },
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
             }
           ]
         },
@@ -63903,6 +65085,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": true,
+          "pb_time_sec": 57.09,
+          "pb_time_str": "57.09",
+          "pb_delta_sec": 0.11,
+          "pb_delta_str": "+0.11s",
+          "is_pb": false,
+          "sb_time_sec": 57.2,
+          "sb_time_str": "57.20",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "BUBBLE",
           "badges": [
@@ -63910,6 +65102,11 @@ window.DPU_SWIM_DATA = {
               "id": "bubble",
               "label": "Bubble: NCAC Top 16 (+0.19s)",
               "tone": "purple"
+            },
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
             }
           ]
         },
@@ -63951,6 +65148,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": true,
+          "pb_time_sec": 57.25,
+          "pb_time_str": "57.25",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 57.25,
+          "sb_time_str": "57.25",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "BUBBLE",
           "badges": [
@@ -63958,6 +65165,11 @@ window.DPU_SWIM_DATA = {
               "id": "bubble",
               "label": "Bubble: NCAC Top 16 (+0.24s)",
               "tone": "purple"
+            },
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
             }
           ]
         },
@@ -63999,6 +65211,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": true,
+          "pb_time_sec": 114.29,
+          "pb_time_str": "1:54.29",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 114.29,
+          "sb_time_str": "1:54.29",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "BUBBLE",
           "badges": [
@@ -64006,6 +65228,11 @@ window.DPU_SWIM_DATA = {
               "id": "bubble",
               "label": "Bubble: NCAC Top 16 (+1.20s)",
               "tone": "purple"
+            },
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
             }
           ]
         },
@@ -64047,6 +65274,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": true,
+          "pb_time_sec": 60.49,
+          "pb_time_str": "1:00.49",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 60.49,
+          "sb_time_str": "1:00.49",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "BUBBLE",
           "badges": [
@@ -64054,6 +65291,11 @@ window.DPU_SWIM_DATA = {
               "id": "bubble",
               "label": "Bubble: NCAC Top 16 (+0.75s)",
               "tone": "purple"
+            },
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
             }
           ]
         },
@@ -64095,6 +65337,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": true,
+          "pb_time_sec": 126.29,
+          "pb_time_str": "2:06.29",
+          "pb_delta_sec": 0.68,
+          "pb_delta_str": "+0.68s",
+          "is_pb": false,
+          "sb_time_sec": 126.97,
+          "sb_time_str": "2:06.97",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "BUBBLE",
           "badges": [
@@ -64102,6 +65354,11 @@ window.DPU_SWIM_DATA = {
               "id": "bubble",
               "label": "Bubble: NCAC Top 16 (+0.14s)",
               "tone": "purple"
+            },
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
             }
           ]
         },
@@ -64143,6 +65400,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": true,
+          "pb_time_sec": 124.65,
+          "pb_time_str": "2:04.65",
+          "pb_delta_sec": 2.67,
+          "pb_delta_str": "+2.67s",
+          "is_pb": false,
+          "sb_time_sec": 127.32,
+          "sb_time_str": "2:07.32",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "BUBBLE",
           "badges": [
@@ -64150,6 +65417,11 @@ window.DPU_SWIM_DATA = {
               "id": "bubble",
               "label": "Bubble: NCAC Top 16 (+0.49s)",
               "tone": "purple"
+            },
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
             }
           ]
         },
@@ -64191,6 +65463,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": true,
+          "pb_time_sec": 277.81,
+          "pb_time_str": "4:37.81",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 277.81,
+          "sb_time_str": "4:37.81",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "BUBBLE",
           "badges": [
@@ -64198,6 +65480,11 @@ window.DPU_SWIM_DATA = {
               "id": "bubble",
               "label": "Bubble: NCAC Top 16 (+1.73s)",
               "tone": "purple"
+            },
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
             }
           ]
         },
@@ -64239,6 +65526,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": true,
+          "pb_time_sec": 115.35,
+          "pb_time_str": "1:55.35",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 115.35,
+          "sb_time_str": "1:55.35",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "BUBBLE",
           "badges": [
@@ -64246,6 +65543,11 @@ window.DPU_SWIM_DATA = {
               "id": "bubble",
               "label": "Bubble: NCAC Top 16 (+1.27s)",
               "tone": "purple"
+            },
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
             }
           ]
         },
@@ -64287,6 +65589,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": true,
+          "pb_time_sec": 115.87,
+          "pb_time_str": "1:55.87",
+          "pb_delta_sec": 1.26,
+          "pb_delta_str": "+1.26s",
+          "is_pb": false,
+          "sb_time_sec": 117.13,
+          "sb_time_str": "1:57.13",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "BUBBLE",
           "badges": [
@@ -64294,6 +65606,11 @@ window.DPU_SWIM_DATA = {
               "id": "bubble",
               "label": "Bubble: NCAC Top 16 (+1.16s)",
               "tone": "purple"
+            },
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
             }
           ]
         },
@@ -64335,6 +65652,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": true,
+          "pb_time_sec": 133.38,
+          "pb_time_str": "2:13.38",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 133.38,
+          "sb_time_str": "2:13.38",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "BUBBLE",
           "badges": [
@@ -64342,6 +65669,11 @@ window.DPU_SWIM_DATA = {
               "id": "bubble",
               "label": "Bubble: NCAC Top 16 (+0.55s)",
               "tone": "purple"
+            },
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
             }
           ]
         },
@@ -64383,6 +65715,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": true,
+          "pb_time_sec": 132.85,
+          "pb_time_str": "2:12.85",
+          "pb_delta_sec": 1.05,
+          "pb_delta_str": "+1.05s",
+          "is_pb": false,
+          "sb_time_sec": 133.9,
+          "sb_time_str": "2:13.90",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "BUBBLE",
           "badges": [
@@ -64390,6 +65732,11 @@ window.DPU_SWIM_DATA = {
               "id": "bubble",
               "label": "Bubble: NCAC Top 16 (+1.07s)",
               "tone": "purple"
+            },
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
             }
           ]
         },
@@ -64431,6 +65778,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": true,
+          "pb_time_sec": 250.11,
+          "pb_time_str": "4:10.11",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 250.11,
+          "sb_time_str": "4:10.11",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "BUBBLE",
           "badges": [
@@ -64438,6 +65795,11 @@ window.DPU_SWIM_DATA = {
               "id": "bubble",
               "label": "Bubble: NCAC Top 16 (+0.11s)",
               "tone": "purple"
+            },
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
             }
           ]
         },
@@ -64479,6 +65841,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": true,
+          "pb_time_sec": 249.48,
+          "pb_time_str": "4:09.48",
+          "pb_delta_sec": 2.7,
+          "pb_delta_str": "+2.70s",
+          "is_pb": false,
+          "sb_time_sec": 252.18,
+          "sb_time_str": "4:12.18",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "BUBBLE",
           "badges": [
@@ -64486,6 +65858,11 @@ window.DPU_SWIM_DATA = {
               "id": "bubble",
               "label": "Bubble: NCAC Top 16 (+2.18s)",
               "tone": "purple"
+            },
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
             }
           ]
         },
@@ -64527,6 +65904,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": true,
+          "pb_time_sec": 290.48,
+          "pb_time_str": "4:50.48",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 290.48,
+          "sb_time_str": "4:50.48",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "BUBBLE",
           "badges": [
@@ -64534,6 +65921,11 @@ window.DPU_SWIM_DATA = {
               "id": "bubble",
               "label": "Bubble: NCAC Top 16 (+1.44s)",
               "tone": "purple"
+            },
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
             }
           ]
         },
@@ -64575,6 +65967,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": true,
+          "pb_time_sec": 981.98,
+          "pb_time_str": "16:21.98",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 981.98,
+          "sb_time_str": "16:21.98",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "BUBBLE",
           "badges": [
@@ -64582,6 +65984,11 @@ window.DPU_SWIM_DATA = {
               "id": "bubble",
               "label": "Bubble: NCAC Top 16 (+10.43s)",
               "tone": "purple"
+            },
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
             }
           ]
         },
@@ -64623,9 +66030,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 21.25,
+          "pb_time_str": "21.25",
+          "pb_delta_sec": 0.05,
+          "pb_delta_str": "+0.05s",
+          "is_pb": false,
+          "sb_time_sec": 21.3,
+          "sb_time_str": "21.30",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-total-performance",
@@ -64665,9 +66088,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 21.09,
+          "pb_time_str": "21.09",
+          "pb_delta_sec": 0.34,
+          "pb_delta_str": "+0.34s",
+          "is_pb": false,
+          "sb_time_sec": 21.43,
+          "sb_time_str": "21.43",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-total-performance",
@@ -64707,6 +66146,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 23.77,
+          "pb_time_str": "23.77",
+          "pb_delta_sec": 1.01,
+          "pb_delta_str": "+1.01s",
+          "is_pb": false,
+          "sb_time_sec": 24.53,
+          "sb_time_str": "24.53",
+          "sb_delta_sec": 0.25,
+          "sb_delta_str": "+0.25s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -64749,9 +66198,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 21.66,
+          "pb_time_str": "21.66",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 21.66,
+          "sb_time_str": "21.66",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-total-performance",
@@ -64791,9 +66256,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 21.69,
+          "pb_time_str": "21.69",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 21.69,
+          "sb_time_str": "21.69",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-total-performance",
@@ -64833,6 +66314,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 21.72,
+          "pb_time_str": "21.72",
+          "pb_delta_sec": 0.02,
+          "pb_delta_str": "+0.02s",
+          "is_pb": false,
+          "sb_time_sec": 21.72,
+          "sb_time_str": "21.72",
+          "sb_delta_sec": 0.02,
+          "sb_delta_str": "+0.02s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -64875,9 +66366,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 21.75,
+          "pb_time_str": "21.75",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 21.75,
+          "sb_time_str": "21.75",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-total-performance",
@@ -64917,9 +66424,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 25.14,
+          "pb_time_str": "25.14",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 25.14,
+          "sb_time_str": "25.14",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-total-performance",
@@ -64959,9 +66482,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 25.28,
+          "pb_time_str": "25.28",
+          "pb_delta_sec": 0.03,
+          "pb_delta_str": "+0.03s",
+          "is_pb": false,
+          "sb_time_sec": 25.31,
+          "sb_time_str": "25.31",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-total-performance",
@@ -65001,6 +66540,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 24.72,
+          "pb_time_str": "24.72",
+          "pb_delta_sec": 0.81,
+          "pb_delta_str": "+0.81s",
+          "is_pb": false,
+          "sb_time_sec": 25.08,
+          "sb_time_str": "25.08",
+          "sb_delta_sec": 0.45,
+          "sb_delta_str": "+0.45s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -65043,9 +66592,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 25.62,
+          "pb_time_str": "25.62",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 25.62,
+          "sb_time_str": "25.62",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-total-performance",
@@ -65085,9 +66650,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 47.19,
+          "pb_time_str": "47.19",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 47.19,
+          "sb_time_str": "47.19",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-total-performance",
@@ -65127,9 +66708,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 47.21,
+          "pb_time_str": "47.21",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 47.21,
+          "sb_time_str": "47.21",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-total-performance",
@@ -65169,9 +66766,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 25.98,
+          "pb_time_str": "25.98",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 25.98,
+          "sb_time_str": "25.98",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-total-performance",
@@ -65211,9 +66824,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 47.43,
+          "pb_time_str": "47.43",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 47.43,
+          "sb_time_str": "47.43",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-total-performance",
@@ -65253,9 +66882,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 26.29,
+          "pb_time_str": "26.29",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 26.29,
+          "sb_time_str": "26.29",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-total-performance",
@@ -65295,9 +66940,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 102.01,
+          "pb_time_str": "1:42.01",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 102.01,
+          "sb_time_str": "1:42.01",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-total-performance",
@@ -65337,6 +66998,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 53.65,
+          "pb_time_str": "53.65",
+          "pb_delta_sec": 1.2,
+          "pb_delta_str": "+1.20s",
+          "is_pb": false,
+          "sb_time_sec": 54.32,
+          "sb_time_str": "54.32",
+          "sb_delta_sec": 0.53,
+          "sb_delta_str": "+0.53s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -65379,9 +67050,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 52.89,
+          "pb_time_str": "52.89",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 52.89,
+          "sb_time_str": "52.89",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-total-performance",
@@ -65421,9 +67108,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 52.92,
+          "pb_time_str": "52.92",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 52.92,
+          "sb_time_str": "52.92",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-total-performance",
@@ -65463,9 +67166,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 52.34,
+          "pb_time_str": "52.34",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 52.34,
+          "sb_time_str": "52.34",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-total-performance",
@@ -65505,9 +67224,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 102.91,
+          "pb_time_str": "1:42.91",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 102.91,
+          "sb_time_str": "1:42.91",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-total-performance",
@@ -65547,9 +67282,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 55.22,
+          "pb_time_str": "55.22",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 55.22,
+          "sb_time_str": "55.22",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-total-performance",
@@ -65589,9 +67340,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 53.34,
+          "pb_time_str": "53.34",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 53.34,
+          "sb_time_str": "53.34",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-total-performance",
@@ -65631,6 +67398,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 53.67,
+          "pb_time_str": "53.67",
+          "pb_delta_sec": 1.77,
+          "pb_delta_str": "+1.77s",
+          "is_pb": false,
+          "sb_time_sec": 54.71,
+          "sb_time_str": "54.71",
+          "sb_delta_sec": 0.73,
+          "sb_delta_str": "+0.73s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -65673,9 +67450,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 104.21,
+          "pb_time_str": "1:44.21",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 104.21,
+          "sb_time_str": "1:44.21",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-total-performance",
@@ -65715,9 +67508,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 105.39,
+          "pb_time_str": "1:45.39",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 105.39,
+          "sb_time_str": "1:45.39",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-total-performance",
@@ -65757,6 +67566,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 118.4,
+          "pb_time_str": "1:58.40",
+          "pb_delta_sec": 0.01,
+          "pb_delta_str": "+0.01s",
+          "is_pb": false,
+          "sb_time_sec": 118.4,
+          "sb_time_str": "1:58.40",
+          "sb_delta_sec": 0.01,
+          "sb_delta_str": "+0.01s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -65799,9 +67618,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 117.68,
+          "pb_time_str": "1:57.68",
+          "pb_delta_sec": 1.51,
+          "pb_delta_str": "+1.51s",
+          "is_pb": false,
+          "sb_time_sec": 119.19,
+          "sb_time_str": "1:59.19",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-total-performance",
@@ -65841,9 +67676,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 115.3,
+          "pb_time_str": "1:55.30",
+          "pb_delta_sec": 2.3,
+          "pb_delta_str": "+2.30s",
+          "is_pb": false,
+          "sb_time_sec": 117.6,
+          "sb_time_str": "1:57.60",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-total-performance",
@@ -65883,9 +67734,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 119.07,
+          "pb_time_str": "1:59.07",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 119.07,
+          "sb_time_str": "1:59.07",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-total-performance",
@@ -65925,9 +67792,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 117.45,
+          "pb_time_str": "1:57.45",
+          "pb_delta_sec": 2.37,
+          "pb_delta_str": "+2.37s",
+          "is_pb": false,
+          "sb_time_sec": 119.82,
+          "sb_time_str": "1:59.82",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-total-performance",
@@ -65967,9 +67850,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 281.26,
+          "pb_time_str": "4:41.26",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 281.26,
+          "sb_time_str": "4:41.26",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-total-performance",
@@ -66009,6 +67908,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 135.06,
+          "pb_time_str": "2:15.06",
+          "pb_delta_sec": 2.14,
+          "pb_delta_str": "+2.14s",
+          "is_pb": false,
+          "sb_time_sec": 135.06,
+          "sb_time_str": "2:15.06",
+          "sb_delta_sec": 2.14,
+          "sb_delta_str": "+2.14s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -66051,9 +67960,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 133.99,
+          "pb_time_str": "2:13.99",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 133.99,
+          "sb_time_str": "2:13.99",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-total-performance",
@@ -66093,9 +68018,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 278.0,
+          "pb_time_str": "4:38.00",
+          "pb_delta_sec": 13.36,
+          "pb_delta_str": "+13.36s",
+          "is_pb": false,
+          "sb_time_sec": 291.36,
+          "sb_time_str": "4:51.36",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-total-performance",
@@ -66135,9 +68076,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 291.56,
+          "pb_time_str": "4:51.56",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 291.56,
+          "sb_time_str": "4:51.56",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-total-performance",
@@ -66177,9 +68134,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 247.72,
+          "pb_time_str": "4:07.72",
+          "pb_delta_sec": 13.04,
+          "pb_delta_str": "+13.04s",
+          "is_pb": false,
+          "sb_time_sec": 260.76,
+          "sb_time_str": "4:20.76",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-total-performance",
@@ -66219,9 +68192,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 961.58,
+          "pb_time_str": "16:01.58",
+          "pb_delta_sec": 34.04,
+          "pb_delta_str": "+34.04s",
+          "is_pb": false,
+          "sb_time_sec": 995.62,
+          "sb_time_str": "16:35.62",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         }
       ]
     },
@@ -66241,7 +68230,9 @@ window.DPU_SWIM_DATA = {
         "nationals_invite": 0,
         "ncac_top": 14,
         "ncac_a_final": 10,
-        "on_bubble": 6
+        "on_bubble": 6,
+        "pb_count": 39,
+        "sb_count": 94
       },
       "entries": [
         {
@@ -66282,6 +68273,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": true,
           "is_on_bubble": false,
+          "pb_time_sec": null,
+          "pb_time_str": "\u2014",
+          "pb_delta_sec": null,
+          "pb_delta_str": "\u2014",
+          "is_pb": false,
+          "sb_time_sec": null,
+          "sb_time_str": "\u2014",
+          "sb_delta_sec": null,
+          "sb_delta_str": "\u2014",
+          "is_sb": false,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -66330,6 +68331,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": true,
           "is_on_bubble": false,
+          "pb_time_sec": null,
+          "pb_time_str": "\u2014",
+          "pb_delta_sec": null,
+          "pb_delta_str": "\u2014",
+          "is_pb": false,
+          "sb_time_sec": null,
+          "sb_time_str": "\u2014",
+          "sb_delta_sec": null,
+          "sb_delta_str": "\u2014",
+          "is_sb": false,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -66378,6 +68389,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": true,
           "is_on_bubble": false,
+          "pb_time_sec": null,
+          "pb_time_str": "\u2014",
+          "pb_delta_sec": null,
+          "pb_delta_str": "\u2014",
+          "is_pb": false,
+          "sb_time_sec": null,
+          "sb_time_str": "\u2014",
+          "sb_delta_sec": null,
+          "sb_delta_str": "\u2014",
+          "is_sb": false,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -66426,6 +68447,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": true,
           "is_on_bubble": false,
+          "pb_time_sec": null,
+          "pb_time_str": "\u2014",
+          "pb_delta_sec": null,
+          "pb_delta_str": "\u2014",
+          "is_pb": false,
+          "sb_time_sec": null,
+          "sb_time_str": "\u2014",
+          "sb_delta_sec": null,
+          "sb_delta_str": "\u2014",
+          "is_sb": false,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -66474,6 +68505,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": true,
           "is_on_bubble": false,
+          "pb_time_sec": null,
+          "pb_time_str": "\u2014",
+          "pb_delta_sec": null,
+          "pb_delta_str": "\u2014",
+          "is_pb": false,
+          "sb_time_sec": null,
+          "sb_time_str": "\u2014",
+          "sb_delta_sec": null,
+          "sb_delta_str": "\u2014",
+          "is_sb": false,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -66522,6 +68563,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": true,
           "is_on_bubble": false,
+          "pb_time_sec": null,
+          "pb_time_str": "\u2014",
+          "pb_delta_sec": null,
+          "pb_delta_str": "\u2014",
+          "is_pb": false,
+          "sb_time_sec": null,
+          "sb_time_str": "\u2014",
+          "sb_delta_sec": null,
+          "sb_delta_str": "\u2014",
+          "is_sb": false,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -66570,6 +68621,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": true,
           "is_on_bubble": false,
+          "pb_time_sec": null,
+          "pb_time_str": "\u2014",
+          "pb_delta_sec": null,
+          "pb_delta_str": "\u2014",
+          "is_pb": false,
+          "sb_time_sec": null,
+          "sb_time_str": "\u2014",
+          "sb_delta_sec": null,
+          "sb_delta_str": "\u2014",
+          "is_sb": false,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -66618,6 +68679,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": true,
           "is_on_bubble": false,
+          "pb_time_sec": null,
+          "pb_time_str": "\u2014",
+          "pb_delta_sec": null,
+          "pb_delta_str": "\u2014",
+          "is_pb": false,
+          "sb_time_sec": null,
+          "sb_time_str": "\u2014",
+          "sb_delta_sec": null,
+          "sb_delta_str": "\u2014",
+          "is_sb": false,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -66666,6 +68737,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": true,
           "is_on_bubble": false,
+          "pb_time_sec": null,
+          "pb_time_str": "\u2014",
+          "pb_delta_sec": null,
+          "pb_delta_str": "\u2014",
+          "is_pb": false,
+          "sb_time_sec": null,
+          "sb_time_str": "\u2014",
+          "sb_delta_sec": null,
+          "sb_delta_str": "\u2014",
+          "is_sb": false,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -66714,6 +68795,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": true,
           "is_on_bubble": false,
+          "pb_time_sec": null,
+          "pb_time_str": "\u2014",
+          "pb_delta_sec": null,
+          "pb_delta_str": "\u2014",
+          "is_pb": false,
+          "sb_time_sec": null,
+          "sb_time_str": "\u2014",
+          "sb_delta_sec": null,
+          "sb_delta_str": "\u2014",
+          "is_sb": false,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -66762,6 +68853,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 153.4,
+          "pb_time_str": "2:33.40",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 153.4,
+          "sb_time_str": "2:33.40",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -66769,6 +68870,11 @@ window.DPU_SWIM_DATA = {
               "id": "ncac_top",
               "label": "NCAC #11 (Top 16)",
               "tone": "green"
+            },
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
             }
           ]
         },
@@ -66810,6 +68916,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 1068.14,
+          "pb_time_str": "17:48.14",
+          "pb_delta_sec": 37.73,
+          "pb_delta_str": "+37.73s",
+          "is_pb": false,
+          "sb_time_sec": 1105.87,
+          "sb_time_str": "18:25.87",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -66817,6 +68933,11 @@ window.DPU_SWIM_DATA = {
               "id": "ncac_top",
               "label": "NCAC #13 (Top 16)",
               "tone": "green"
+            },
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
             }
           ]
         },
@@ -66858,6 +68979,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 1125.26,
+          "pb_time_str": "18:45.26",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 1125.26,
+          "sb_time_str": "18:45.26",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -66865,6 +68996,11 @@ window.DPU_SWIM_DATA = {
               "id": "ncac_top",
               "label": "NCAC #14 (Top 16)",
               "tone": "green"
+            },
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
             }
           ]
         },
@@ -66906,6 +69042,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 70.01,
+          "pb_time_str": "1:10.01",
+          "pb_delta_sec": 0.6,
+          "pb_delta_str": "+0.60s",
+          "is_pb": false,
+          "sb_time_sec": 70.61,
+          "sb_time_str": "1:10.61",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -66913,6 +69059,11 @@ window.DPU_SWIM_DATA = {
               "id": "ncac_top",
               "label": "NCAC #16 (Top 16)",
               "tone": "green"
+            },
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
             }
           ]
         },
@@ -66954,6 +69105,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": true,
+          "pb_time_sec": 58.66,
+          "pb_time_str": "58.66",
+          "pb_delta_sec": 1.61,
+          "pb_delta_str": "+1.61s",
+          "is_pb": false,
+          "sb_time_sec": 60.27,
+          "sb_time_str": "1:00.27",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "BUBBLE",
           "badges": [
@@ -66961,6 +69122,11 @@ window.DPU_SWIM_DATA = {
               "id": "bubble",
               "label": "Bubble: NCAC Top 16 (+0.53s)",
               "tone": "purple"
+            },
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
             }
           ]
         },
@@ -67002,6 +69168,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": true,
+          "pb_time_sec": 133.92,
+          "pb_time_str": "2:13.92",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 133.92,
+          "sb_time_str": "2:13.92",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "BUBBLE",
           "badges": [
@@ -67009,6 +69185,11 @@ window.DPU_SWIM_DATA = {
               "id": "bubble",
               "label": "Bubble: NCAC Top 16 (+1.09s)",
               "tone": "purple"
+            },
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
             }
           ]
         },
@@ -67050,6 +69231,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": true,
+          "pb_time_sec": 135.17,
+          "pb_time_str": "2:15.17",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 135.17,
+          "sb_time_str": "2:15.17",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "BUBBLE",
           "badges": [
@@ -67057,6 +69248,11 @@ window.DPU_SWIM_DATA = {
               "id": "bubble",
               "label": "Bubble: NCAC Top 16 (+1.26s)",
               "tone": "purple"
+            },
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
             }
           ]
         },
@@ -67098,6 +69294,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": true,
+          "pb_time_sec": 313.31,
+          "pb_time_str": "5:13.31",
+          "pb_delta_sec": 7.28,
+          "pb_delta_str": "+7.28s",
+          "is_pb": false,
+          "sb_time_sec": 320.59,
+          "sb_time_str": "5:20.59",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "BUBBLE",
           "badges": [
@@ -67105,6 +69311,11 @@ window.DPU_SWIM_DATA = {
               "id": "bubble",
               "label": "Bubble: NCAC Top 16 (+1.53s)",
               "tone": "purple"
+            },
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
             }
           ]
         },
@@ -67146,6 +69357,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": true,
+          "pb_time_sec": 322.27,
+          "pb_time_str": "5:22.27",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 322.27,
+          "sb_time_str": "5:22.27",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "BUBBLE",
           "badges": [
@@ -67153,6 +69374,11 @@ window.DPU_SWIM_DATA = {
               "id": "bubble",
               "label": "Bubble: NCAC Top 16 (+3.21s)",
               "tone": "purple"
+            },
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
             }
           ]
         },
@@ -67194,6 +69420,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": true,
+          "pb_time_sec": 645.43,
+          "pb_time_str": "10:45.43",
+          "pb_delta_sec": 25.65,
+          "pb_delta_str": "+25.65s",
+          "is_pb": false,
+          "sb_time_sec": 671.08,
+          "sb_time_str": "11:11.08",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "BUBBLE",
           "badges": [
@@ -67201,6 +69437,11 @@ window.DPU_SWIM_DATA = {
               "id": "bubble",
               "label": "Bubble: NCAC Top 16 (+0.49s)",
               "tone": "purple"
+            },
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
             }
           ]
         },
@@ -67242,9 +69483,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 21.41,
+          "pb_time_str": "21.41",
+          "pb_delta_sec": 0.03,
+          "pb_delta_str": "+0.03s",
+          "is_pb": false,
+          "sb_time_sec": 21.44,
+          "sb_time_str": "21.44",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -67284,9 +69541,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 22.05,
+          "pb_time_str": "22.05",
+          "pb_delta_sec": 0.11,
+          "pb_delta_str": "+0.11s",
+          "is_pb": false,
+          "sb_time_sec": 22.16,
+          "sb_time_str": "22.16",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -67326,9 +69599,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 22.19,
+          "pb_time_str": "22.19",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 22.19,
+          "sb_time_str": "22.19",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -67368,9 +69657,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 25.46,
+          "pb_time_str": "25.46",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 25.46,
+          "sb_time_str": "25.46",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -67410,6 +69715,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 22.45,
+          "pb_time_str": "22.45",
+          "pb_delta_sec": 0.16,
+          "pb_delta_str": "+0.16s",
+          "is_pb": false,
+          "sb_time_sec": 22.6,
+          "sb_time_str": "22.60",
+          "sb_delta_sec": 0.01,
+          "sb_delta_str": "+0.01s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -67452,9 +69767,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 22.52,
+          "pb_time_str": "22.52",
+          "pb_delta_sec": 0.13,
+          "pb_delta_str": "+0.13s",
+          "is_pb": false,
+          "sb_time_sec": 22.65,
+          "sb_time_str": "22.65",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -67494,9 +69825,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 22.32,
+          "pb_time_str": "22.32",
+          "pb_delta_sec": 0.37,
+          "pb_delta_str": "+0.37s",
+          "is_pb": false,
+          "sb_time_sec": 22.69,
+          "sb_time_str": "22.69",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -67536,9 +69883,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 24.64,
+          "pb_time_str": "24.64",
+          "pb_delta_sec": 1.39,
+          "pb_delta_str": "+1.39s",
+          "is_pb": false,
+          "sb_time_sec": 26.03,
+          "sb_time_str": "26.03",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -67578,9 +69941,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 25.18,
+          "pb_time_str": "25.18",
+          "pb_delta_sec": 0.96,
+          "pb_delta_str": "+0.96s",
+          "is_pb": false,
+          "sb_time_sec": 26.14,
+          "sb_time_str": "26.14",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -67620,9 +69999,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 47.17,
+          "pb_time_str": "47.17",
+          "pb_delta_sec": 0.37,
+          "pb_delta_str": "+0.37s",
+          "is_pb": false,
+          "sb_time_sec": 47.54,
+          "sb_time_str": "47.54",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -67662,9 +70057,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 51.98,
+          "pb_time_str": "51.98",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 51.98,
+          "sb_time_str": "51.98",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -67704,9 +70115,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 26.39,
+          "pb_time_str": "26.39",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 26.39,
+          "sb_time_str": "26.39",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -67746,6 +70173,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 22.8,
+          "pb_time_str": "22.80",
+          "pb_delta_sec": 0.52,
+          "pb_delta_str": "+0.52s",
+          "is_pb": false,
+          "sb_time_sec": 22.8,
+          "sb_time_str": "22.80",
+          "sb_delta_sec": 0.52,
+          "sb_delta_str": "+0.52s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -67788,9 +70225,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 23.64,
+          "pb_time_str": "23.64",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 23.64,
+          "sb_time_str": "23.64",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -67830,9 +70283,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 27.12,
+          "pb_time_str": "27.12",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 27.12,
+          "sb_time_str": "27.12",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -67872,6 +70341,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 23.79,
+          "pb_time_str": "23.79",
+          "pb_delta_sec": 0.22,
+          "pb_delta_str": "+0.22s",
+          "is_pb": false,
+          "sb_time_sec": 23.79,
+          "sb_time_str": "23.79",
+          "sb_delta_sec": 0.22,
+          "sb_delta_str": "+0.22s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -67914,9 +70393,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 48.53,
+          "pb_time_str": "48.53",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 48.53,
+          "sb_time_str": "48.53",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -67956,9 +70451,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 54.52,
+          "pb_time_str": "54.52",
+          "pb_delta_sec": 0.49,
+          "pb_delta_str": "+0.49s",
+          "is_pb": false,
+          "sb_time_sec": 55.01,
+          "sb_time_str": "55.01",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -67998,9 +70509,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 49.14,
+          "pb_time_str": "49.14",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 49.14,
+          "sb_time_str": "49.14",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -68040,9 +70567,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 55.75,
+          "pb_time_str": "55.75",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 55.75,
+          "sb_time_str": "55.75",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -68082,9 +70625,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 58.64,
+          "pb_time_str": "58.64",
+          "pb_delta_sec": 0.97,
+          "pb_delta_str": "+0.97s",
+          "is_pb": false,
+          "sb_time_sec": 59.61,
+          "sb_time_str": "59.61",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -68124,9 +70683,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 52.24,
+          "pb_time_str": "52.24",
+          "pb_delta_sec": 0.92,
+          "pb_delta_str": "+0.92s",
+          "is_pb": false,
+          "sb_time_sec": 53.16,
+          "sb_time_str": "53.16",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -68166,9 +70741,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 53.32,
+          "pb_time_str": "53.32",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 53.32,
+          "sb_time_str": "53.32",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -68208,9 +70799,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 52.63,
+          "pb_time_str": "52.63",
+          "pb_delta_sec": 0.74,
+          "pb_delta_str": "+0.74s",
+          "is_pb": false,
+          "sb_time_sec": 53.37,
+          "sb_time_str": "53.37",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -68250,9 +70857,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 49.54,
+          "pb_time_str": "49.54",
+          "pb_delta_sec": 0.32,
+          "pb_delta_str": "+0.32s",
+          "is_pb": false,
+          "sb_time_sec": 49.86,
+          "sb_time_str": "49.86",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -68292,9 +70915,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 49.88,
+          "pb_time_str": "49.88",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 49.88,
+          "sb_time_str": "49.88",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -68334,9 +70973,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 53.82,
+          "pb_time_str": "53.82",
+          "pb_delta_sec": 0.53,
+          "pb_delta_str": "+0.53s",
+          "is_pb": false,
+          "sb_time_sec": 54.35,
+          "sb_time_str": "54.35",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -68376,9 +71031,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 60.98,
+          "pb_time_str": "1:00.98",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 60.98,
+          "sb_time_str": "1:00.98",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -68418,9 +71089,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 53.75,
+          "pb_time_str": "53.75",
+          "pb_delta_sec": 0.85,
+          "pb_delta_str": "+0.85s",
+          "is_pb": false,
+          "sb_time_sec": 54.6,
+          "sb_time_str": "54.60",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -68460,6 +71147,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 49.98,
+          "pb_time_str": "49.98",
+          "pb_delta_sec": 0.26,
+          "pb_delta_str": "+0.26s",
+          "is_pb": false,
+          "sb_time_sec": 49.98,
+          "sb_time_str": "49.98",
+          "sb_delta_sec": 0.26,
+          "sb_delta_str": "+0.26s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -68502,9 +71199,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 54.31,
+          "pb_time_str": "54.31",
+          "pb_delta_sec": 0.49,
+          "pb_delta_str": "+0.49s",
+          "is_pb": false,
+          "sb_time_sec": 54.8,
+          "sb_time_str": "54.80",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -68544,9 +71257,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 53.19,
+          "pb_time_str": "53.19",
+          "pb_delta_sec": 0.91,
+          "pb_delta_str": "+0.91s",
+          "is_pb": false,
+          "sb_time_sec": 54.1,
+          "sb_time_str": "54.10",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -68586,9 +71315,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 56.92,
+          "pb_time_str": "56.92",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 56.92,
+          "sb_time_str": "56.92",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -68628,6 +71373,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 57.01,
+          "pb_time_str": "57.01",
+          "pb_delta_sec": 0.17,
+          "pb_delta_str": "+0.17s",
+          "is_pb": false,
+          "sb_time_sec": 57.01,
+          "sb_time_str": "57.01",
+          "sb_delta_sec": 0.17,
+          "sb_delta_str": "+0.17s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -68670,6 +71425,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 52.18,
+          "pb_time_str": "52.18",
+          "pb_delta_sec": 2.62,
+          "pb_delta_str": "+2.62s",
+          "is_pb": false,
+          "sb_time_sec": 54.31,
+          "sb_time_str": "54.31",
+          "sb_delta_sec": 0.49,
+          "sb_delta_str": "+0.49s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -68712,9 +71477,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 55.86,
+          "pb_time_str": "55.86",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 55.86,
+          "sb_time_str": "55.86",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -68754,9 +71535,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 54.44,
+          "pb_time_str": "54.44",
+          "pb_delta_sec": 1.55,
+          "pb_delta_str": "+1.55s",
+          "is_pb": false,
+          "sb_time_sec": 55.99,
+          "sb_time_str": "55.99",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -68796,9 +71593,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 60.25,
+          "pb_time_str": "1:00.25",
+          "pb_delta_sec": 2.73,
+          "pb_delta_str": "+2.73s",
+          "is_pb": false,
+          "sb_time_sec": 62.98,
+          "sb_time_str": "1:02.98",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -68838,9 +71651,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 58.6,
+          "pb_time_str": "58.60",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 58.6,
+          "sb_time_str": "58.60",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -68880,9 +71709,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 119.32,
+          "pb_time_str": "1:59.32",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 119.32,
+          "sb_time_str": "1:59.32",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -68922,9 +71767,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 52.44,
+          "pb_time_str": "52.44",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 52.44,
+          "sb_time_str": "52.44",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -68964,9 +71825,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 62.39,
+          "pb_time_str": "1:02.39",
+          "pb_delta_sec": 1.89,
+          "pb_delta_str": "+1.89s",
+          "is_pb": false,
+          "sb_time_sec": 64.28,
+          "sb_time_str": "1:04.28",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -69006,9 +71883,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 54.11,
+          "pb_time_str": "54.11",
+          "pb_delta_sec": 5.29,
+          "pb_delta_str": "+5.29s",
+          "is_pb": false,
+          "sb_time_sec": 59.4,
+          "sb_time_str": "59.40",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -69048,6 +71941,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 55.37,
+          "pb_time_str": "55.37",
+          "pb_delta_sec": 1.63,
+          "pb_delta_str": "+1.63s",
+          "is_pb": false,
+          "sb_time_sec": 56.9,
+          "sb_time_str": "56.90",
+          "sb_delta_sec": 0.1,
+          "sb_delta_str": "+0.10s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -69090,9 +71993,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 57.13,
+          "pb_time_str": "57.13",
+          "pb_delta_sec": 0.35,
+          "pb_delta_str": "+0.35s",
+          "is_pb": false,
+          "sb_time_sec": 57.48,
+          "sb_time_str": "57.48",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -69132,6 +72051,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 54.82,
+          "pb_time_str": "54.82",
+          "pb_delta_sec": 2.88,
+          "pb_delta_str": "+2.88s",
+          "is_pb": false,
+          "sb_time_sec": 57.62,
+          "sb_time_str": "57.62",
+          "sb_delta_sec": 0.08,
+          "sb_delta_str": "+0.08s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -69174,9 +72103,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 108.25,
+          "pb_time_str": "1:48.25",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 108.25,
+          "sb_time_str": "1:48.25",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -69216,9 +72161,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 64.49,
+          "pb_time_str": "1:04.49",
+          "pb_delta_sec": 0.61,
+          "pb_delta_str": "+0.61s",
+          "is_pb": false,
+          "sb_time_sec": 65.1,
+          "sb_time_str": "1:05.10",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -69258,9 +72219,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 108.35,
+          "pb_time_str": "1:48.35",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 108.35,
+          "sb_time_str": "1:48.35",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -69300,9 +72277,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 57.41,
+          "pb_time_str": "57.41",
+          "pb_delta_sec": 1.22,
+          "pb_delta_str": "+1.22s",
+          "is_pb": false,
+          "sb_time_sec": 58.63,
+          "sb_time_str": "58.63",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -69342,9 +72335,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 132.37,
+          "pb_time_str": "2:12.37",
+          "pb_delta_sec": 2.98,
+          "pb_delta_str": "+2.98s",
+          "is_pb": false,
+          "sb_time_sec": 135.35,
+          "sb_time_str": "2:15.35",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -69384,9 +72393,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 115.09,
+          "pb_time_str": "1:55.09",
+          "pb_delta_sec": 4.03,
+          "pb_delta_str": "+4.03s",
+          "is_pb": false,
+          "sb_time_sec": 119.12,
+          "sb_time_str": "1:59.12",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -69426,9 +72451,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 64.3,
+          "pb_time_str": "1:04.30",
+          "pb_delta_sec": 0.68,
+          "pb_delta_str": "+0.68s",
+          "is_pb": false,
+          "sb_time_sec": 64.98,
+          "sb_time_str": "1:04.98",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -69468,9 +72509,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 118.54,
+          "pb_time_str": "1:58.54",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 118.54,
+          "sb_time_str": "1:58.54",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -69510,9 +72567,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 109.45,
+          "pb_time_str": "1:49.45",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 109.45,
+          "sb_time_str": "1:49.45",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -69552,9 +72625,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 129.31,
+          "pb_time_str": "2:09.31",
+          "pb_delta_sec": 2.01,
+          "pb_delta_str": "+2.01s",
+          "is_pb": false,
+          "sb_time_sec": 131.32,
+          "sb_time_str": "2:11.32",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -69594,9 +72683,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 120.15,
+          "pb_time_str": "2:00.15",
+          "pb_delta_sec": 2.3,
+          "pb_delta_str": "+2.30s",
+          "is_pb": false,
+          "sb_time_sec": 122.45,
+          "sb_time_str": "2:02.45",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -69636,9 +72741,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 118.03,
+          "pb_time_str": "1:58.03",
+          "pb_delta_sec": 1.51,
+          "pb_delta_str": "+1.51s",
+          "is_pb": false,
+          "sb_time_sec": 119.54,
+          "sb_time_str": "1:59.54",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -69678,6 +72799,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 105.15,
+          "pb_time_str": "1:45.15",
+          "pb_delta_sec": 5.24,
+          "pb_delta_str": "+5.24s",
+          "is_pb": false,
+          "sb_time_sec": 109.06,
+          "sb_time_str": "1:49.06",
+          "sb_delta_sec": 1.33,
+          "sb_delta_str": "+1.33s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -69720,9 +72851,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 59.53,
+          "pb_time_str": "59.53",
+          "pb_delta_sec": 0.5,
+          "pb_delta_str": "+0.50s",
+          "is_pb": false,
+          "sb_time_sec": 60.03,
+          "sb_time_str": "1:00.03",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -69762,9 +72909,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 121.58,
+          "pb_time_str": "2:01.58",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 121.58,
+          "sb_time_str": "2:01.58",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -69804,9 +72967,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 118.13,
+          "pb_time_str": "1:58.13",
+          "pb_delta_sec": 3.47,
+          "pb_delta_str": "+3.47s",
+          "is_pb": false,
+          "sb_time_sec": 121.6,
+          "sb_time_str": "2:01.60",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -69846,9 +73025,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 118.05,
+          "pb_time_str": "1:58.05",
+          "pb_delta_sec": 2.49,
+          "pb_delta_str": "+2.49s",
+          "is_pb": false,
+          "sb_time_sec": 120.54,
+          "sb_time_str": "2:00.54",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -69888,9 +73083,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 58.41,
+          "pb_time_str": "58.41",
+          "pb_delta_sec": 2.2,
+          "pb_delta_str": "+2.20s",
+          "is_pb": false,
+          "sb_time_sec": 60.61,
+          "sb_time_str": "1:00.61",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -69930,9 +73141,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 133.89,
+          "pb_time_str": "2:13.89",
+          "pb_delta_sec": 1.64,
+          "pb_delta_str": "+1.64s",
+          "is_pb": false,
+          "sb_time_sec": 135.53,
+          "sb_time_str": "2:15.53",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -69972,9 +73199,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 119.78,
+          "pb_time_str": "1:59.78",
+          "pb_delta_sec": 2.57,
+          "pb_delta_str": "+2.57s",
+          "is_pb": false,
+          "sb_time_sec": 122.35,
+          "sb_time_str": "2:02.35",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -70014,9 +73257,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 120.83,
+          "pb_time_str": "2:00.83",
+          "pb_delta_sec": 1.73,
+          "pb_delta_str": "+1.73s",
+          "is_pb": false,
+          "sb_time_sec": 122.56,
+          "sb_time_str": "2:02.56",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -70056,9 +73315,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 116.95,
+          "pb_time_str": "1:56.95",
+          "pb_delta_sec": 5.98,
+          "pb_delta_str": "+5.98s",
+          "is_pb": false,
+          "sb_time_sec": 122.93,
+          "sb_time_str": "2:02.93",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -70098,9 +73373,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 120.05,
+          "pb_time_str": "2:00.05",
+          "pb_delta_sec": 2.12,
+          "pb_delta_str": "+2.12s",
+          "is_pb": false,
+          "sb_time_sec": 122.17,
+          "sb_time_str": "2:02.17",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -70140,9 +73431,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 139.87,
+          "pb_time_str": "2:19.87",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 139.87,
+          "sb_time_str": "2:19.87",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -70182,6 +73489,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 60.9,
+          "pb_time_str": "1:00.90",
+          "pb_delta_sec": 8.45,
+          "pb_delta_str": "+8.45s",
+          "is_pb": false,
+          "sb_time_sec": 61.12,
+          "sb_time_str": "1:01.12",
+          "sb_delta_sec": 8.23,
+          "sb_delta_str": "+8.23s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -70224,9 +73541,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 123.82,
+          "pb_time_str": "2:03.82",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 123.82,
+          "sb_time_str": "2:03.82",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -70266,9 +73599,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 124.08,
+          "pb_time_str": "2:04.08",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 124.08,
+          "sb_time_str": "2:04.08",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -70308,9 +73657,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 122.66,
+          "pb_time_str": "2:02.66",
+          "pb_delta_sec": 2.18,
+          "pb_delta_str": "+2.18s",
+          "is_pb": false,
+          "sb_time_sec": 124.84,
+          "sb_time_str": "2:04.84",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -70350,9 +73715,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 110.3,
+          "pb_time_str": "1:50.30",
+          "pb_delta_sec": 4.43,
+          "pb_delta_str": "+4.43s",
+          "is_pb": false,
+          "sb_time_sec": 114.73,
+          "sb_time_str": "1:54.73",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -70392,9 +73773,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 137.69,
+          "pb_time_str": "2:17.69",
+          "pb_delta_sec": 3.98,
+          "pb_delta_str": "+3.98s",
+          "is_pb": false,
+          "sb_time_sec": 141.67,
+          "sb_time_str": "2:21.67",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -70434,9 +73831,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 124.71,
+          "pb_time_str": "2:04.71",
+          "pb_delta_sec": 2.39,
+          "pb_delta_str": "+2.39s",
+          "is_pb": false,
+          "sb_time_sec": 127.1,
+          "sb_time_str": "2:07.10",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -70476,9 +73889,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 138.19,
+          "pb_time_str": "2:18.19",
+          "pb_delta_sec": 0.93,
+          "pb_delta_str": "+0.93s",
+          "is_pb": false,
+          "sb_time_sec": 139.12,
+          "sb_time_str": "2:19.12",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -70518,9 +73947,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 118.74,
+          "pb_time_str": "1:58.74",
+          "pb_delta_sec": 13.51,
+          "pb_delta_str": "+13.51s",
+          "is_pb": false,
+          "sb_time_sec": 132.25,
+          "sb_time_str": "2:12.25",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -70560,9 +74005,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 257.71,
+          "pb_time_str": "4:17.71",
+          "pb_delta_sec": 2.79,
+          "pb_delta_str": "+2.79s",
+          "is_pb": false,
+          "sb_time_sec": 260.5,
+          "sb_time_str": "4:20.50",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -70602,9 +74063,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 293.44,
+          "pb_time_str": "4:53.44",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 293.44,
+          "sb_time_str": "4:53.44",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -70644,9 +74121,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 293.67,
+          "pb_time_str": "4:53.67",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 293.67,
+          "sb_time_str": "4:53.67",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -70686,9 +74179,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 261.14,
+          "pb_time_str": "4:21.14",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 261.14,
+          "sb_time_str": "4:21.14",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -70728,9 +74237,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 293.73,
+          "pb_time_str": "4:53.73",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 293.73,
+          "sb_time_str": "4:53.73",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -70770,9 +74295,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 285.55,
+          "pb_time_str": "4:45.55",
+          "pb_delta_sec": 10.56,
+          "pb_delta_str": "+10.56s",
+          "is_pb": false,
+          "sb_time_sec": 296.11,
+          "sb_time_str": "4:56.11",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -70812,9 +74353,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 325.12,
+          "pb_time_str": "5:25.12",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 325.12,
+          "sb_time_str": "5:25.12",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -70854,9 +74411,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 326.01,
+          "pb_time_str": "5:26.01",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 326.01,
+          "sb_time_str": "5:26.01",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -70896,6 +74469,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 287.81,
+          "pb_time_str": "4:47.81",
+          "pb_delta_sec": 7.3,
+          "pb_delta_str": "+7.30s",
+          "is_pb": false,
+          "sb_time_sec": 294.64,
+          "sb_time_str": "4:54.64",
+          "sb_delta_sec": 0.47,
+          "sb_delta_str": "+0.47s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -70938,9 +74521,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 266.42,
+          "pb_time_str": "4:26.42",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 266.42,
+          "sb_time_str": "4:26.42",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -70980,9 +74579,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 260.4,
+          "pb_time_str": "4:20.40",
+          "pb_delta_sec": 6.87,
+          "pb_delta_str": "+6.87s",
+          "is_pb": false,
+          "sb_time_sec": 267.27,
+          "sb_time_str": "4:27.27",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -71022,9 +74637,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 268.84,
+          "pb_time_str": "4:28.84",
+          "pb_delta_sec": 1.14,
+          "pb_delta_str": "+1.14s",
+          "is_pb": false,
+          "sb_time_sec": 269.98,
+          "sb_time_str": "4:29.98",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -71064,9 +74695,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 298.14,
+          "pb_time_str": "4:58.14",
+          "pb_delta_sec": 6.82,
+          "pb_delta_str": "+6.82s",
+          "is_pb": false,
+          "sb_time_sec": 304.96,
+          "sb_time_str": "5:04.96",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -71106,6 +74753,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 298.51,
+          "pb_time_str": "4:58.51",
+          "pb_delta_sec": 8.44,
+          "pb_delta_str": "+8.44s",
+          "is_pb": false,
+          "sb_time_sec": 298.51,
+          "sb_time_str": "4:58.51",
+          "sb_delta_sec": 8.44,
+          "sb_delta_str": "+8.44s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -71148,9 +74805,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 1053.92,
+          "pb_time_str": "17:33.92",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 1053.92,
+          "sb_time_str": "17:33.92",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -71190,9 +74863,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 1049.01,
+          "pb_time_str": "17:29.01",
+          "pb_delta_sec": 29.59,
+          "pb_delta_str": "+29.59s",
+          "is_pb": false,
+          "sb_time_sec": 1078.6,
+          "sb_time_str": "17:58.60",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-speedo-midseason",
@@ -71232,9 +74921,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 632.24,
+          "pb_time_str": "10:32.24",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 632.24,
+          "sb_time_str": "10:32.24",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         }
       ]
     },
@@ -71254,7 +74959,9 @@ window.DPU_SWIM_DATA = {
         "nationals_invite": 0,
         "ncac_top": 10,
         "ncac_a_final": 4,
-        "on_bubble": 3
+        "on_bubble": 3,
+        "pb_count": 5,
+        "sb_count": 7
       },
       "entries": [
         {
@@ -71295,6 +75002,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": true,
           "is_on_bubble": false,
+          "pb_time_sec": null,
+          "pb_time_str": "\u2014",
+          "pb_delta_sec": null,
+          "pb_delta_str": "\u2014",
+          "is_pb": false,
+          "sb_time_sec": null,
+          "sb_time_str": "\u2014",
+          "sb_delta_sec": null,
+          "sb_delta_str": "\u2014",
+          "is_sb": false,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -71343,6 +75060,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": true,
           "is_on_bubble": false,
+          "pb_time_sec": null,
+          "pb_time_str": "\u2014",
+          "pb_delta_sec": null,
+          "pb_delta_str": "\u2014",
+          "is_pb": false,
+          "sb_time_sec": null,
+          "sb_time_str": "\u2014",
+          "sb_delta_sec": null,
+          "sb_delta_str": "\u2014",
+          "is_sb": false,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -71391,6 +75118,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": true,
           "is_on_bubble": false,
+          "pb_time_sec": null,
+          "pb_time_str": "\u2014",
+          "pb_delta_sec": null,
+          "pb_delta_str": "\u2014",
+          "is_pb": false,
+          "sb_time_sec": null,
+          "sb_time_str": "\u2014",
+          "sb_delta_sec": null,
+          "sb_delta_str": "\u2014",
+          "is_sb": false,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -71439,6 +75176,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": true,
           "is_on_bubble": false,
+          "pb_time_sec": null,
+          "pb_time_str": "\u2014",
+          "pb_delta_sec": null,
+          "pb_delta_str": "\u2014",
+          "is_pb": false,
+          "sb_time_sec": null,
+          "sb_time_str": "\u2014",
+          "sb_delta_sec": null,
+          "sb_delta_str": "\u2014",
+          "is_sb": false,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -71487,6 +75234,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 56.19,
+          "pb_time_str": "56.19",
+          "pb_delta_sec": 2.26,
+          "pb_delta_str": "+2.26s",
+          "is_pb": false,
+          "sb_time_sec": 56.19,
+          "sb_time_str": "56.19",
+          "sb_delta_sec": 2.26,
+          "sb_delta_str": "+2.26s",
+          "is_sb": false,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -71535,6 +75292,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 611.29,
+          "pb_time_str": "10:11.29",
+          "pb_delta_sec": 43.74,
+          "pb_delta_str": "+43.74s",
+          "is_pb": false,
+          "sb_time_sec": 621.61,
+          "sb_time_str": "10:21.61",
+          "sb_delta_sec": 33.42,
+          "sb_delta_str": "+33.42s",
+          "is_sb": false,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -71583,6 +75350,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 126.61,
+          "pb_time_str": "2:06.61",
+          "pb_delta_sec": 6.16,
+          "pb_delta_str": "+6.16s",
+          "is_pb": false,
+          "sb_time_sec": 126.61,
+          "sb_time_str": "2:06.61",
+          "sb_delta_sec": 6.16,
+          "sb_delta_str": "+6.16s",
+          "is_sb": false,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -71631,6 +75408,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 150.01,
+          "pb_time_str": "2:30.01",
+          "pb_delta_sec": 8.83,
+          "pb_delta_str": "+8.83s",
+          "is_pb": false,
+          "sb_time_sec": 150.01,
+          "sb_time_str": "2:30.01",
+          "sb_delta_sec": 8.83,
+          "sb_delta_str": "+8.83s",
+          "is_sb": false,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -71679,6 +75466,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 648.36,
+          "pb_time_str": "10:48.36",
+          "pb_delta_sec": 20.88,
+          "pb_delta_str": "+20.88s",
+          "is_pb": false,
+          "sb_time_sec": 656.26,
+          "sb_time_str": "10:56.26",
+          "sb_delta_sec": 12.98,
+          "sb_delta_str": "+12.98s",
+          "is_sb": false,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -71727,6 +75524,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 635.82,
+          "pb_time_str": "10:35.82",
+          "pb_delta_sec": 33.89,
+          "pb_delta_str": "+33.89s",
+          "is_pb": false,
+          "sb_time_sec": 639.16,
+          "sb_time_str": "10:39.16",
+          "sb_delta_sec": 30.55,
+          "sb_delta_str": "+30.55s",
+          "is_sb": false,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -71775,6 +75582,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": true,
+          "pb_time_sec": 113.06,
+          "pb_time_str": "1:53.06",
+          "pb_delta_sec": 4.24,
+          "pb_delta_str": "+4.24s",
+          "is_pb": false,
+          "sb_time_sec": 113.06,
+          "sb_time_str": "1:53.06",
+          "sb_delta_sec": 4.24,
+          "sb_delta_str": "+4.24s",
+          "is_sb": false,
           "is_notable": true,
           "primary_tier": "BUBBLE",
           "badges": [
@@ -71823,6 +75640,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": true,
+          "pb_time_sec": 125.36,
+          "pb_time_str": "2:05.36",
+          "pb_delta_sec": 6.44,
+          "pb_delta_str": "+6.44s",
+          "is_pb": false,
+          "sb_time_sec": 125.36,
+          "sb_time_str": "2:05.36",
+          "sb_delta_sec": 6.44,
+          "sb_delta_str": "+6.44s",
+          "is_sb": false,
           "is_notable": true,
           "primary_tier": "BUBBLE",
           "badges": [
@@ -71871,6 +75698,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": true,
+          "pb_time_sec": 152.26,
+          "pb_time_str": "2:32.26",
+          "pb_delta_sec": 7.64,
+          "pb_delta_str": "+7.64s",
+          "is_pb": false,
+          "sb_time_sec": 152.26,
+          "sb_time_str": "2:32.26",
+          "sb_delta_sec": 7.64,
+          "sb_delta_str": "+7.64s",
+          "is_sb": false,
           "is_notable": true,
           "primary_tier": "BUBBLE",
           "badges": [
@@ -71919,6 +75756,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 20.85,
+          "pb_time_str": "20.85",
+          "pb_delta_sec": 0.58,
+          "pb_delta_str": "+0.58s",
+          "is_pb": false,
+          "sb_time_sec": 20.85,
+          "sb_time_str": "20.85",
+          "sb_delta_sec": 0.58,
+          "sb_delta_str": "+0.58s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -71961,6 +75808,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 21.09,
+          "pb_time_str": "21.09",
+          "pb_delta_sec": 0.68,
+          "pb_delta_str": "+0.68s",
+          "is_pb": false,
+          "sb_time_sec": 21.43,
+          "sb_time_str": "21.43",
+          "sb_delta_sec": 0.34,
+          "sb_delta_str": "+0.34s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -72003,6 +75860,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 21.25,
+          "pb_time_str": "21.25",
+          "pb_delta_sec": 0.64,
+          "pb_delta_str": "+0.64s",
+          "is_pb": false,
+          "sb_time_sec": 21.3,
+          "sb_time_str": "21.30",
+          "sb_delta_sec": 0.59,
+          "sb_delta_str": "+0.59s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -72045,6 +75912,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 21.41,
+          "pb_time_str": "21.41",
+          "pb_delta_sec": 0.72,
+          "pb_delta_str": "+0.72s",
+          "is_pb": false,
+          "sb_time_sec": 21.44,
+          "sb_time_str": "21.44",
+          "sb_delta_sec": 0.69,
+          "sb_delta_str": "+0.69s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -72087,6 +75964,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 21.69,
+          "pb_time_str": "21.69",
+          "pb_delta_sec": 0.64,
+          "pb_delta_str": "+0.64s",
+          "is_pb": false,
+          "sb_time_sec": 21.69,
+          "sb_time_str": "21.69",
+          "sb_delta_sec": 0.64,
+          "sb_delta_str": "+0.64s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -72129,6 +76016,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 22.05,
+          "pb_time_str": "22.05",
+          "pb_delta_sec": 0.37,
+          "pb_delta_str": "+0.37s",
+          "is_pb": false,
+          "sb_time_sec": 22.16,
+          "sb_time_str": "22.16",
+          "sb_delta_sec": 0.26,
+          "sb_delta_str": "+0.26s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -72171,6 +76068,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 25.23,
+          "pb_time_str": "25.23",
+          "pb_delta_sec": 0.48,
+          "pb_delta_str": "+0.48s",
+          "is_pb": false,
+          "sb_time_sec": 25.23,
+          "sb_time_str": "25.23",
+          "sb_delta_sec": 0.48,
+          "sb_delta_str": "+0.48s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -72213,6 +76120,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 22.19,
+          "pb_time_str": "22.19",
+          "pb_delta_sec": 0.6,
+          "pb_delta_str": "+0.60s",
+          "is_pb": false,
+          "sb_time_sec": 22.19,
+          "sb_time_str": "22.19",
+          "sb_delta_sec": 0.6,
+          "sb_delta_str": "+0.60s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -72255,6 +76172,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 24.72,
+          "pb_time_str": "24.72",
+          "pb_delta_sec": 1.46,
+          "pb_delta_str": "+1.46s",
+          "is_pb": false,
+          "sb_time_sec": 25.08,
+          "sb_time_str": "25.08",
+          "sb_delta_sec": 1.1,
+          "sb_delta_str": "+1.10s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -72297,6 +76224,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 22.32,
+          "pb_time_str": "22.32",
+          "pb_delta_sec": 0.87,
+          "pb_delta_str": "+0.87s",
+          "is_pb": false,
+          "sb_time_sec": 22.69,
+          "sb_time_str": "22.69",
+          "sb_delta_sec": 0.5,
+          "sb_delta_str": "+0.50s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -72339,6 +76276,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 25.46,
+          "pb_time_str": "25.46",
+          "pb_delta_sec": 0.96,
+          "pb_delta_str": "+0.96s",
+          "is_pb": false,
+          "sb_time_sec": 25.46,
+          "sb_time_str": "25.46",
+          "sb_delta_sec": 0.96,
+          "sb_delta_str": "+0.96s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -72381,6 +76328,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 22.52,
+          "pb_time_str": "22.52",
+          "pb_delta_sec": 0.77,
+          "pb_delta_str": "+0.77s",
+          "is_pb": false,
+          "sb_time_sec": 22.65,
+          "sb_time_str": "22.65",
+          "sb_delta_sec": 0.64,
+          "sb_delta_str": "+0.64s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -72423,6 +76380,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 50.27,
+          "pb_time_str": "50.27",
+          "pb_delta_sec": 1.94,
+          "pb_delta_str": "+1.94s",
+          "is_pb": false,
+          "sb_time_sec": 50.27,
+          "sb_time_str": "50.27",
+          "sb_delta_sec": 1.94,
+          "sb_delta_str": "+1.94s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -72465,6 +76432,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 57.09,
+          "pb_time_str": "57.09",
+          "pb_delta_sec": 0.97,
+          "pb_delta_str": "+0.97s",
+          "is_pb": false,
+          "sb_time_sec": 57.2,
+          "sb_time_str": "57.20",
+          "sb_delta_sec": 0.86,
+          "sb_delta_str": "+0.86s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -72507,9 +76484,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 26.6,
+          "pb_time_str": "26.60",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 26.6,
+          "sb_time_str": "26.60",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-depauw-vs-rose-hulman",
@@ -72549,6 +76542,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 47.19,
+          "pb_time_str": "47.19",
+          "pb_delta_sec": 0.78,
+          "pb_delta_str": "+0.78s",
+          "is_pb": false,
+          "sb_time_sec": 47.19,
+          "sb_time_str": "47.19",
+          "sb_delta_sec": 0.78,
+          "sb_delta_str": "+0.78s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -72591,6 +76594,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 25.28,
+          "pb_time_str": "25.28",
+          "pb_delta_sec": 1.68,
+          "pb_delta_str": "+1.68s",
+          "is_pb": false,
+          "sb_time_sec": 25.31,
+          "sb_time_str": "25.31",
+          "sb_delta_sec": 1.65,
+          "sb_delta_str": "+1.65s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -72633,6 +76646,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 49.55,
+          "pb_time_str": "49.55",
+          "pb_delta_sec": 2.47,
+          "pb_delta_str": "+2.47s",
+          "is_pb": false,
+          "sb_time_sec": 49.55,
+          "sb_time_str": "49.55",
+          "sb_delta_sec": 2.47,
+          "sb_delta_str": "+2.47s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -72675,6 +76698,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 23.79,
+          "pb_time_str": "23.79",
+          "pb_delta_sec": 0.4,
+          "pb_delta_str": "+0.40s",
+          "is_pb": false,
+          "sb_time_sec": 23.79,
+          "sb_time_str": "23.79",
+          "sb_delta_sec": 0.4,
+          "sb_delta_str": "+0.40s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -72717,6 +76750,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 47.89,
+          "pb_time_str": "47.89",
+          "pb_delta_sec": 0.91,
+          "pb_delta_str": "+0.91s",
+          "is_pb": false,
+          "sb_time_sec": 47.89,
+          "sb_time_str": "47.89",
+          "sb_delta_sec": 0.91,
+          "sb_delta_str": "+0.91s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -72759,6 +76802,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 46.07,
+          "pb_time_str": "46.07",
+          "pb_delta_sec": 2.74,
+          "pb_delta_str": "+2.74s",
+          "is_pb": false,
+          "sb_time_sec": 46.18,
+          "sb_time_str": "46.18",
+          "sb_delta_sec": 2.63,
+          "sb_delta_str": "+2.63s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -72801,6 +76854,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 58.27,
+          "pb_time_str": "58.27",
+          "pb_delta_sec": 2.22,
+          "pb_delta_str": "+2.22s",
+          "is_pb": false,
+          "sb_time_sec": 58.27,
+          "sb_time_str": "58.27",
+          "sb_delta_sec": 2.22,
+          "sb_delta_str": "+2.22s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -72843,6 +76906,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 47.43,
+          "pb_time_str": "47.43",
+          "pb_delta_sec": 1.45,
+          "pb_delta_str": "+1.45s",
+          "is_pb": false,
+          "sb_time_sec": 47.43,
+          "sb_time_str": "47.43",
+          "sb_delta_sec": 1.45,
+          "sb_delta_str": "+1.45s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -72885,9 +76958,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 24.68,
+          "pb_time_str": "24.68",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 24.68,
+          "sb_time_str": "24.68",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-depauw-vs-rose-hulman",
@@ -72927,6 +77016,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 52.38,
+          "pb_time_str": "52.38",
+          "pb_delta_sec": 3.26,
+          "pb_delta_str": "+3.26s",
+          "is_pb": false,
+          "sb_time_sec": 52.38,
+          "sb_time_str": "52.38",
+          "sb_delta_sec": 3.26,
+          "sb_delta_str": "+3.26s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -72969,6 +77068,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 51.41,
+          "pb_time_str": "51.41",
+          "pb_delta_sec": 2.76,
+          "pb_delta_str": "+2.76s",
+          "is_pb": false,
+          "sb_time_sec": 51.41,
+          "sb_time_str": "51.41",
+          "sb_delta_sec": 2.76,
+          "sb_delta_str": "+2.76s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -73011,6 +77120,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 49.98,
+          "pb_time_str": "49.98",
+          "pb_delta_sec": 0.56,
+          "pb_delta_str": "+0.56s",
+          "is_pb": false,
+          "sb_time_sec": 49.98,
+          "sb_time_str": "49.98",
+          "sb_delta_sec": 0.56,
+          "sb_delta_str": "+0.56s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -73053,6 +77172,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 57.25,
+          "pb_time_str": "57.25",
+          "pb_delta_sec": 3.82,
+          "pb_delta_str": "+3.82s",
+          "is_pb": false,
+          "sb_time_sec": 57.25,
+          "sb_time_str": "57.25",
+          "sb_delta_sec": 3.82,
+          "sb_delta_str": "+3.82s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -73095,6 +77224,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 54.31,
+          "pb_time_str": "54.31",
+          "pb_delta_sec": 1.54,
+          "pb_delta_str": "+1.54s",
+          "is_pb": false,
+          "sb_time_sec": 54.8,
+          "sb_time_str": "54.80",
+          "sb_delta_sec": 1.05,
+          "sb_delta_str": "+1.05s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -73137,6 +77276,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 51.98,
+          "pb_time_str": "51.98",
+          "pb_delta_sec": 4.07,
+          "pb_delta_str": "+4.07s",
+          "is_pb": false,
+          "sb_time_sec": 51.98,
+          "sb_time_str": "51.98",
+          "sb_delta_sec": 4.07,
+          "sb_delta_str": "+4.07s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -73179,6 +77328,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 52.24,
+          "pb_time_str": "52.24",
+          "pb_delta_sec": 3.22,
+          "pb_delta_str": "+3.22s",
+          "is_pb": false,
+          "sb_time_sec": 53.16,
+          "sb_time_str": "53.16",
+          "sb_delta_sec": 2.3,
+          "sb_delta_str": "+2.30s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -73221,6 +77380,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 52.18,
+          "pb_time_str": "52.18",
+          "pb_delta_sec": 3.3,
+          "pb_delta_str": "+3.30s",
+          "is_pb": false,
+          "sb_time_sec": 54.31,
+          "sb_time_str": "54.31",
+          "sb_delta_sec": 1.17,
+          "sb_delta_str": "+1.17s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -73263,6 +77432,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 102.01,
+          "pb_time_str": "1:42.01",
+          "pb_delta_sec": 4.46,
+          "pb_delta_str": "+4.46s",
+          "is_pb": false,
+          "sb_time_sec": 102.01,
+          "sb_time_str": "1:42.01",
+          "sb_delta_sec": 4.46,
+          "sb_delta_str": "+4.46s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -73305,6 +77484,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 57.01,
+          "pb_time_str": "57.01",
+          "pb_delta_sec": 1.93,
+          "pb_delta_str": "+1.93s",
+          "is_pb": false,
+          "sb_time_sec": 57.01,
+          "sb_time_str": "57.01",
+          "sb_delta_sec": 1.93,
+          "sb_delta_str": "+1.93s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -73347,6 +77536,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 58.64,
+          "pb_time_str": "58.64",
+          "pb_delta_sec": 4.09,
+          "pb_delta_str": "+4.09s",
+          "is_pb": false,
+          "sb_time_sec": 59.61,
+          "sb_time_str": "59.61",
+          "sb_delta_sec": 3.12,
+          "sb_delta_str": "+3.12s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -73389,6 +77588,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 59.31,
+          "pb_time_str": "59.31",
+          "pb_delta_sec": 5.05,
+          "pb_delta_str": "+5.05s",
+          "is_pb": false,
+          "sb_time_sec": 59.31,
+          "sb_time_str": "59.31",
+          "sb_delta_sec": 5.05,
+          "sb_delta_str": "+5.05s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -73431,6 +77640,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 53.82,
+          "pb_time_str": "53.82",
+          "pb_delta_sec": 3.27,
+          "pb_delta_str": "+3.27s",
+          "is_pb": false,
+          "sb_time_sec": 54.35,
+          "sb_time_str": "54.35",
+          "sb_delta_sec": 2.74,
+          "sb_delta_str": "+2.74s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -73473,9 +77692,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 55.37,
+          "pb_time_str": "55.37",
+          "pb_delta_sec": 1.53,
+          "pb_delta_str": "+1.53s",
+          "is_pb": false,
+          "sb_time_sec": 56.9,
+          "sb_time_str": "56.90",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-depauw-vs-rose-hulman",
@@ -73515,6 +77750,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 114.29,
+          "pb_time_str": "1:54.29",
+          "pb_delta_sec": 4.07,
+          "pb_delta_str": "+4.07s",
+          "is_pb": false,
+          "sb_time_sec": 114.29,
+          "sb_time_str": "1:54.29",
+          "sb_delta_sec": 4.07,
+          "sb_delta_str": "+4.07s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -73557,6 +77802,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 57.12,
+          "pb_time_str": "57.12",
+          "pb_delta_sec": 2.7,
+          "pb_delta_str": "+2.70s",
+          "is_pb": false,
+          "sb_time_sec": 57.22,
+          "sb_time_str": "57.22",
+          "sb_delta_sec": 2.6,
+          "sb_delta_str": "+2.60s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -73599,6 +77854,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 70.01,
+          "pb_time_str": "1:10.01",
+          "pb_delta_sec": 2.78,
+          "pb_delta_str": "+2.78s",
+          "is_pb": false,
+          "sb_time_sec": 70.61,
+          "sb_time_str": "1:10.61",
+          "sb_delta_sec": 2.18,
+          "sb_delta_str": "+2.18s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -73641,6 +77906,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 62.39,
+          "pb_time_str": "1:02.39",
+          "pb_delta_sec": 2.8,
+          "pb_delta_str": "+2.80s",
+          "is_pb": false,
+          "sb_time_sec": 64.28,
+          "sb_time_str": "1:04.28",
+          "sb_delta_sec": 0.91,
+          "sb_delta_str": "+0.91s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -73683,6 +77958,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 53.75,
+          "pb_time_str": "53.75",
+          "pb_delta_sec": 4.16,
+          "pb_delta_str": "+4.16s",
+          "is_pb": false,
+          "sb_time_sec": 54.6,
+          "sb_time_str": "54.60",
+          "sb_delta_sec": 3.31,
+          "sb_delta_str": "+3.31s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -73725,9 +78010,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 53.57,
+          "pb_time_str": "53.57",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 53.57,
+          "sb_time_str": "53.57",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-depauw-vs-rose-hulman",
@@ -73767,6 +78068,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 53.32,
+          "pb_time_str": "53.32",
+          "pb_delta_sec": 3.92,
+          "pb_delta_str": "+3.92s",
+          "is_pb": false,
+          "sb_time_sec": 53.32,
+          "sb_time_str": "53.32",
+          "sb_delta_sec": 3.92,
+          "sb_delta_str": "+3.92s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -73809,6 +78120,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 64.0,
+          "pb_time_str": "1:04.00",
+          "pb_delta_sec": 0.8,
+          "pb_delta_str": "+0.80s",
+          "is_pb": false,
+          "sb_time_sec": 64.0,
+          "sb_time_str": "1:04.00",
+          "sb_delta_sec": 0.8,
+          "sb_delta_str": "+0.80s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -73851,6 +78172,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 56.92,
+          "pb_time_str": "56.92",
+          "pb_delta_sec": 3.53,
+          "pb_delta_str": "+3.53s",
+          "is_pb": false,
+          "sb_time_sec": 56.92,
+          "sb_time_str": "56.92",
+          "sb_delta_sec": 3.53,
+          "sb_delta_str": "+3.53s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -73893,6 +78224,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 124.65,
+          "pb_time_str": "2:04.65",
+          "pb_delta_sec": 5.51,
+          "pb_delta_str": "+5.51s",
+          "is_pb": false,
+          "sb_time_sec": 127.32,
+          "sb_time_str": "2:07.32",
+          "sb_delta_sec": 2.84,
+          "sb_delta_str": "+2.84s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -73935,6 +78276,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 52.63,
+          "pb_time_str": "52.63",
+          "pb_delta_sec": 5.22,
+          "pb_delta_str": "+5.22s",
+          "is_pb": false,
+          "sb_time_sec": 53.37,
+          "sb_time_str": "53.37",
+          "sb_delta_sec": 4.48,
+          "sb_delta_str": "+4.48s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -73977,6 +78328,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 105.39,
+          "pb_time_str": "1:45.39",
+          "pb_delta_sec": 3.34,
+          "pb_delta_str": "+3.34s",
+          "is_pb": false,
+          "sb_time_sec": 105.39,
+          "sb_time_str": "1:45.39",
+          "sb_delta_sec": 3.34,
+          "sb_delta_str": "+3.34s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -74019,6 +78380,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 59.75,
+          "pb_time_str": "59.75",
+          "pb_delta_sec": 5.18,
+          "pb_delta_str": "+5.18s",
+          "is_pb": false,
+          "sb_time_sec": 62.02,
+          "sb_time_str": "1:02.02",
+          "sb_delta_sec": 2.91,
+          "sb_delta_str": "+2.91s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -74061,9 +78432,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 133.75,
+          "pb_time_str": "2:13.75",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 133.75,
+          "sb_time_str": "2:13.75",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-depauw-vs-rose-hulman",
@@ -74103,6 +78490,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 113.01,
+          "pb_time_str": "1:53.01",
+          "pb_delta_sec": 6.28,
+          "pb_delta_str": "+6.28s",
+          "is_pb": false,
+          "sb_time_sec": 113.01,
+          "sb_time_str": "1:53.01",
+          "sb_delta_sec": 6.28,
+          "sb_delta_str": "+6.28s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -74145,6 +78542,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 118.4,
+          "pb_time_str": "1:58.40",
+          "pb_delta_sec": 4.5,
+          "pb_delta_str": "+4.50s",
+          "is_pb": false,
+          "sb_time_sec": 118.4,
+          "sb_time_str": "1:58.40",
+          "sb_delta_sec": 4.5,
+          "sb_delta_str": "+4.50s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -74187,6 +78594,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 74.34,
+          "pb_time_str": "1:14.34",
+          "pb_delta_sec": 0.96,
+          "pb_delta_str": "+0.96s",
+          "is_pb": false,
+          "sb_time_sec": 74.34,
+          "sb_time_str": "1:14.34",
+          "sb_delta_sec": 0.96,
+          "sb_delta_str": "+0.96s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -74229,6 +78646,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 64.49,
+          "pb_time_str": "1:04.49",
+          "pb_delta_sec": 2.79,
+          "pb_delta_str": "+2.79s",
+          "is_pb": false,
+          "sb_time_sec": 65.1,
+          "sb_time_str": "1:05.10",
+          "sb_delta_sec": 2.18,
+          "sb_delta_str": "+2.18s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -74271,6 +78698,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 108.25,
+          "pb_time_str": "1:48.25",
+          "pb_delta_sec": 2.41,
+          "pb_delta_str": "+2.41s",
+          "is_pb": false,
+          "sb_time_sec": 108.25,
+          "sb_time_str": "1:48.25",
+          "sb_delta_sec": 2.41,
+          "sb_delta_str": "+2.41s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -74313,6 +78750,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 119.32,
+          "pb_time_str": "1:59.32",
+          "pb_delta_sec": 4.77,
+          "pb_delta_str": "+4.77s",
+          "is_pb": false,
+          "sb_time_sec": 119.32,
+          "sb_time_str": "1:59.32",
+          "sb_delta_sec": 4.77,
+          "sb_delta_str": "+4.77s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -74355,6 +78802,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 115.35,
+          "pb_time_str": "1:55.35",
+          "pb_delta_sec": 5.34,
+          "pb_delta_str": "+5.34s",
+          "is_pb": false,
+          "sb_time_sec": 115.35,
+          "sb_time_str": "1:55.35",
+          "sb_delta_sec": 5.34,
+          "sb_delta_str": "+5.34s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -74397,9 +78854,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 108.76,
+          "pb_time_str": "1:48.76",
+          "pb_delta_sec": 3.64,
+          "pb_delta_str": "+3.64s",
+          "is_pb": false,
+          "sb_time_sec": 112.4,
+          "sb_time_str": "1:52.40",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-depauw-vs-rose-hulman",
@@ -74439,6 +78912,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 117.45,
+          "pb_time_str": "1:57.45",
+          "pb_delta_sec": 6.38,
+          "pb_delta_str": "+6.38s",
+          "is_pb": false,
+          "sb_time_sec": 119.82,
+          "sb_time_str": "1:59.82",
+          "sb_delta_sec": 4.01,
+          "sb_delta_str": "+4.01s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -74481,6 +78964,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 64.3,
+          "pb_time_str": "1:04.30",
+          "pb_delta_sec": 4.69,
+          "pb_delta_str": "+4.69s",
+          "is_pb": false,
+          "sb_time_sec": 64.98,
+          "sb_time_str": "1:04.98",
+          "sb_delta_sec": 4.01,
+          "sb_delta_str": "+4.01s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -74523,6 +79016,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 130.26,
+          "pb_time_str": "2:10.26",
+          "pb_delta_sec": 9.76,
+          "pb_delta_str": "+9.76s",
+          "is_pb": false,
+          "sb_time_sec": 130.26,
+          "sb_time_str": "2:10.26",
+          "sb_delta_sec": 9.76,
+          "sb_delta_str": "+9.76s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -74565,6 +79068,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 118.54,
+          "pb_time_str": "1:58.54",
+          "pb_delta_sec": 4.48,
+          "pb_delta_str": "+4.48s",
+          "is_pb": false,
+          "sb_time_sec": 118.54,
+          "sb_time_str": "1:58.54",
+          "sb_delta_sec": 4.48,
+          "sb_delta_str": "+4.48s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -74607,6 +79120,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 132.25,
+          "pb_time_str": "2:12.25",
+          "pb_delta_sec": 7.18,
+          "pb_delta_str": "+7.18s",
+          "is_pb": false,
+          "sb_time_sec": 132.25,
+          "sb_time_str": "2:12.25",
+          "sb_delta_sec": 7.18,
+          "sb_delta_str": "+7.18s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -74649,6 +79172,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 119.98,
+          "pb_time_str": "1:59.98",
+          "pb_delta_sec": 7.24,
+          "pb_delta_str": "+7.24s",
+          "is_pb": false,
+          "sb_time_sec": 119.98,
+          "sb_time_str": "1:59.98",
+          "sb_delta_sec": 7.24,
+          "sb_delta_str": "+7.24s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -74691,6 +79224,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 117.68,
+          "pb_time_str": "1:57.68",
+          "pb_delta_sec": 9.86,
+          "pb_delta_str": "+9.86s",
+          "is_pb": false,
+          "sb_time_sec": 119.19,
+          "sb_time_str": "1:59.19",
+          "sb_delta_sec": 8.35,
+          "sb_delta_str": "+8.35s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -74733,6 +79276,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 115.09,
+          "pb_time_str": "1:55.09",
+          "pb_delta_sec": 9.96,
+          "pb_delta_str": "+9.96s",
+          "is_pb": false,
+          "sb_time_sec": 119.12,
+          "sb_time_str": "1:59.12",
+          "sb_delta_sec": 5.93,
+          "sb_delta_str": "+5.93s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -74775,6 +79328,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 116.95,
+          "pb_time_str": "1:56.95",
+          "pb_delta_sec": 8.45,
+          "pb_delta_str": "+8.45s",
+          "is_pb": false,
+          "sb_time_sec": 122.93,
+          "sb_time_str": "2:02.93",
+          "sb_delta_sec": 2.47,
+          "sb_delta_str": "+2.47s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -74817,6 +79380,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 123.82,
+          "pb_time_str": "2:03.82",
+          "pb_delta_sec": 1.67,
+          "pb_delta_str": "+1.67s",
+          "is_pb": false,
+          "sb_time_sec": 123.82,
+          "sb_time_str": "2:03.82",
+          "sb_delta_sec": 1.67,
+          "sb_delta_str": "+1.67s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -74859,6 +79432,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 133.89,
+          "pb_time_str": "2:13.89",
+          "pb_delta_sec": 5.5,
+          "pb_delta_str": "+5.50s",
+          "is_pb": false,
+          "sb_time_sec": 135.53,
+          "sb_time_str": "2:15.53",
+          "sb_delta_sec": 3.86,
+          "sb_delta_str": "+3.86s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -74901,6 +79484,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 133.38,
+          "pb_time_str": "2:13.38",
+          "pb_delta_sec": 8.59,
+          "pb_delta_str": "+8.59s",
+          "is_pb": false,
+          "sb_time_sec": 133.38,
+          "sb_time_str": "2:13.38",
+          "sb_delta_sec": 8.59,
+          "sb_delta_str": "+8.59s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -74943,6 +79536,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 135.17,
+          "pb_time_str": "2:15.17",
+          "pb_delta_sec": 5.76,
+          "pb_delta_str": "+5.76s",
+          "is_pb": false,
+          "sb_time_sec": 135.17,
+          "sb_time_str": "2:15.17",
+          "sb_delta_sec": 5.76,
+          "sb_delta_str": "+5.76s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -74985,6 +79588,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 129.31,
+          "pb_time_str": "2:09.31",
+          "pb_delta_sec": 8.29,
+          "pb_delta_str": "+8.29s",
+          "is_pb": false,
+          "sb_time_sec": 131.32,
+          "sb_time_str": "2:11.32",
+          "sb_delta_sec": 6.28,
+          "sb_delta_str": "+6.28s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -75027,6 +79640,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 127.95,
+          "pb_time_str": "2:07.95",
+          "pb_delta_sec": 12.14,
+          "pb_delta_str": "+12.14s",
+          "is_pb": false,
+          "sb_time_sec": 127.95,
+          "sb_time_str": "2:07.95",
+          "sb_delta_sec": 12.14,
+          "sb_delta_str": "+12.14s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -75069,6 +79692,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 115.3,
+          "pb_time_str": "1:55.30",
+          "pb_delta_sec": 11.97,
+          "pb_delta_str": "+11.97s",
+          "is_pb": false,
+          "sb_time_sec": 117.6,
+          "sb_time_str": "1:57.60",
+          "sb_delta_sec": 9.67,
+          "sb_delta_str": "+9.67s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -75111,6 +79744,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 120.83,
+          "pb_time_str": "2:00.83",
+          "pb_delta_sec": 7.67,
+          "pb_delta_str": "+7.67s",
+          "is_pb": false,
+          "sb_time_sec": 122.56,
+          "sb_time_str": "2:02.56",
+          "sb_delta_sec": 5.94,
+          "sb_delta_str": "+5.94s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -75153,6 +79796,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 135.4,
+          "pb_time_str": "2:15.40",
+          "pb_delta_sec": 10.81,
+          "pb_delta_str": "+10.81s",
+          "is_pb": false,
+          "sb_time_sec": 140.23,
+          "sb_time_str": "2:20.23",
+          "sb_delta_sec": 5.98,
+          "sb_delta_str": "+5.98s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -75195,6 +79848,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 118.05,
+          "pb_time_str": "1:58.05",
+          "pb_delta_sec": 11.64,
+          "pb_delta_str": "+11.64s",
+          "is_pb": false,
+          "sb_time_sec": 120.54,
+          "sb_time_str": "2:00.54",
+          "sb_delta_sec": 9.15,
+          "sb_delta_str": "+9.15s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -75237,6 +79900,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 281.26,
+          "pb_time_str": "4:41.26",
+          "pb_delta_sec": 12.1,
+          "pb_delta_str": "+12.10s",
+          "is_pb": false,
+          "sb_time_sec": 281.26,
+          "sb_time_str": "4:41.26",
+          "sb_delta_sec": 12.1,
+          "sb_delta_str": "+12.10s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -75279,6 +79952,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 277.81,
+          "pb_time_str": "4:37.81",
+          "pb_delta_sec": 16.18,
+          "pb_delta_str": "+16.18s",
+          "is_pb": false,
+          "sb_time_sec": 277.81,
+          "sb_time_str": "4:37.81",
+          "sb_delta_sec": 16.18,
+          "sb_delta_str": "+16.18s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -75321,6 +80004,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 137.69,
+          "pb_time_str": "2:17.69",
+          "pb_delta_sec": 11.94,
+          "pb_delta_str": "+11.94s",
+          "is_pb": false,
+          "sb_time_sec": 141.67,
+          "sb_time_str": "2:21.67",
+          "sb_delta_sec": 7.96,
+          "sb_delta_str": "+7.96s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -75363,6 +80056,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 143.23,
+          "pb_time_str": "2:23.23",
+          "pb_delta_sec": 2.99,
+          "pb_delta_str": "+2.99s",
+          "is_pb": false,
+          "sb_time_sec": 143.23,
+          "sb_time_str": "2:23.23",
+          "sb_delta_sec": 2.99,
+          "sb_delta_str": "+2.99s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -75405,6 +80108,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 308.28,
+          "pb_time_str": "5:08.28",
+          "pb_delta_sec": 19.86,
+          "pb_delta_str": "+19.86s",
+          "is_pb": false,
+          "sb_time_sec": 314.07,
+          "sb_time_str": "5:14.07",
+          "sb_delta_sec": 14.07,
+          "sb_delta_str": "+14.07s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -75447,6 +80160,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 138.19,
+          "pb_time_str": "2:18.19",
+          "pb_delta_sec": 12.94,
+          "pb_delta_str": "+12.94s",
+          "is_pb": false,
+          "sb_time_sec": 139.12,
+          "sb_time_str": "2:19.12",
+          "sb_delta_sec": 12.01,
+          "sb_delta_str": "+12.01s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -75489,6 +80212,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 322.27,
+          "pb_time_str": "5:22.27",
+          "pb_delta_sec": 12.5,
+          "pb_delta_str": "+12.50s",
+          "is_pb": false,
+          "sb_time_sec": 322.27,
+          "sb_time_str": "5:22.27",
+          "sb_delta_sec": 12.5,
+          "sb_delta_str": "+12.50s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -75531,6 +80264,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 315.56,
+          "pb_time_str": "5:15.56",
+          "pb_delta_sec": 20.52,
+          "pb_delta_str": "+20.52s",
+          "is_pb": false,
+          "sb_time_sec": 315.56,
+          "sb_time_str": "5:15.56",
+          "sb_delta_sec": 20.52,
+          "sb_delta_str": "+20.52s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -75573,6 +80316,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 293.44,
+          "pb_time_str": "4:53.44",
+          "pb_delta_sec": 23.94,
+          "pb_delta_str": "+23.94s",
+          "is_pb": false,
+          "sb_time_sec": 293.44,
+          "sb_time_str": "4:53.44",
+          "sb_delta_sec": 23.94,
+          "sb_delta_str": "+23.94s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -75615,9 +80368,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 349.3,
+          "pb_time_str": "5:49.30",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 349.3,
+          "sb_time_str": "5:49.30",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-depauw-vs-rose-hulman",
@@ -75657,6 +80426,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 588.41,
+          "pb_time_str": "9:48.41",
+          "pb_delta_sec": 14.46,
+          "pb_delta_str": "+14.46s",
+          "is_pb": false,
+          "sb_time_sec": 588.41,
+          "sb_time_str": "9:48.41",
+          "sb_delta_sec": 14.46,
+          "sb_delta_str": "+14.46s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -75699,6 +80478,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 582.86,
+          "pb_time_str": "9:42.86",
+          "pb_delta_sec": 24.77,
+          "pb_delta_str": "+24.77s",
+          "is_pb": false,
+          "sb_time_sec": 595.51,
+          "sb_time_str": "9:55.51",
+          "sb_delta_sec": 12.12,
+          "sb_delta_str": "+12.12s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -75741,6 +80530,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 624.4,
+          "pb_time_str": "10:24.40",
+          "pb_delta_sec": 0.24,
+          "pb_delta_str": "+0.24s",
+          "is_pb": false,
+          "sb_time_sec": 624.4,
+          "sb_time_str": "10:24.40",
+          "sb_delta_sec": 0.24,
+          "sb_delta_str": "+0.24s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -75783,6 +80582,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 629.76,
+          "pb_time_str": "10:29.76",
+          "pb_delta_sec": 42.43,
+          "pb_delta_str": "+42.43s",
+          "is_pb": false,
+          "sb_time_sec": 636.66,
+          "sb_time_str": "10:36.66",
+          "sb_delta_sec": 35.53,
+          "sb_delta_str": "+35.53s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -75825,6 +80634,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 645.43,
+          "pb_time_str": "10:45.43",
+          "pb_delta_sec": 55.96,
+          "pb_delta_str": "+55.96s",
+          "is_pb": false,
+          "sb_time_sec": 671.08,
+          "sb_time_str": "11:11.08",
+          "sb_delta_sec": 30.31,
+          "sb_delta_str": "+30.31s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -75847,7 +80666,9 @@ window.DPU_SWIM_DATA = {
         "nationals_invite": 0,
         "ncac_top": 7,
         "ncac_a_final": 4,
-        "on_bubble": 5
+        "on_bubble": 5,
+        "pb_count": 21,
+        "sb_count": 38
       },
       "entries": [
         {
@@ -75888,6 +80709,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": true,
           "is_on_bubble": false,
+          "pb_time_sec": null,
+          "pb_time_str": "\u2014",
+          "pb_delta_sec": null,
+          "pb_delta_str": "\u2014",
+          "is_pb": false,
+          "sb_time_sec": null,
+          "sb_time_str": "\u2014",
+          "sb_delta_sec": null,
+          "sb_delta_str": "\u2014",
+          "is_sb": false,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -75936,6 +80767,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": true,
           "is_on_bubble": false,
+          "pb_time_sec": null,
+          "pb_time_str": "\u2014",
+          "pb_delta_sec": null,
+          "pb_delta_str": "\u2014",
+          "is_pb": false,
+          "sb_time_sec": null,
+          "sb_time_str": "\u2014",
+          "sb_delta_sec": null,
+          "sb_delta_str": "\u2014",
+          "is_sb": false,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -75984,6 +80825,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": true,
           "is_on_bubble": false,
+          "pb_time_sec": 56.19,
+          "pb_time_str": "56.19",
+          "pb_delta_sec": 1.34,
+          "pb_delta_str": "+1.34s",
+          "is_pb": false,
+          "sb_time_sec": 56.19,
+          "sb_time_str": "56.19",
+          "sb_delta_sec": 1.34,
+          "sb_delta_str": "+1.34s",
+          "is_sb": false,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -76032,6 +80883,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": true,
           "is_on_bubble": false,
+          "pb_time_sec": 110.69,
+          "pb_time_str": "1:50.69",
+          "pb_delta_sec": 3.68,
+          "pb_delta_str": "+3.68s",
+          "is_pb": false,
+          "sb_time_sec": 110.69,
+          "sb_time_str": "1:50.69",
+          "sb_delta_sec": 3.68,
+          "sb_delta_str": "+3.68s",
+          "is_sb": false,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -76080,6 +80941,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 58.27,
+          "pb_time_str": "58.27",
+          "pb_delta_sec": 0.71,
+          "pb_delta_str": "+0.71s",
+          "is_pb": false,
+          "sb_time_sec": 58.27,
+          "sb_time_str": "58.27",
+          "sb_delta_sec": 0.71,
+          "sb_delta_str": "+0.71s",
+          "is_sb": false,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -76128,6 +80999,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 49.55,
+          "pb_time_str": "49.55",
+          "pb_delta_sec": 1.11,
+          "pb_delta_str": "+1.11s",
+          "is_pb": false,
+          "sb_time_sec": 49.55,
+          "sb_time_str": "49.55",
+          "sb_delta_sec": 1.11,
+          "sb_delta_str": "+1.11s",
+          "is_sb": false,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -76176,6 +81057,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": true,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 24.05,
+          "pb_time_str": "24.05",
+          "pb_delta_sec": 0.18,
+          "pb_delta_str": "+0.18s",
+          "is_pb": false,
+          "sb_time_sec": 24.05,
+          "sb_time_str": "24.05",
+          "sb_delta_sec": 0.18,
+          "sb_delta_str": "+0.18s",
+          "is_sb": false,
           "is_notable": true,
           "primary_tier": "NCAC_TOP",
           "badges": [
@@ -76224,6 +81115,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": true,
+          "pb_time_sec": 23.77,
+          "pb_time_str": "23.77",
+          "pb_delta_sec": 0.95,
+          "pb_delta_str": "+0.95s",
+          "is_pb": false,
+          "sb_time_sec": 24.53,
+          "sb_time_str": "24.53",
+          "sb_delta_sec": 0.19,
+          "sb_delta_str": "+0.19s",
+          "is_sb": false,
           "is_notable": true,
           "primary_tier": "BUBBLE",
           "badges": [
@@ -76272,6 +81173,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": true,
+          "pb_time_sec": 52.38,
+          "pb_time_str": "52.38",
+          "pb_delta_sec": 1.24,
+          "pb_delta_str": "+1.24s",
+          "is_pb": false,
+          "sb_time_sec": 52.38,
+          "sb_time_str": "52.38",
+          "sb_delta_sec": 1.24,
+          "sb_delta_str": "+1.24s",
+          "is_sb": false,
           "is_notable": true,
           "primary_tier": "BUBBLE",
           "badges": [
@@ -76320,6 +81231,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": true,
+          "pb_time_sec": 53.65,
+          "pb_time_str": "53.65",
+          "pb_delta_sec": 0.67,
+          "pb_delta_str": "+0.67s",
+          "is_pb": false,
+          "sb_time_sec": 54.32,
+          "sb_time_str": "54.32",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "BUBBLE",
           "badges": [
@@ -76327,6 +81248,11 @@ window.DPU_SWIM_DATA = {
               "id": "bubble",
               "label": "Bubble: NCAC Top 16 (+0.76s)",
               "tone": "purple"
+            },
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
             }
           ]
         },
@@ -76368,6 +81294,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": true,
+          "pb_time_sec": 115.95,
+          "pb_time_str": "1:55.95",
+          "pb_delta_sec": 2.19,
+          "pb_delta_str": "+2.19s",
+          "is_pb": false,
+          "sb_time_sec": 118.14,
+          "sb_time_str": "1:58.14",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "BUBBLE",
           "badges": [
@@ -76375,6 +81311,11 @@ window.DPU_SWIM_DATA = {
               "id": "bubble",
               "label": "Bubble: NCAC Top 16 (+1.72s)",
               "tone": "purple"
+            },
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
             }
           ]
         },
@@ -76416,6 +81357,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": true,
+          "pb_time_sec": 130.26,
+          "pb_time_str": "2:10.26",
+          "pb_delta_sec": 4.04,
+          "pb_delta_str": "+4.04s",
+          "is_pb": false,
+          "sb_time_sec": 130.26,
+          "sb_time_str": "2:10.26",
+          "sb_delta_sec": 4.04,
+          "sb_delta_str": "+4.04s",
+          "is_sb": false,
           "is_notable": true,
           "primary_tier": "BUBBLE",
           "badges": [
@@ -76464,9 +81415,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 21.41,
+          "pb_time_str": "21.41",
+          "pb_delta_sec": 0.11,
+          "pb_delta_str": "+0.11s",
+          "is_pb": false,
+          "sb_time_sec": 21.52,
+          "sb_time_str": "21.52",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-dan-ross-intercollegiates",
@@ -76506,6 +81473,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 21.41,
+          "pb_time_str": "21.41",
+          "pb_delta_sec": 0.2,
+          "pb_delta_str": "+0.20s",
+          "is_pb": false,
+          "sb_time_sec": 21.44,
+          "sb_time_str": "21.44",
+          "sb_delta_sec": 0.17,
+          "sb_delta_str": "+0.17s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -76548,9 +81525,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 21.72,
+          "pb_time_str": "21.72",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 21.72,
+          "sb_time_str": "21.72",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-dan-ross-intercollegiates",
@@ -76590,6 +81583,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 21.69,
+          "pb_time_str": "21.69",
+          "pb_delta_sec": 0.24,
+          "pb_delta_str": "+0.24s",
+          "is_pb": false,
+          "sb_time_sec": 21.69,
+          "sb_time_str": "21.69",
+          "sb_delta_sec": 0.24,
+          "sb_delta_str": "+0.24s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -76632,6 +81635,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 21.25,
+          "pb_time_str": "21.25",
+          "pb_delta_sec": 0.7,
+          "pb_delta_str": "+0.70s",
+          "is_pb": false,
+          "sb_time_sec": 21.3,
+          "sb_time_str": "21.30",
+          "sb_delta_sec": 0.65,
+          "sb_delta_str": "+0.65s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -76674,6 +81687,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 25.14,
+          "pb_time_str": "25.14",
+          "pb_delta_sec": 0.17,
+          "pb_delta_str": "+0.17s",
+          "is_pb": false,
+          "sb_time_sec": 25.14,
+          "sb_time_str": "25.14",
+          "sb_delta_sec": 0.17,
+          "sb_delta_str": "+0.17s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -76716,6 +81739,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 46.38,
+          "pb_time_str": "46.38",
+          "pb_delta_sec": 0.25,
+          "pb_delta_str": "+0.25s",
+          "is_pb": false,
+          "sb_time_sec": 46.38,
+          "sb_time_str": "46.38",
+          "sb_delta_sec": 0.25,
+          "sb_delta_str": "+0.25s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -76758,6 +81791,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 21.75,
+          "pb_time_str": "21.75",
+          "pb_delta_sec": 0.82,
+          "pb_delta_str": "+0.82s",
+          "is_pb": false,
+          "sb_time_sec": 21.75,
+          "sb_time_str": "21.75",
+          "sb_delta_sec": 0.82,
+          "sb_delta_str": "+0.82s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -76800,6 +81843,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 25.23,
+          "pb_time_str": "25.23",
+          "pb_delta_sec": 0.53,
+          "pb_delta_str": "+0.53s",
+          "is_pb": false,
+          "sb_time_sec": 25.23,
+          "sb_time_str": "25.23",
+          "sb_delta_sec": 0.53,
+          "sb_delta_str": "+0.53s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -76842,9 +81895,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 22.8,
+          "pb_time_str": "22.80",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 22.8,
+          "sb_time_str": "22.80",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-dan-ross-intercollegiates",
@@ -76884,6 +81953,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 25.62,
+          "pb_time_str": "25.62",
+          "pb_delta_sec": 0.41,
+          "pb_delta_str": "+0.41s",
+          "is_pb": false,
+          "sb_time_sec": 25.62,
+          "sb_time_str": "25.62",
+          "sb_delta_sec": 0.41,
+          "sb_delta_str": "+0.41s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -76926,6 +82005,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 22.32,
+          "pb_time_str": "22.32",
+          "pb_delta_sec": 0.84,
+          "pb_delta_str": "+0.84s",
+          "is_pb": false,
+          "sb_time_sec": 22.69,
+          "sb_time_str": "22.69",
+          "sb_delta_sec": 0.47,
+          "sb_delta_str": "+0.47s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -76968,9 +82057,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 26.38,
+          "pb_time_str": "26.38",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 26.38,
+          "sb_time_str": "26.38",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-dan-ross-intercollegiates",
@@ -77010,6 +82115,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 24.72,
+          "pb_time_str": "24.72",
+          "pb_delta_sec": 1.7,
+          "pb_delta_str": "+1.70s",
+          "is_pb": false,
+          "sb_time_sec": 25.08,
+          "sb_time_str": "25.08",
+          "sb_delta_sec": 1.34,
+          "sb_delta_str": "+1.34s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -77052,6 +82167,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 47.43,
+          "pb_time_str": "47.43",
+          "pb_delta_sec": 0.3,
+          "pb_delta_str": "+0.30s",
+          "is_pb": false,
+          "sb_time_sec": 47.43,
+          "sb_time_str": "47.43",
+          "sb_delta_sec": 0.3,
+          "sb_delta_str": "+0.30s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -77094,9 +82219,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 25.91,
+          "pb_time_str": "25.91",
+          "pb_delta_sec": 0.57,
+          "pb_delta_str": "+0.57s",
+          "is_pb": false,
+          "sb_time_sec": 26.48,
+          "sb_time_str": "26.48",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-dan-ross-intercollegiates",
@@ -77136,6 +82277,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 22.19,
+          "pb_time_str": "22.19",
+          "pb_delta_sec": 1.18,
+          "pb_delta_str": "+1.18s",
+          "is_pb": false,
+          "sb_time_sec": 22.19,
+          "sb_time_str": "22.19",
+          "sb_delta_sec": 1.18,
+          "sb_delta_str": "+1.18s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -77178,9 +82329,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 53.5,
+          "pb_time_str": "53.50",
+          "pb_delta_sec": 0.96,
+          "pb_delta_str": "+0.96s",
+          "is_pb": false,
+          "sb_time_sec": 54.46,
+          "sb_time_str": "54.46",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-dan-ross-intercollegiates",
@@ -77220,6 +82387,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 26.29,
+          "pb_time_str": "26.29",
+          "pb_delta_sec": 0.6,
+          "pb_delta_str": "+0.60s",
+          "is_pb": false,
+          "sb_time_sec": 26.29,
+          "sb_time_str": "26.29",
+          "sb_delta_sec": 0.6,
+          "sb_delta_str": "+0.60s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -77262,6 +82439,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 25.29,
+          "pb_time_str": "25.29",
+          "pb_delta_sec": 1.68,
+          "pb_delta_str": "+1.68s",
+          "is_pb": false,
+          "sb_time_sec": 25.29,
+          "sb_time_str": "25.29",
+          "sb_delta_sec": 1.68,
+          "sb_delta_str": "+1.68s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -77304,9 +82491,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 53.67,
+          "pb_time_str": "53.67",
+          "pb_delta_sec": 1.04,
+          "pb_delta_str": "+1.04s",
+          "is_pb": false,
+          "sb_time_sec": 54.71,
+          "sb_time_str": "54.71",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-dan-ross-intercollegiates",
@@ -77346,6 +82549,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 46.07,
+          "pb_time_str": "46.07",
+          "pb_delta_sec": 2.27,
+          "pb_delta_str": "+2.27s",
+          "is_pb": false,
+          "sb_time_sec": 46.18,
+          "sb_time_str": "46.18",
+          "sb_delta_sec": 2.16,
+          "sb_delta_str": "+2.16s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -77388,6 +82601,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 25.18,
+          "pb_time_str": "25.18",
+          "pb_delta_sec": 1.88,
+          "pb_delta_str": "+1.88s",
+          "is_pb": false,
+          "sb_time_sec": 26.14,
+          "sb_time_str": "26.14",
+          "sb_delta_sec": 0.92,
+          "sb_delta_str": "+0.92s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -77430,9 +82653,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 24.01,
+          "pb_time_str": "24.01",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 24.01,
+          "sb_time_str": "24.01",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-dan-ross-intercollegiates",
@@ -77472,6 +82711,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 47.89,
+          "pb_time_str": "47.89",
+          "pb_delta_sec": 0.61,
+          "pb_delta_str": "+0.61s",
+          "is_pb": false,
+          "sb_time_sec": 47.89,
+          "sb_time_str": "47.89",
+          "sb_delta_sec": 0.61,
+          "sb_delta_str": "+0.61s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -77514,6 +82763,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 22.45,
+          "pb_time_str": "22.45",
+          "pb_delta_sec": 1.6,
+          "pb_delta_str": "+1.60s",
+          "is_pb": false,
+          "sb_time_sec": 22.6,
+          "sb_time_str": "22.60",
+          "sb_delta_sec": 1.45,
+          "sb_delta_str": "+1.45s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -77556,9 +82815,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 27.44,
+          "pb_time_str": "27.44",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 27.44,
+          "sb_time_str": "27.44",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-dan-ross-intercollegiates",
@@ -77598,6 +82873,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 25.28,
+          "pb_time_str": "25.28",
+          "pb_delta_sec": 2.18,
+          "pb_delta_str": "+2.18s",
+          "is_pb": false,
+          "sb_time_sec": 25.31,
+          "sb_time_str": "25.31",
+          "sb_delta_sec": 2.15,
+          "sb_delta_str": "+2.15s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -77640,6 +82925,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 57.09,
+          "pb_time_str": "57.09",
+          "pb_delta_sec": 1.94,
+          "pb_delta_str": "+1.94s",
+          "is_pb": false,
+          "sb_time_sec": 57.2,
+          "sb_time_str": "57.20",
+          "sb_delta_sec": 1.83,
+          "sb_delta_str": "+1.83s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -77682,6 +82977,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 59.31,
+          "pb_time_str": "59.31",
+          "pb_delta_sec": 1.29,
+          "pb_delta_str": "+1.29s",
+          "is_pb": false,
+          "sb_time_sec": 59.31,
+          "sb_time_str": "59.31",
+          "sb_delta_sec": 1.29,
+          "sb_delta_str": "+1.29s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -77724,6 +83029,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 47.17,
+          "pb_time_str": "47.17",
+          "pb_delta_sec": 1.81,
+          "pb_delta_str": "+1.81s",
+          "is_pb": false,
+          "sb_time_sec": 47.54,
+          "sb_time_str": "47.54",
+          "sb_delta_sec": 1.44,
+          "sb_delta_str": "+1.44s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -77766,6 +83081,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 55.22,
+          "pb_time_str": "55.22",
+          "pb_delta_sec": 0.26,
+          "pb_delta_str": "+0.26s",
+          "is_pb": false,
+          "sb_time_sec": 55.22,
+          "sb_time_str": "55.22",
+          "sb_delta_sec": 0.26,
+          "sb_delta_str": "+0.26s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -77808,6 +83133,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 27.12,
+          "pb_time_str": "27.12",
+          "pb_delta_sec": 0.95,
+          "pb_delta_str": "+0.95s",
+          "is_pb": false,
+          "sb_time_sec": 27.12,
+          "sb_time_str": "27.12",
+          "sb_delta_sec": 0.95,
+          "sb_delta_str": "+0.95s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -77850,9 +83185,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 24.91,
+          "pb_time_str": "24.91",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 24.91,
+          "sb_time_str": "24.91",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-dan-ross-intercollegiates",
@@ -77892,6 +83243,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 51.41,
+          "pb_time_str": "51.41",
+          "pb_delta_sec": 2.38,
+          "pb_delta_str": "+2.38s",
+          "is_pb": false,
+          "sb_time_sec": 51.41,
+          "sb_time_str": "51.41",
+          "sb_delta_sec": 2.38,
+          "sb_delta_str": "+2.38s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -77934,6 +83295,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 49.14,
+          "pb_time_str": "49.14",
+          "pb_delta_sec": 0.31,
+          "pb_delta_str": "+0.31s",
+          "is_pb": false,
+          "sb_time_sec": 49.14,
+          "sb_time_str": "49.14",
+          "sb_delta_sec": 0.31,
+          "sb_delta_str": "+0.31s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -77976,6 +83347,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 55.75,
+          "pb_time_str": "55.75",
+          "pb_delta_sec": 0.35,
+          "pb_delta_str": "+0.35s",
+          "is_pb": false,
+          "sb_time_sec": 55.75,
+          "sb_time_str": "55.75",
+          "sb_delta_sec": 0.35,
+          "sb_delta_str": "+0.35s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -78018,6 +83399,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 27.34,
+          "pb_time_str": "27.34",
+          "pb_delta_sec": 1.07,
+          "pb_delta_str": "+1.07s",
+          "is_pb": false,
+          "sb_time_sec": 27.34,
+          "sb_time_str": "27.34",
+          "sb_delta_sec": 1.07,
+          "sb_delta_str": "+1.07s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -78060,9 +83451,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 56.18,
+          "pb_time_str": "56.18",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 56.18,
+          "sb_time_str": "56.18",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-dan-ross-intercollegiates",
@@ -78102,6 +83509,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 53.34,
+          "pb_time_str": "53.34",
+          "pb_delta_sec": 0.87,
+          "pb_delta_str": "+0.87s",
+          "is_pb": false,
+          "sb_time_sec": 53.34,
+          "sb_time_str": "53.34",
+          "sb_delta_sec": 0.87,
+          "sb_delta_str": "+0.87s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -78144,9 +83561,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 24.37,
+          "pb_time_str": "24.37",
+          "pb_delta_sec": 1.06,
+          "pb_delta_str": "+1.06s",
+          "is_pb": false,
+          "sb_time_sec": 25.43,
+          "sb_time_str": "25.43",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-dan-ross-intercollegiates",
@@ -78186,9 +83619,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 49.98,
+          "pb_time_str": "49.98",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 49.98,
+          "sb_time_str": "49.98",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-dan-ross-intercollegiates",
@@ -78228,9 +83677,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 56.44,
+          "pb_time_str": "56.44",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 56.44,
+          "sb_time_str": "56.44",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-dan-ross-intercollegiates",
@@ -78270,6 +83735,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 52.34,
+          "pb_time_str": "52.34",
+          "pb_delta_sec": 1.37,
+          "pb_delta_str": "+1.37s",
+          "is_pb": false,
+          "sb_time_sec": 52.34,
+          "sb_time_str": "52.34",
+          "sb_delta_sec": 1.37,
+          "sb_delta_str": "+1.37s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -78312,6 +83787,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 49.54,
+          "pb_time_str": "49.54",
+          "pb_delta_sec": 0.69,
+          "pb_delta_str": "+0.69s",
+          "is_pb": false,
+          "sb_time_sec": 49.86,
+          "sb_time_str": "49.86",
+          "sb_delta_sec": 0.37,
+          "sb_delta_str": "+0.37s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -78354,6 +83839,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 56.92,
+          "pb_time_str": "56.92",
+          "pb_delta_sec": 0.15,
+          "pb_delta_str": "+0.15s",
+          "is_pb": false,
+          "sb_time_sec": 56.92,
+          "sb_time_str": "56.92",
+          "sb_delta_sec": 0.15,
+          "sb_delta_str": "+0.15s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -78396,6 +83891,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 58.64,
+          "pb_time_str": "58.64",
+          "pb_delta_sec": 2.25,
+          "pb_delta_str": "+2.25s",
+          "is_pb": false,
+          "sb_time_sec": 59.61,
+          "sb_time_str": "59.61",
+          "sb_delta_sec": 1.28,
+          "sb_delta_str": "+1.28s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -78438,9 +83943,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 57.12,
+          "pb_time_str": "57.12",
+          "pb_delta_sec": 0.1,
+          "pb_delta_str": "+0.10s",
+          "is_pb": false,
+          "sb_time_sec": 57.22,
+          "sb_time_str": "57.22",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-dan-ross-intercollegiates",
@@ -78480,6 +84001,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 54.52,
+          "pb_time_str": "54.52",
+          "pb_delta_sec": 2.71,
+          "pb_delta_str": "+2.71s",
+          "is_pb": false,
+          "sb_time_sec": 55.01,
+          "sb_time_str": "55.01",
+          "sb_delta_sec": 2.22,
+          "sb_delta_str": "+2.22s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -78522,9 +84053,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 60.9,
+          "pb_time_str": "1:00.90",
+          "pb_delta_sec": 0.22,
+          "pb_delta_str": "+0.22s",
+          "is_pb": false,
+          "sb_time_sec": 61.12,
+          "sb_time_str": "1:01.12",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-dan-ross-intercollegiates",
@@ -78564,6 +84111,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 61.41,
+          "pb_time_str": "1:01.41",
+          "pb_delta_sec": 1.24,
+          "pb_delta_str": "+1.24s",
+          "is_pb": false,
+          "sb_time_sec": 61.41,
+          "sb_time_str": "1:01.41",
+          "sb_delta_sec": 1.24,
+          "sb_delta_str": "+1.24s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -78606,6 +84163,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 114.29,
+          "pb_time_str": "1:54.29",
+          "pb_delta_sec": 1.77,
+          "pb_delta_str": "+1.77s",
+          "is_pb": false,
+          "sb_time_sec": 114.29,
+          "sb_time_str": "1:54.29",
+          "sb_delta_sec": 1.77,
+          "sb_delta_str": "+1.77s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -78648,9 +84215,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 51.24,
+          "pb_time_str": "51.24",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 51.24,
+          "sb_time_str": "51.24",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-dan-ross-intercollegiates",
@@ -78690,9 +84273,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 57.7,
+          "pb_time_str": "57.70",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 57.7,
+          "sb_time_str": "57.70",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-dan-ross-intercollegiates",
@@ -78732,6 +84331,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 51.16,
+          "pb_time_str": "51.16",
+          "pb_delta_sec": 0.18,
+          "pb_delta_str": "+0.18s",
+          "is_pb": false,
+          "sb_time_sec": 51.16,
+          "sb_time_str": "51.16",
+          "sb_delta_sec": 0.18,
+          "sb_delta_str": "+0.18s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -78774,6 +84383,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 53.82,
+          "pb_time_str": "53.82",
+          "pb_delta_sec": 1.95,
+          "pb_delta_str": "+1.95s",
+          "is_pb": false,
+          "sb_time_sec": 54.35,
+          "sb_time_str": "54.35",
+          "sb_delta_sec": 1.42,
+          "sb_delta_str": "+1.42s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -78816,9 +84435,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 57.5,
+          "pb_time_str": "57.50",
+          "pb_delta_sec": 0.36,
+          "pb_delta_str": "+0.36s",
+          "is_pb": false,
+          "sb_time_sec": 57.86,
+          "sb_time_str": "57.86",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-dan-ross-intercollegiates",
@@ -78858,6 +84493,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 118.4,
+          "pb_time_str": "1:58.40",
+          "pb_delta_sec": 0.21,
+          "pb_delta_str": "+0.21s",
+          "is_pb": false,
+          "sb_time_sec": 118.4,
+          "sb_time_str": "1:58.40",
+          "sb_delta_sec": 0.21,
+          "sb_delta_str": "+0.21s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -78900,6 +84545,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 60.98,
+          "pb_time_str": "1:00.98",
+          "pb_delta_sec": 1.51,
+          "pb_delta_str": "+1.51s",
+          "is_pb": false,
+          "sb_time_sec": 60.98,
+          "sb_time_str": "1:00.98",
+          "sb_delta_sec": 1.51,
+          "sb_delta_str": "+1.51s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -78942,6 +84597,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 52.63,
+          "pb_time_str": "52.63",
+          "pb_delta_sec": 2.62,
+          "pb_delta_str": "+2.62s",
+          "is_pb": false,
+          "sb_time_sec": 53.37,
+          "sb_time_str": "53.37",
+          "sb_delta_sec": 1.88,
+          "sb_delta_str": "+1.88s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -78984,6 +84649,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 60.49,
+          "pb_time_str": "1:00.49",
+          "pb_delta_sec": 2.13,
+          "pb_delta_str": "+2.13s",
+          "is_pb": false,
+          "sb_time_sec": 60.49,
+          "sb_time_str": "1:00.49",
+          "sb_delta_sec": 2.13,
+          "sb_delta_str": "+2.13s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -79026,6 +84701,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 49.88,
+          "pb_time_str": "49.88",
+          "pb_delta_sec": 1.83,
+          "pb_delta_str": "+1.83s",
+          "is_pb": false,
+          "sb_time_sec": 49.88,
+          "sb_time_str": "49.88",
+          "sb_delta_sec": 1.83,
+          "sb_delta_str": "+1.83s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -79068,9 +84753,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 59.75,
+          "pb_time_str": "59.75",
+          "pb_delta_sec": 2.27,
+          "pb_delta_str": "+2.27s",
+          "is_pb": false,
+          "sb_time_sec": 62.02,
+          "sb_time_str": "1:02.02",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-dan-ross-intercollegiates",
@@ -79110,9 +84811,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 55.62,
+          "pb_time_str": "55.62",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 55.62,
+          "sb_time_str": "55.62",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-dan-ross-intercollegiates",
@@ -79152,9 +84869,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 56.51,
+          "pb_time_str": "56.51",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 56.51,
+          "sb_time_str": "56.51",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-dan-ross-intercollegiates",
@@ -79194,9 +84927,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 62.55,
+          "pb_time_str": "1:02.55",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 62.55,
+          "sb_time_str": "1:02.55",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-dan-ross-intercollegiates",
@@ -79236,6 +84985,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 53.75,
+          "pb_time_str": "53.75",
+          "pb_delta_sec": 3.12,
+          "pb_delta_str": "+3.12s",
+          "is_pb": false,
+          "sb_time_sec": 54.6,
+          "sb_time_str": "54.60",
+          "sb_delta_sec": 2.27,
+          "sb_delta_str": "+2.27s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -79278,6 +85037,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 52.24,
+          "pb_time_str": "52.24",
+          "pb_delta_sec": 4.06,
+          "pb_delta_str": "+4.06s",
+          "is_pb": false,
+          "sb_time_sec": 53.16,
+          "sb_time_str": "53.16",
+          "sb_delta_sec": 3.14,
+          "sb_delta_str": "+3.14s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -79320,9 +85089,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 51.35,
+          "pb_time_str": "51.35",
+          "pb_delta_sec": 1.29,
+          "pb_delta_str": "+1.29s",
+          "is_pb": false,
+          "sb_time_sec": 52.64,
+          "sb_time_str": "52.64",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-dan-ross-intercollegiates",
@@ -79362,6 +85147,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 118.4,
+          "pb_time_str": "1:58.40",
+          "pb_delta_sec": 1.53,
+          "pb_delta_str": "+1.53s",
+          "is_pb": false,
+          "sb_time_sec": 118.4,
+          "sb_time_str": "1:58.40",
+          "sb_delta_sec": 1.53,
+          "sb_delta_str": "+1.53s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -79404,9 +85199,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 56.71,
+          "pb_time_str": "56.71",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 56.71,
+          "sb_time_str": "56.71",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-dan-ross-intercollegiates",
@@ -79446,6 +85257,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 55.86,
+          "pb_time_str": "55.86",
+          "pb_delta_sec": 1.68,
+          "pb_delta_str": "+1.68s",
+          "is_pb": false,
+          "sb_time_sec": 55.86,
+          "sb_time_str": "55.86",
+          "sb_delta_sec": 1.68,
+          "sb_delta_str": "+1.68s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -79488,9 +85309,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 59.49,
+          "pb_time_str": "59.49",
+          "pb_delta_sec": 0.28,
+          "pb_delta_str": "+0.28s",
+          "is_pb": false,
+          "sb_time_sec": 59.77,
+          "sb_time_str": "59.77",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-dan-ross-intercollegiates",
@@ -79530,6 +85367,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 55.37,
+          "pb_time_str": "55.37",
+          "pb_delta_sec": 1.72,
+          "pb_delta_str": "+1.72s",
+          "is_pb": false,
+          "sb_time_sec": 56.9,
+          "sb_time_str": "56.90",
+          "sb_delta_sec": 0.19,
+          "sb_delta_str": "+0.19s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -79572,6 +85419,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 105.79,
+          "pb_time_str": "1:45.79",
+          "pb_delta_sec": 2.11,
+          "pb_delta_str": "+2.11s",
+          "is_pb": false,
+          "sb_time_sec": 105.79,
+          "sb_time_str": "1:45.79",
+          "sb_delta_sec": 2.11,
+          "sb_delta_str": "+2.11s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -79614,6 +85471,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 117.68,
+          "pb_time_str": "1:57.68",
+          "pb_delta_sec": 3.26,
+          "pb_delta_str": "+3.26s",
+          "is_pb": false,
+          "sb_time_sec": 119.19,
+          "sb_time_str": "1:59.19",
+          "sb_delta_sec": 1.75,
+          "sb_delta_str": "+1.75s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -79656,6 +85523,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 104.21,
+          "pb_time_str": "1:44.21",
+          "pb_delta_sec": 4.02,
+          "pb_delta_str": "+4.02s",
+          "is_pb": false,
+          "sb_time_sec": 104.21,
+          "sb_time_str": "1:44.21",
+          "sb_delta_sec": 4.02,
+          "sb_delta_str": "+4.02s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -79698,6 +85575,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 133.38,
+          "pb_time_str": "2:13.38",
+          "pb_delta_sec": 1.53,
+          "pb_delta_str": "+1.53s",
+          "is_pb": false,
+          "sb_time_sec": 133.38,
+          "sb_time_str": "2:13.38",
+          "sb_delta_sec": 1.53,
+          "sb_delta_str": "+1.53s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -79740,9 +85627,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 135.06,
+          "pb_time_str": "2:15.06",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 135.06,
+          "sb_time_str": "2:15.06",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-dan-ross-intercollegiates",
@@ -79782,9 +85685,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 105.15,
+          "pb_time_str": "1:45.15",
+          "pb_delta_sec": 3.91,
+          "pb_delta_str": "+3.91s",
+          "is_pb": false,
+          "sb_time_sec": 109.06,
+          "sb_time_str": "1:49.06",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-dan-ross-intercollegiates",
@@ -79824,6 +85743,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 117.45,
+          "pb_time_str": "1:57.45",
+          "pb_delta_sec": 2.52,
+          "pb_delta_str": "+2.52s",
+          "is_pb": false,
+          "sb_time_sec": 119.82,
+          "sb_time_str": "1:59.82",
+          "sb_delta_sec": 0.15,
+          "sb_delta_str": "+0.15s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -79866,6 +85795,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 108.35,
+          "pb_time_str": "1:48.35",
+          "pb_delta_sec": 0.81,
+          "pb_delta_str": "+0.81s",
+          "is_pb": false,
+          "sb_time_sec": 108.35,
+          "sb_time_str": "1:48.35",
+          "sb_delta_sec": 0.81,
+          "sb_delta_str": "+0.81s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -79908,9 +85847,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 120.27,
+          "pb_time_str": "2:00.27",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 120.27,
+          "sb_time_str": "2:00.27",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-dan-ross-intercollegiates",
@@ -79950,6 +85905,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 57.41,
+          "pb_time_str": "57.41",
+          "pb_delta_sec": 2.36,
+          "pb_delta_str": "+2.36s",
+          "is_pb": false,
+          "sb_time_sec": 58.63,
+          "sb_time_str": "58.63",
+          "sb_delta_sec": 1.14,
+          "sb_delta_str": "+1.14s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -79992,6 +85957,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 119.32,
+          "pb_time_str": "1:59.32",
+          "pb_delta_sec": 3.35,
+          "pb_delta_str": "+3.35s",
+          "is_pb": false,
+          "sb_time_sec": 119.32,
+          "sb_time_str": "1:59.32",
+          "sb_delta_sec": 3.35,
+          "sb_delta_str": "+3.35s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -80034,6 +86009,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 54.82,
+          "pb_time_str": "54.82",
+          "pb_delta_sec": 4.51,
+          "pb_delta_str": "+4.51s",
+          "is_pb": false,
+          "sb_time_sec": 57.62,
+          "sb_time_str": "57.62",
+          "sb_delta_sec": 1.71,
+          "sb_delta_str": "+1.71s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -80076,6 +86061,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 64.3,
+          "pb_time_str": "1:04.30",
+          "pb_delta_sec": 2.23,
+          "pb_delta_str": "+2.23s",
+          "is_pb": false,
+          "sb_time_sec": 64.98,
+          "sb_time_str": "1:04.98",
+          "sb_delta_sec": 1.55,
+          "sb_delta_str": "+1.55s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -80118,9 +86113,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 123.49,
+          "pb_time_str": "2:03.49",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 123.49,
+          "sb_time_str": "2:03.49",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-dan-ross-intercollegiates",
@@ -80160,6 +86171,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 133.92,
+          "pb_time_str": "2:13.92",
+          "pb_delta_sec": 3.96,
+          "pb_delta_str": "+3.96s",
+          "is_pb": false,
+          "sb_time_sec": 133.92,
+          "sb_time_str": "2:13.92",
+          "sb_delta_sec": 3.96,
+          "sb_delta_str": "+3.96s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -80202,9 +86223,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 124.4,
+          "pb_time_str": "2:04.40",
+          "pb_delta_sec": 0.31,
+          "pb_delta_str": "+0.31s",
+          "is_pb": false,
+          "sb_time_sec": 124.71,
+          "sb_time_str": "2:04.71",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-dan-ross-intercollegiates",
@@ -80244,9 +86281,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 62.03,
+          "pb_time_str": "1:02.03",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 62.03,
+          "sb_time_str": "1:02.03",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-dan-ross-intercollegiates",
@@ -80286,6 +86339,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 121.58,
+          "pb_time_str": "2:01.58",
+          "pb_delta_sec": 1.95,
+          "pb_delta_str": "+1.95s",
+          "is_pb": false,
+          "sb_time_sec": 121.58,
+          "sb_time_str": "2:01.58",
+          "sb_delta_sec": 1.95,
+          "sb_delta_str": "+1.95s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -80328,6 +86391,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 115.3,
+          "pb_time_str": "1:55.30",
+          "pb_delta_sec": 8.49,
+          "pb_delta_str": "+8.49s",
+          "is_pb": false,
+          "sb_time_sec": 117.6,
+          "sb_time_str": "1:57.60",
+          "sb_delta_sec": 6.19,
+          "sb_delta_str": "+6.19s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -80370,6 +86443,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 119.78,
+          "pb_time_str": "1:59.78",
+          "pb_delta_sec": 4.05,
+          "pb_delta_str": "+4.05s",
+          "is_pb": false,
+          "sb_time_sec": 122.35,
+          "sb_time_str": "2:02.35",
+          "sb_delta_sec": 1.48,
+          "sb_delta_str": "+1.48s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -80412,9 +86495,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 70.58,
+          "pb_time_str": "1:10.58",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 70.58,
+          "sb_time_str": "1:10.58",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-dan-ross-intercollegiates",
@@ -80454,9 +86553,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 121.77,
+          "pb_time_str": "2:01.77",
+          "pb_delta_sec": 3.85,
+          "pb_delta_str": "+3.85s",
+          "is_pb": false,
+          "sb_time_sec": 125.62,
+          "sb_time_str": "2:05.62",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-dan-ross-intercollegiates",
@@ -80496,9 +86611,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 127.82,
+          "pb_time_str": "2:07.82",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 127.82,
+          "sb_time_str": "2:07.82",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
+            }
+          ]
         },
         {
           "meet_id": "2026-dan-ross-intercollegiates",
@@ -80538,9 +86669,25 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 140.82,
+          "pb_time_str": "2:20.82",
+          "pb_delta_sec": 3.83,
+          "pb_delta_str": "+3.83s",
+          "is_pb": false,
+          "sb_time_sec": 144.65,
+          "sb_time_str": "2:24.65",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": false,
           "primary_tier": "OTHER",
-          "badges": []
+          "badges": [
+            {
+              "id": "sb",
+              "label": "\u26a1 Season Best",
+              "tone": "blue"
+            }
+          ]
         },
         {
           "meet_id": "2026-dan-ross-intercollegiates",
@@ -80580,6 +86727,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 122.66,
+          "pb_time_str": "2:02.66",
+          "pb_delta_sec": 7.04,
+          "pb_delta_str": "+7.04s",
+          "is_pb": false,
+          "sb_time_sec": 124.84,
+          "sb_time_str": "2:04.84",
+          "sb_delta_sec": 4.86,
+          "sb_delta_str": "+4.86s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
@@ -80622,6 +86779,16 @@ window.DPU_SWIM_DATA = {
           "is_ncac_top": false,
           "is_ncac_a_final": false,
           "is_on_bubble": false,
+          "pb_time_sec": 124.71,
+          "pb_time_str": "2:04.71",
+          "pb_delta_sec": 7.39,
+          "pb_delta_str": "+7.39s",
+          "is_pb": false,
+          "sb_time_sec": 127.1,
+          "sb_time_str": "2:07.10",
+          "sb_delta_sec": 5.0,
+          "sb_delta_str": "+5.00s",
+          "is_sb": false,
           "is_notable": false,
           "primary_tier": "OTHER",
           "badges": []
