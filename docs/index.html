@@ -588,6 +588,43 @@
         meetSel.appendChild(opt);
       });
 
+      const params = new URLSearchParams(window.location.search);
+      const meetParam = params.get("meet");
+      if (meetParam) {
+        const norm = s => String(s || "").toLowerCase().replace(/[^a-z0-9]/g, "");
+        const target = norm(meetParam);
+        const meets = DATA.meets || [];
+        const matched =
+          meets.find(m => m.meet_id.toLowerCase() === meetParam.toLowerCase()) ||
+          meets.find(m => norm(m.meet_id) === target || norm(m.meet_name) === target) ||
+          meets.find(m => norm(m.meet_id).includes(target) || norm(m.meet_name).includes(target));
+        if (matched) {
+          meetSel.value = matched.meet_id;
+        }
+      }
+      const genderParam = params.get("gender");
+      if (genderParam && ["ALL", "F", "M"].includes(genderParam.toUpperCase())) {
+        document.getElementById("gender-select").value = genderParam.toUpperCase();
+      }
+      const tierParam = params.get("tier");
+      if (tierParam) {
+        const tierSel = document.getElementById("tier-select");
+        if ([...tierSel.options].some(o => o.value === tierParam.toUpperCase())) {
+          tierSel.value = tierParam.toUpperCase();
+        }
+      }
+      const roundParam = params.get("round");
+      if (roundParam) {
+        const roundSel = document.getElementById("round-select");
+        if ([...roundSel.options].some(o => o.value.toLowerCase() === roundParam.toLowerCase())) {
+          roundSel.value = [...roundSel.options].find(o => o.value.toLowerCase() === roundParam.toLowerCase()).value;
+        }
+      }
+      const qParam = params.get("q");
+      if (qParam) {
+        document.getElementById("search-input").value = qParam;
+      }
+
       renderSwims();
       renderSelectionSim();
       renderBenchmarks();
@@ -937,6 +974,16 @@
       const tier = document.getElementById("tier-select").value;
       const roundFilter = document.getElementById("round-select").value;
       const query = document.getElementById("search-input").value.trim().toLowerCase();
+
+      const nextParams = new URLSearchParams();
+      if (meetId !== "ALL") nextParams.set("meet", meetId);
+      if (gender !== "ALL") nextParams.set("gender", gender);
+      if (tier !== "NOTABLE") nextParams.set("tier", tier);
+      if (roundFilter !== "ALL") nextParams.set("round", roundFilter);
+      if (query) nextParams.set("q", query);
+      const qs = nextParams.toString();
+      const nextUrl = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
+      window.history.replaceState(null, "", nextUrl);
 
       let entries = [];
       (DATA.meets || []).forEach(m => {
