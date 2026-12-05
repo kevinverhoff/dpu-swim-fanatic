@@ -1,5 +1,5 @@
 # DePauw Swim Fanatic — Best Performances Report (2026-27)
-**Last Updated:** `Dec 04, 2026 at 10:20 PM ET`  
+**Last Updated:** `Dec 05, 2026 at 12:27 AM ET`  
 _Ordered by: 1) NCAA DIII Rank (Top 24 Individual / Top 16 Relays highlighted, shown through Top 50) · 2) NCAA B-Cut · 3) 2025-26 NCAA Qualifier Line · 4) NCAC Rank (Top 16 Individual / Top 8 Relays)_
 
 ## Kenyon College First Chance Meet
@@ -28,16 +28,20 @@ _No swims currently loaded or matching thresholds for this meet yet._
 _No swims currently loaded or matching thresholds for this meet yet._
 
 ## Wabash vs. DePauw
-- **Source**: SwimCloud API (Meet #415836) | **Swims Evaluated**: 58 | **Notable / On-Bubble**: **10** (🇺🇸 NCAA DIII Top 24/16: **0** [Top 50: **0**], 🏅 NCAA B-Cut: **0**, 🏆 NCAA Qualifier Line: **0**, 🐯 NCAC Top 16/8: **1** [Top 8 A-Final: **1**], 🔥 On the Bubble: **4**, ⭐ DePauw PB: **2**, ⚡ Season Best: **5**)
+- **Source**: SwimCloud API (Meet #415836) | **Swims Evaluated**: 66 | **Notable / On-Bubble**: **14** (🇺🇸 NCAA DIII Top 24/16: **0** [Top 50: **0**], 🏅 NCAA B-Cut: **0**, 🏆 NCAA Qualifier Line: **0**, 🐯 NCAC Top 16/8: **2** [Top 8 A-Final: **2**], 🔥 On the Bubble: **4**, ⭐ DePauw PB: **5**, ⚡ Season Best: **8**)
 
 | Gender | Swimmer / Relay | Event | Fastest Time | Round (Prelim / Finals) | Season Best | Lifetime Best (DPU) | NCAA DIII Rank | NCAA B-Cut (Delta) | NCAA Qualifier Line (Delta) | NCAC Rank | Notable Badges |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | Men | **DePauw 'A' Relay** | 200 Medley Relay | **`1:33.50`** | Finals | — | — | — | `1:29.14` (`+4.36s`) | `1:28.24` (`+5.26s`) | **#6** | NCAC #6 (Top 8) |
+| Men | **DePauw 'A' Relay** | 400 Free Relay | **`3:09.99`** | Finals | — | — | — | `3:00.23` (`+9.76s`) | `2:58.82` (`+11.17s`) | **#7** | NCAC #7 (Top 8) |
 | Men | **Brady Hinshaw** | 100 Back | **`51.39`** | Finals | `50.27` (`+1.12s`) | `50.27` (`+1.12s`) | — | `49.19` (`+2.20s`) | `48.20` (`+3.19s`) | — | Bubble: NCAC Top 16 (+0.19s) |
 | Men | **Tyler Farkas** | 100 Breast | **`57.28`** | Finals | `57.20` (`+0.08s`) | `57.09` (`+0.19s`) | — | `54.98` (`+2.30s`) | `54.36` (`+2.92s`) | — | Bubble: NCAC Top 16 (+0.27s) |
 | Men | **Tyler Farkas** | 200 Breast | **`2:08.06`** | Finals | `2:07.32` (`+0.74s`) | `2:04.65` (`+3.41s`) | — | `2:00.83` (`+7.23s`) | `1:59.20` (`+8.86s`) | — | Bubble: NCAC Top 16 (+1.23s) |
 | Men | **Brady Wright** | 1000 Free | **`9:55.79`** | Finals | `9:48.41` (`+7.38s`) | `9:48.41` (`+7.38s`) | — | — | — | — | Bubble: NCAC Top 16 (+6.43s) |
 | Men | **Camden Bailey** | 100 Fly | **`53.40`** | Finals | `53.40` (**SB**) | `53.40` (**PB**) | — | `48.48` (`+4.92s`) | `48.02` (`+5.38s`) | — | ⭐ DePauw PB |
+| Men | **Aaron Graff** | 100 Free | **`50.52`** | Finals | `50.52` (**SB**) | `50.52` (**PB**) | — | `44.81` (`+5.71s`) | `44.33` (`+6.19s`) | — | ⭐ DePauw PB |
+| Men | **Brady Wright** | 100 Free | **`51.08`** | Finals | `51.08` (**SB**) | `51.08` (**PB**) | — | `44.81` (`+6.27s`) | `44.33` (`+6.75s`) | — | ⭐ DePauw PB |
+| Men | **Will Delio** | 100 Free | **`53.23`** | Finals | `53.23` (**SB**) | `53.23` (**PB**) | — | `44.81` (`+8.42s`) | `44.33` (`+8.90s`) | — | ⭐ DePauw PB |
 | Men | **Camden Stutsman** | 1000 Free | **`10:24.40`** | Finals | `10:24.40` (**SB**) | `10:24.40` (**PB**) | — | — | — | — | ⭐ DePauw PB |
 | Men | **Connor Overgaard** | 50 Free | **`22.60`** | Finals | `22.60` (**SB**) | `22.45` (`+0.15s`) | — | `20.33` (`+2.27s`) | `20.05` (`+2.55s`) | — | ⚡ Season Best |
 | Men | **George Kallas** | 100 Fly | **`54.31`** | Finals | `54.31` (**SB**) | `52.18` (`+2.13s`) | — | `48.48` (`+5.83s`) | `48.02` (`+6.29s`) | — | ⚡ Season Best |
@@ -52,7 +56,7 @@ _No swims currently loaded or matching thresholds for this meet yet._
 | Women | **Edie Patterson (JR)** | 200 Free | **`1:50.69`** | **Finals** (`P: 1:55.02` / `F: 1:50.69`) | `1:50.69` (**SB**) | `1:50.69` (**PB**) | **#9** 🌟 | `1:51.92` (`-1.23s`) | `1:51.81` (`-1.12s`) | **#2** | NCAA DIII #9 (Top 24) · NCAA B-Cut · NCAA Qualifier Line · NCAC #2 (Top 8) · ⭐ DePauw PB |
 | Women | **Lydia Buechler (SO)** | 1650 Free | **`17:38.04`** | Finals | `17:38.04` (**SB**) | `17:33.06` (`+4.98s`) | **#22** 🌟 | `17:21.20` (`+16.84s`) | `17:21.11` (`+16.93s`) | **#5** | NCAA DIII #22 (Top 24) · NCAC #5 (Top 8) · ⚡ Season Best |
 | Men | **DePauw 'A' Relay** | 800 Free Relay | **`6:50.69`** | Finals | — | — | # 18 | `6:38.55` (`+12.14s`) | `6:35.85` (`+14.84s`) | **#4** | NCAA DIII #18 (Top 50) · NCAC #4 (Top 8) · Bubble: DIII Top 16 (+1.84s) |
-| Women | **DePauw 'A' Relay** | 400 Medley Relay | **`3:54.60`** | Finals | — | — | # 19 | `3:49.44` (`+5.16s`) | `3:48.69` (`+5.91s`) | **#3** | NCAA DIII #19 (Top 50) · NCAC #3 (Top 8) · Bubble: DIII Top 16 (+1.12s) |
+| Women | **DePauw 'A' Relay** | 400 Medley Relay | **`3:54.60`** | Finals | — | — | # 21 | `3:49.44` (`+5.16s`) | `3:48.69` (`+5.91s`) | **#3** | NCAA DIII #21 (Top 50) · NCAC #3 (Top 8) · Bubble: DIII Top 16 (+2.15s) |
 | Women | **DePauw 'A' Relay** | 800 Free Relay | **`7:51.99`** | Finals | — | — | # 22 | `7:36.78` (`+15.21s`) | `7:34.43` (`+17.56s`) | **#3** | NCAA DIII #22 (Top 50) · NCAC #3 (Top 8) · Bubble: DIII Top 16 (+5.50s) |
 | Women | **DePauw 'A' Relay** | 200 Free Relay | **`1:36.68`** | Finals | — | — | # 27 | `1:34.80` (`+1.88s`) | `1:33.96` (`+2.72s`) | **#3** | NCAA DIII #27 (Top 50) · NCAC #3 (Top 8) · Bubble: DIII Top 16 (+1.34s) |
 | Women | **Emily Knott (JR)** | 100 Fly | **`56.19`** | **Finals** (`P: 56.41` / `F: 56.19`) | `56.19` (**SB**) | `56.19` (**PB**) | # 28 | `55.79` (`+0.40s`) | `55.83` (`+0.36s`) | **#5** | NCAA DIII #28 (Top 50) · NCAC #5 (Top 8) · Bubble: DIII Top 24 (+0.05s) · Bubble: NCAA B-Cut (+0.40s) · Bubble: NCAA Qualifier Line (+0.36s) · ⭐ DePauw PB |
@@ -62,8 +66,8 @@ _No swims currently loaded or matching thresholds for this meet yet._
 | Men | **DePauw 'A' Relay** | 200 Medley Relay | **`1:32.17`** | Finals | — | — | # 37 | `1:29.14` (`+3.03s`) | `1:28.24` (`+3.93s`) | **#4** | NCAA DIII #37 (Top 50) · NCAC #4 (Top 8) |
 | Men | **DePauw 'A' Relay** | 400 Free Relay | **`3:06.51`** | Finals | — | — | # 37 | `3:00.23` (`+6.28s`) | `2:58.82` (`+7.69s`) | **#4** | NCAA DIII #37 (Top 50) · NCAC #4 (Top 8) |
 | Women | **DePauw 'A' Relay** | 400 Free Relay | **`3:34.99`** | Finals | — | — | # 38 | `3:29.09` (`+5.90s`) | `3:28.10` (`+6.89s`) | **#3** | NCAA DIII #38 (Top 50) · NCAC #3 (Top 8) |
-| Men | **DePauw 'A' Relay** | 400 Medley Relay | **`3:25.05`** | Finals | — | — | # 41 | `3:17.11` (`+7.94s`) | `3:15.77` (`+9.28s`) | **#4** | NCAA DIII #41 (Top 50) · NCAC #4 (Top 8) |
 | Women | **Keelie Sullivan (FR)** | 200 Back | **`2:05.36`** | **Finals** (`P: 2:06.06` / `F: 2:05.36`) | `2:05.36` (**SB**) | `2:05.36` (**PB**) | # 41 | `2:03.17` (`+2.19s`) | `2:02.75` (`+2.61s`) | **#7** | NCAA DIII #41 (Top 50) · NCAC #7 (Top 8) · Bubble: DIII Top 24 (+1.36s) · ⭐ DePauw PB |
+| Men | **DePauw 'A' Relay** | 400 Medley Relay | **`3:25.05`** | Finals | — | — | # 42 | `3:17.11` (`+7.94s`) | `3:15.77` (`+9.28s`) | **#4** | NCAA DIII #42 (Top 50) · NCAC #4 (Top 8) |
 | Men | **DePauw 'B' Relay** | 200 Free Relay | **`1:25.27`** | Finals | — | — | — | `1:21.10` (`+4.17s`) | `1:20.49` (`+4.78s`) | **#5** | NCAC #5 (Top 8) |
 | Women | **McKenzie Ortolano (SR)** | 200 Breast | **`2:30.01`** | **Finals** (`P: 2:30.74` / `F: 2:30.01`) | `2:30.01` (**SB**) | `2:30.01` (**PB**) | — | `2:20.09` (`+9.92s`) | `2:20.07` (`+9.94s`) | **#7** | NCAC #7 (Top 8) · ⭐ DePauw PB |
 | Women | **Keelie Sullivan (FR)** | 100 Back | **`58.27`** | **Finals** (`P: 59.84` / `F: 58.27`) | `58.27` (**SB**) | `58.27` (**PB**) | — | `56.48` (`+1.79s`) | `56.34` (`+1.93s`) | **#8** | NCAC #8 (Top 8) · ⭐ DePauw PB |

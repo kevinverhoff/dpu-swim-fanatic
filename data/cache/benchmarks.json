@@ -1,8 +1,8 @@
 {
   "season": "2026-27",
   "swimcloud_season_id": 30,
-  "fetched_epoch": 1796436539,
-  "fetched_iso": "2026-12-05T02:08:59Z",
+  "fetched_epoch": 1796448359,
+  "fetched_iso": "2026-12-05T05:25:59Z",
   "events": {
     "F": {
       "50_FREE": {
@@ -3801,8 +3801,8 @@
           "cutoff_rank": 16,
           "cutoff_sec": 670.59,
           "cutoff_str": "11:10.59",
-          "max_rank_cutoff_sec": 726.01,
-          "max_rank_cutoff_str": "12:06.01",
+          "max_rank_cutoff_sec": 706.81,
+          "max_rank_cutoff_str": "11:46.81",
           "leader_sec": 611.06,
           "leader_str": "10:11.06",
           "leader_name": "Nora Lee Brown",
@@ -4009,8 +4009,8 @@
               "time_sec": 671.08,
               "time_str": "11:11.08",
               "date": "2026-11-22",
-              "meet_name": "The Speedo Centre Invitational",
-              "meet_id": 416507
+              "meet_name": "Centre Mid-Season Invite",
+              "meet_id": 388433
             },
             {
               "rank": 18,
@@ -4074,6 +4074,18 @@
             },
             {
               "rank": 23,
+              "name": "Marina Sneyd",
+              "team": "John Carroll University",
+              "team_id": 150,
+              "swimmer_id": 1336535,
+              "time_sec": 702.55,
+              "time_str": "11:42.55",
+              "date": "2026-12-04",
+              "meet_name": "Bowling Green vs. JCU, ONU",
+              "meet_id": 418337
+            },
+            {
+              "rank": 24,
               "name": "Gabby Cain",
               "team": "College of Wooster",
               "team_id": 108,
@@ -4085,25 +4097,13 @@
               "meet_id": 389584
             },
             {
-              "rank": 24,
+              "rank": 25,
               "name": "Tripp Hawkins",
               "team": "Oberlin College",
               "team_id": 404,
               "swimmer_id": 1796651,
               "time_sec": 706.81,
               "time_str": "11:46.81",
-              "date": "2026-11-22",
-              "meet_name": "Oberlin Midseason Invite",
-              "meet_id": 414647
-            },
-            {
-              "rank": 25,
-              "name": "Kat Heck",
-              "team": "Oberlin College",
-              "team_id": 404,
-              "swimmer_id": 2723570,
-              "time_sec": 726.01,
-              "time_str": "12:06.01",
               "date": "2026-11-22",
               "meet_name": "Oberlin Midseason Invite",
               "meet_id": 414647
@@ -5681,8 +5681,8 @@
           "cutoff_rank": 16,
           "cutoff_sec": 59.31,
           "cutoff_str": "59.31",
-          "max_rank_cutoff_sec": 62.17,
-          "max_rank_cutoff_str": "1:02.17",
+          "max_rank_cutoff_sec": 61.98,
+          "max_rank_cutoff_str": "1:01.98",
           "leader_sec": 54.94,
           "leader_str": "54.94",
           "leader_name": "Jasmine Park",
@@ -5858,18 +5858,6 @@
             },
             {
               "rank": 15,
-              "name": "Maya Goldstein",
-              "team": "John Carroll University",
-              "team_id": 150,
-              "swimmer_id": 3205607,
-              "time_sec": 59.31,
-              "time_str": "59.31",
-              "date": "2026-11-19",
-              "meet_name": "Magnus Cup Invitational",
-              "meet_id": 416444
-            },
-            {
-              "rank": 16,
               "name": "Nora Boillot",
               "team": "DePauw University",
               "team_id": 274,
@@ -5879,6 +5867,18 @@
               "date": "2026-11-20",
               "meet_name": "Total Performance Invite at Kenyon",
               "meet_id": 414555
+            },
+            {
+              "rank": 16,
+              "name": "Maya Goldstein",
+              "team": "John Carroll University",
+              "team_id": 150,
+              "swimmer_id": 3205607,
+              "time_sec": 59.31,
+              "time_str": "59.31",
+              "date": "2026-11-19",
+              "meet_name": "Magnus Cup Invitational",
+              "meet_id": 416444
             },
             {
               "rank": 17,
@@ -5894,6 +5894,18 @@
             },
             {
               "rank": 18,
+              "name": "Clare Hafner",
+              "team": "John Carroll University",
+              "team_id": 150,
+              "swimmer_id": 2332959,
+              "time_sec": 60.94,
+              "time_str": "1:00.94",
+              "date": "2026-12-04",
+              "meet_name": "Bowling Green vs. JCU, ONU",
+              "meet_id": 418337
+            },
+            {
+              "rank": 19,
               "name": "Sofia Giordano",
               "team": "Kenyon College",
               "team_id": 125,
@@ -5905,7 +5917,7 @@
               "meet_id": 413871
             },
             {
-              "rank": 19,
+              "rank": 20,
               "name": "Mallory Syrek",
               "team": "DePauw University",
               "team_id": 274,
@@ -5915,18 +5927,6 @@
               "date": "2026-10-30",
               "meet_name": "Battle in the Bluegrass - Session 1",
               "meet_id": 388431
-            },
-            {
-              "rank": 20,
-              "name": "Maggie Grespin",
-              "team": "Kenyon College",
-              "team_id": 125,
-              "swimmer_id": 1292298,
-              "time_sec": 61.51,
-              "time_str": "1:01.51",
-              "date": "2026-11-20",
-              "meet_name": "Total Performance Invite at Kenyon",
-              "meet_id": 414555
             },
             {
               "rank": 21,
@@ -5942,6 +5942,18 @@
             },
             {
               "rank": 22,
+              "name": "Maggie Grespin",
+              "team": "Kenyon College",
+              "team_id": 125,
+              "swimmer_id": 1292298,
+              "time_sec": 61.51,
+              "time_str": "1:01.51",
+              "date": "2026-11-20",
+              "meet_name": "Total Performance Invite at Kenyon",
+              "meet_id": 414555
+            },
+            {
+              "rank": 23,
               "name": "Margaret Rusche",
               "team": "Kenyon College",
               "team_id": 125,
@@ -5953,7 +5965,7 @@
               "meet_id": 405662
             },
             {
-              "rank": 23,
+              "rank": 24,
               "name": "Reese Lucas",
               "team": "College of Wooster",
               "team_id": 108,
@@ -5965,7 +5977,7 @@
               "meet_id": 389585
             },
             {
-              "rank": 24,
+              "rank": 25,
               "name": "Grace Stimac",
               "team": "DePauw University",
               "team_id": 274,
@@ -5975,18 +5987,6 @@
               "date": "2026-10-30",
               "meet_name": "Battle in the Bluegrass - Session 1",
               "meet_id": 388431
-            },
-            {
-              "rank": 25,
-              "name": "Dylayn Shipe",
-              "team": "John Carroll University",
-              "team_id": 150,
-              "swimmer_id": 817696,
-              "time_sec": 62.17,
-              "time_str": "1:02.17",
-              "date": "2026-11-20",
-              "meet_name": "Magnus Cup Invitational",
-              "meet_id": 416444
             }
           ]
         },
@@ -6090,6 +6090,18 @@
             },
             {
               "rank": 8,
+              "name": "Alden White",
+              "team": "Williams College",
+              "team_id": 119,
+              "swimmer_id": 1394913,
+              "time_sec": 55.64,
+              "time_str": "55.64",
+              "date": "2026-12-04",
+              "meet_name": "Jayden Szkirka Memorial Invite",
+              "meet_id": 417100
+            },
+            {
+              "rank": 9,
               "name": "Avery Anderson",
               "team": "Denison University",
               "team_id": 118,
@@ -6101,7 +6113,7 @@
               "meet_id": 395727
             },
             {
-              "rank": 9,
+              "rank": 10,
               "name": "Ken Lee",
               "team": "Johns Hopkins University",
               "team_id": 111,
@@ -6113,7 +6125,7 @@
               "meet_id": 409750
             },
             {
-              "rank": 10,
+              "rank": 11,
               "name": "Kate Dunagan",
               "team": "Kenyon College",
               "team_id": 125,
@@ -6125,7 +6137,7 @@
               "meet_id": 414555
             },
             {
-              "rank": 11,
+              "rank": 12,
               "name": "Victoria Layden",
               "team": "Emory University",
               "team_id": 123,
@@ -6137,7 +6149,7 @@
               "meet_id": 395727
             },
             {
-              "rank": 12,
+              "rank": 13,
               "name": "Mischa Eng",
               "team": "New York University",
               "team_id": 59,
@@ -6149,7 +6161,7 @@
               "meet_id": 396825
             },
             {
-              "rank": 13,
+              "rank": 14,
               "name": "Gabbie Patti",
               "team": "George Fox University",
               "team_id": 10011286,
@@ -6161,7 +6173,7 @@
               "meet_id": 414388
             },
             {
-              "rank": 14,
+              "rank": 15,
               "name": "Laney Klaus",
               "team": "Stevens Institute",
               "team_id": 313,
@@ -6173,7 +6185,7 @@
               "meet_id": 416724
             },
             {
-              "rank": 15,
+              "rank": 16,
               "name": "Camryn Watters",
               "team": "Pennsylvania State University-Behrend College",
               "team_id": 340,
@@ -6185,7 +6197,7 @@
               "meet_id": 416695
             },
             {
-              "rank": 16,
+              "rank": 17,
               "name": "Elizabeth Chen",
               "team": "Washington University (Missouri)",
               "team_id": 94,
@@ -6197,7 +6209,7 @@
               "meet_id": 414688
             },
             {
-              "rank": 17,
+              "rank": 18,
               "name": "Cambria Jewett",
               "team": "Johns Hopkins University",
               "team_id": 111,
@@ -6209,7 +6221,7 @@
               "meet_id": 396825
             },
             {
-              "rank": 18,
+              "rank": 19,
               "name": "Maya Ambardekar",
               "team": "Swarthmore College",
               "team_id": 315,
@@ -6219,18 +6231,6 @@
               "date": "2026-11-20",
               "meet_name": "F&M Invitational",
               "meet_id": 414296
-            },
-            {
-              "rank": 19,
-              "name": "Alden White",
-              "team": "Williams College",
-              "team_id": 119,
-              "swimmer_id": 1394913,
-              "time_sec": 56.58,
-              "time_str": "56.58",
-              "date": "2026-11-21",
-              "meet_name": "WPI vs. Trinity, Tufts, Williams",
-              "meet_id": 416293
             },
             {
               "rank": 20,
@@ -16303,17 +16303,29 @@
           "max_rank": 50,
           "count_available": 50,
           "cutoff_rank": 16,
-          "cutoff_sec": 233.48,
-          "cutoff_str": "3:53.48",
-          "max_rank_cutoff_sec": 241.23,
-          "max_rank_cutoff_str": "4:01.23",
-          "leader_sec": 223.86,
-          "leader_str": "3:43.86",
-          "leader_name": "Emory University",
-          "leader_team": "Emory University",
+          "cutoff_sec": 232.45,
+          "cutoff_str": "3:52.45",
+          "max_rank_cutoff_sec": 240.48,
+          "max_rank_cutoff_str": "4:00.48",
+          "leader_sec": 223.85,
+          "leader_str": "3:43.85",
+          "leader_name": "Williams College",
+          "leader_team": "Williams College",
           "ladder": [
             {
               "rank": 1,
+              "name": "Williams College",
+              "team": "Williams College",
+              "team_id": 119,
+              "swimmer_id": null,
+              "time_sec": 223.85,
+              "time_str": "3:43.85",
+              "date": "2026-12-04",
+              "meet_name": "Jayden Szkirka Memorial Invite",
+              "meet_id": 417100
+            },
+            {
+              "rank": 2,
               "name": "Emory University",
               "team": "Emory University",
               "team_id": 123,
@@ -16325,7 +16337,7 @@
               "meet_id": 395727
             },
             {
-              "rank": 2,
+              "rank": 3,
               "name": "Kenyon College",
               "team": "Kenyon College",
               "team_id": 125,
@@ -16337,7 +16349,7 @@
               "meet_id": 414555
             },
             {
-              "rank": 3,
+              "rank": 4,
               "name": "Washington University (Missouri)",
               "team": "Washington University (Missouri)",
               "team_id": 94,
@@ -16349,7 +16361,7 @@
               "meet_id": 414688
             },
             {
-              "rank": 4,
+              "rank": 5,
               "name": "Swarthmore College",
               "team": "Swarthmore College",
               "team_id": 315,
@@ -16361,7 +16373,7 @@
               "meet_id": 414296
             },
             {
-              "rank": 5,
+              "rank": 6,
               "name": "New York University",
               "team": "New York University",
               "team_id": 59,
@@ -16373,7 +16385,7 @@
               "meet_id": 396825
             },
             {
-              "rank": 6,
+              "rank": 7,
               "name": "Denison University",
               "team": "Denison University",
               "team_id": 118,
@@ -16385,7 +16397,7 @@
               "meet_id": 395727
             },
             {
-              "rank": 7,
+              "rank": 8,
               "name": "University of Chicago",
               "team": "University of Chicago",
               "team_id": 259,
@@ -16397,7 +16409,7 @@
               "meet_id": 414688
             },
             {
-              "rank": 8,
+              "rank": 9,
               "name": "Johns Hopkins University",
               "team": "Johns Hopkins University",
               "team_id": 111,
@@ -16409,7 +16421,7 @@
               "meet_id": 396825
             },
             {
-              "rank": 9,
+              "rank": 10,
               "name": "Pomona-Pitzer Colleges",
               "team": "Pomona-Pitzer Colleges",
               "team_id": 10,
@@ -16421,7 +16433,7 @@
               "meet_id": 413120
             },
             {
-              "rank": 10,
+              "rank": 11,
               "name": "State University of New York at Geneseo",
               "team": "State University of New York at Geneseo",
               "team_id": 346,
@@ -16433,7 +16445,7 @@
               "meet_id": 414555
             },
             {
-              "rank": 11,
+              "rank": 12,
               "name": "Carnegie Mellon University",
               "team": "Carnegie Mellon University",
               "team_id": 33,
@@ -16445,7 +16457,19 @@
               "meet_id": 414555
             },
             {
-              "rank": 12,
+              "rank": 13,
+              "name": "Amherst College",
+              "team": "Amherst College",
+              "team_id": 103,
+              "swimmer_id": null,
+              "time_sec": 231.37,
+              "time_str": "3:51.37",
+              "date": "2026-12-04",
+              "meet_name": "Jayden Szkirka Memorial Invite",
+              "meet_id": 417100
+            },
+            {
+              "rank": 14,
               "name": "University of California-Santa Cruz",
               "team": "University of California-Santa Cruz",
               "team_id": 182,
@@ -16457,7 +16481,7 @@
               "meet_id": 413243
             },
             {
-              "rank": 13,
+              "rank": 15,
               "name": "Claremont McKenna-Harvey Mudd-Scripps Colleges",
               "team": "Claremont McKenna-Harvey Mudd-Scripps Colleges",
               "team_id": 261,
@@ -16469,7 +16493,7 @@
               "meet_id": 408963
             },
             {
-              "rank": 14,
+              "rank": 16,
               "name": "Kean University",
               "team": "Kean University",
               "team_id": 178,
@@ -16481,7 +16505,7 @@
               "meet_id": 414296
             },
             {
-              "rank": 15,
+              "rank": 17,
               "name": "Trinity University (Texas)",
               "team": "Trinity University (Texas)",
               "team_id": 322,
@@ -16493,7 +16517,7 @@
               "meet_id": 413120
             },
             {
-              "rank": 16,
+              "rank": 18,
               "name": "Salisbury University",
               "team": "Salisbury University",
               "team_id": 495,
@@ -16505,7 +16529,7 @@
               "meet_id": 416453
             },
             {
-              "rank": 17,
+              "rank": 19,
               "name": "Ithaca College",
               "team": "Ithaca College",
               "team_id": 35,
@@ -16517,7 +16541,7 @@
               "meet_id": 414210
             },
             {
-              "rank": 18,
+              "rank": 20,
               "name": "Gettysburg College",
               "team": "Gettysburg College",
               "team_id": 254,
@@ -16529,7 +16553,7 @@
               "meet_id": 414688
             },
             {
-              "rank": 19,
+              "rank": 21,
               "name": "DePauw University",
               "team": "DePauw University",
               "team_id": 274,
@@ -16541,7 +16565,7 @@
               "meet_id": 414555
             },
             {
-              "rank": 20,
+              "rank": 22,
               "name": "Washington and Lee University",
               "team": "Washington and Lee University",
               "team_id": 286,
@@ -16553,7 +16577,7 @@
               "meet_id": 416453
             },
             {
-              "rank": 21,
+              "rank": 23,
               "name": "Hope College",
               "team": "Hope College",
               "team_id": 99,
@@ -16565,7 +16589,7 @@
               "meet_id": 414555
             },
             {
-              "rank": 22,
+              "rank": 24,
               "name": "California Lutheran University",
               "team": "California Lutheran University",
               "team_id": 619,
@@ -16577,7 +16601,7 @@
               "meet_id": 416194
             },
             {
-              "rank": 23,
+              "rank": 25,
               "name": "Chapman University",
               "team": "Chapman University",
               "team_id": 85,
@@ -16589,7 +16613,7 @@
               "meet_id": 413243
             },
             {
-              "rank": 24,
+              "rank": 26,
               "name": "Catholic University",
               "team": "Catholic University",
               "team_id": 202,
@@ -16601,7 +16625,7 @@
               "meet_id": 416453
             },
             {
-              "rank": 25,
+              "rank": 27,
               "name": "Babson College",
               "team": "Babson College",
               "team_id": 207,
@@ -16613,7 +16637,19 @@
               "meet_id": 415006
             },
             {
-              "rank": 26,
+              "rank": 28,
+              "name": "Trinity College (Connecticut)",
+              "team": "Trinity College (Connecticut)",
+              "team_id": 321,
+              "swimmer_id": null,
+              "time_sec": 236.16,
+              "time_str": "3:56.16",
+              "date": "2026-12-04",
+              "meet_name": "Jayden Szkirka Memorial Invite",
+              "meet_id": 417100
+            },
+            {
+              "rank": 29,
               "name": "Massachusetts Institute of Technology",
               "team": "Massachusetts Institute of Technology",
               "team_id": 14,
@@ -16625,7 +16661,7 @@
               "meet_id": 411319
             },
             {
-              "rank": 27,
+              "rank": 30,
               "name": "John Carroll University",
               "team": "John Carroll University",
               "team_id": 150,
@@ -16637,7 +16673,7 @@
               "meet_id": 411353
             },
             {
-              "rank": 28,
+              "rank": 31,
               "name": "Azusa Pacific University",
               "team": "Azusa Pacific University",
               "team_id": 639,
@@ -16649,19 +16685,7 @@
               "meet_id": 413243
             },
             {
-              "rank": 29,
-              "name": "Amherst College",
-              "team": "Amherst College",
-              "team_id": 103,
-              "swimmer_id": null,
-              "time_sec": 237.95,
-              "time_str": "3:57.95",
-              "date": "2026-11-23",
-              "meet_name": "Wesleyan vs. Amherst",
-              "meet_id": 414650
-            },
-            {
-              "rank": 30,
+              "rank": 32,
               "name": "Whitworth University",
               "team": "Whitworth University",
               "team_id": 40,
@@ -16673,7 +16697,7 @@
               "meet_id": 415319
             },
             {
-              "rank": 31,
+              "rank": 33,
               "name": "Calvin University",
               "team": "Calvin University",
               "team_id": 55,
@@ -16685,7 +16709,19 @@
               "meet_id": 414374
             },
             {
-              "rank": 32,
+              "rank": 34,
+              "name": "Skidmore College",
+              "team": "Skidmore College",
+              "team_id": 449,
+              "swimmer_id": null,
+              "time_sec": 238.29,
+              "time_str": "3:58.29",
+              "date": "2026-12-04",
+              "meet_name": "Jayden Szkirka Memorial Invite",
+              "meet_id": 417100
+            },
+            {
+              "rank": 35,
               "name": "University of Mary Washington",
               "team": "University of Mary Washington",
               "team_id": 144,
@@ -16697,7 +16733,7 @@
               "meet_id": 414464
             },
             {
-              "rank": 33,
+              "rank": 36,
               "name": "University of Wisconsin-Eau Claire",
               "team": "University of Wisconsin-Eau Claire",
               "team_id": 367,
@@ -16709,7 +16745,7 @@
               "meet_id": 413120
             },
             {
-              "rank": 34,
+              "rank": 37,
               "name": "Stevens Institute",
               "team": "Stevens Institute",
               "team_id": 313,
@@ -16721,7 +16757,7 @@
               "meet_id": 416724
             },
             {
-              "rank": 35,
+              "rank": 38,
               "name": "University of Wisconsin-Oshkosh",
               "team": "University of Wisconsin-Oshkosh",
               "team_id": 54,
@@ -16733,7 +16769,7 @@
               "meet_id": 412483
             },
             {
-              "rank": 36,
+              "rank": 39,
               "name": "Randolph-Macon College",
               "team": "Randolph-Macon College",
               "team_id": 26,
@@ -16745,7 +16781,7 @@
               "meet_id": 416453
             },
             {
-              "rank": 37,
+              "rank": 40,
               "name": "Rhodes College",
               "team": "Rhodes College",
               "team_id": 540,
@@ -16757,7 +16793,7 @@
               "meet_id": 416323
             },
             {
-              "rank": 38,
+              "rank": 41,
               "name": "Colorado College",
               "team": "Colorado College",
               "team_id": 13,
@@ -16769,7 +16805,7 @@
               "meet_id": 414803
             },
             {
-              "rank": 39,
+              "rank": 42,
               "name": "University of Scranton",
               "team": "University of Scranton",
               "team_id": 500,
@@ -16781,7 +16817,7 @@
               "meet_id": 391524
             },
             {
-              "rank": 40,
+              "rank": 43,
               "name": "Nebraska Wesleyan University",
               "team": "Nebraska Wesleyan University",
               "team_id": 10005094,
@@ -16793,7 +16829,7 @@
               "meet_id": 397858
             },
             {
-              "rank": 41,
+              "rank": 44,
               "name": "University of the South (Sewanee)",
               "team": "University of the South (Sewanee)",
               "team_id": 344,
@@ -16805,7 +16841,7 @@
               "meet_id": 388433
             },
             {
-              "rank": 42,
+              "rank": 45,
               "name": "Rowan University",
               "team": "Rowan University",
               "team_id": 488,
@@ -16817,7 +16853,7 @@
               "meet_id": 416430
             },
             {
-              "rank": 43,
+              "rank": 46,
               "name": "Lake Forest College",
               "team": "Lake Forest College",
               "team_id": 15,
@@ -16829,7 +16865,7 @@
               "meet_id": 412483
             },
             {
-              "rank": 44,
+              "rank": 47,
               "name": "Franklin College",
               "team": "Franklin College",
               "team_id": 654,
@@ -16841,7 +16877,7 @@
               "meet_id": 414760
             },
             {
-              "rank": 45,
+              "rank": 48,
               "name": "Case Western Reserve University",
               "team": "Case Western Reserve University",
               "team_id": 200,
@@ -16853,7 +16889,7 @@
               "meet_id": 397767
             },
             {
-              "rank": 46,
+              "rank": 49,
               "name": "Rochester Institute of Technology",
               "team": "Rochester Institute of Technology",
               "team_id": 30,
@@ -16865,7 +16901,7 @@
               "meet_id": 415589
             },
             {
-              "rank": 47,
+              "rank": 50,
               "name": "Washington College (Maryland)",
               "team": "Washington College (Maryland)",
               "team_id": 38,
@@ -16875,42 +16911,6 @@
               "date": "2026-11-20",
               "meet_name": "F&M Invitational",
               "meet_id": 414296
-            },
-            {
-              "rank": 48,
-              "name": "Misericordia University",
-              "team": "Misericordia University",
-              "team_id": 267,
-              "swimmer_id": null,
-              "time_sec": 240.69,
-              "time_str": "4:00.69",
-              "date": "2026-11-21",
-              "meet_name": "Cougar Splash Invitational",
-              "meet_id": 391524
-            },
-            {
-              "rank": 49,
-              "name": "Gustavus Adolphus College",
-              "team": "Gustavus Adolphus College",
-              "team_id": 88,
-              "swimmer_id": null,
-              "time_sec": 241.08,
-              "time_str": "4:01.08",
-              "date": "2026-11-20",
-              "meet_name": "Luther Invitational",
-              "meet_id": 397674
-            },
-            {
-              "rank": 50,
-              "name": "University of Lynchburg",
-              "team": "University of Lynchburg",
-              "team_id": 10016800,
-              "swimmer_id": null,
-              "time_sec": 241.23,
-              "time_str": "4:01.23",
-              "date": "2026-11-20",
-              "meet_name": "Centre Mid-Season Invite",
-              "meet_id": 388433
             }
           ]
         },
@@ -20721,8 +20721,8 @@
           "cutoff_rank": 16,
           "cutoff_sec": 589.36,
           "cutoff_str": "9:49.36",
-          "max_rank_cutoff_sec": 618.27,
-          "max_rank_cutoff_str": "10:18.27",
+          "max_rank_cutoff_sec": 618.03,
+          "max_rank_cutoff_str": "10:18.03",
           "leader_sec": 554.45,
           "leader_str": "9:14.45",
           "leader_name": "George Goins",
@@ -20982,6 +20982,18 @@
             },
             {
               "rank": 22,
+              "name": "Jacob Burton",
+              "team": "John Carroll University",
+              "team_id": 150,
+              "swimmer_id": 1640420,
+              "time_sec": 608.78,
+              "time_str": "10:08.78",
+              "date": "2026-12-04",
+              "meet_name": "Bowling Green vs. JCU, ONU",
+              "meet_id": 418337
+            },
+            {
+              "rank": 23,
               "name": "A. J. Mugno",
               "team": "John Carroll University",
               "team_id": 150,
@@ -20993,7 +21005,7 @@
               "meet_id": 416444
             },
             {
-              "rank": 23,
+              "rank": 24,
               "name": "Wes Drake",
               "team": "Denison University",
               "team_id": 118,
@@ -21005,7 +21017,7 @@
               "meet_id": 402397
             },
             {
-              "rank": 24,
+              "rank": 25,
               "name": "Carter Ramsey",
               "team": "Wabash College",
               "team_id": 298,
@@ -21015,18 +21027,6 @@
               "date": "2026-10-24",
               "meet_name": "Wabash vs. Davenport vs. Lewis",
               "meet_id": 400925
-            },
-            {
-              "rank": 25,
-              "name": "Philipp Drappatz",
-              "team": "College of Wooster",
-              "team_id": 108,
-              "swimmer_id": 1639471,
-              "time_sec": 618.27,
-              "time_str": "10:18.27",
-              "date": "2026-11-07",
-              "meet_name": "Wooster vs. Heidelberg",
-              "meet_id": 389583
             }
           ]
         },
@@ -21238,6 +21238,18 @@
             },
             {
               "rank": 17,
+              "name": "Turner Mitten",
+              "team": "Swarthmore College",
+              "team_id": 315,
+              "swimmer_id": 2394713,
+              "time_sec": 572.4,
+              "time_str": "9:32.40",
+              "date": "2026-12-04",
+              "meet_name": "Swarthmore vs. Rowan",
+              "meet_id": 418320
+            },
+            {
+              "rank": 18,
               "name": "Strader Franzese",
               "team": "Kenyon College",
               "team_id": 125,
@@ -21247,18 +21259,6 @@
               "date": "2026-11-07",
               "meet_name": "Kenyon vs. Denison",
               "meet_id": 413936
-            },
-            {
-              "rank": 18,
-              "name": "Turner Mitten",
-              "team": "Swarthmore College",
-              "team_id": 315,
-              "swimmer_id": 2394713,
-              "time_sec": 574.97,
-              "time_str": "9:34.97",
-              "date": "2026-11-22",
-              "meet_name": "F&M Invitational",
-              "meet_id": 414296
             },
             {
               "rank": 19,
@@ -24778,6 +24778,18 @@
             },
             {
               "rank": 23,
+              "name": "Jacob Florio",
+              "team": "John Carroll University",
+              "team_id": 150,
+              "swimmer_id": 1683659,
+              "time_sec": 59.46,
+              "time_str": "59.46",
+              "date": "2026-12-04",
+              "meet_name": "Bowling Green vs. JCU, ONU",
+              "meet_id": 418337
+            },
+            {
+              "rank": 24,
               "name": "Kai-Wen Minnich",
               "team": "DePauw University",
               "team_id": 274,
@@ -24787,18 +24799,6 @@
               "date": "2026-11-21",
               "meet_name": "Centre Mid-Season Invite",
               "meet_id": 388433
-            },
-            {
-              "rank": 24,
-              "name": "Zach Black",
-              "team": "Oberlin College",
-              "team_id": 404,
-              "swimmer_id": 1454840,
-              "time_sec": 59.97,
-              "time_str": "59.97",
-              "date": "2026-11-21",
-              "meet_name": "Oberlin Midseason Invite",
-              "meet_id": 414647
             },
             {
               "rank": 25,
@@ -26602,11 +26602,11 @@
               "team": "John Carroll University",
               "team_id": 150,
               "swimmer_id": 2445697,
-              "time_sec": 51.1,
-              "time_str": "51.10",
-              "date": "2026-11-20",
-              "meet_name": "Magnus Cup Invitational",
-              "meet_id": 416444
+              "time_sec": 51.01,
+              "time_str": "51.01",
+              "date": "2026-12-04",
+              "meet_name": "Bowling Green vs. JCU, ONU",
+              "meet_id": 418337
             },
             {
               "rank": 18,
@@ -28289,8 +28289,8 @@
           "cutoff_rank": 16,
           "cutoff_sec": 113.09,
           "cutoff_str": "1:53.09",
-          "max_rank_cutoff_sec": 116.08,
-          "max_rank_cutoff_str": "1:56.08",
+          "max_rank_cutoff_sec": 115.7,
+          "max_rank_cutoff_str": "1:55.70",
           "leader_sec": 107.39,
           "leader_str": "1:47.39",
           "leader_name": "Luke Swiggett",
@@ -28590,11 +28590,11 @@
               "team": "Wabash College",
               "team_id": 298,
               "swimmer_id": 1674648,
-              "time_sec": 116.08,
-              "time_str": "1:56.08",
-              "date": "2026-11-20",
-              "meet_name": "Gail Moll Pebworth Wabash Invitational",
-              "meet_id": 414760
+              "time_sec": 115.7,
+              "time_str": "1:55.70",
+              "date": "2026-12-04",
+              "meet_name": "Wabash vs. DePauw",
+              "meet_id": 415836
             }
           ]
         },
@@ -33283,10 +33283,10 @@
           "max_rank": 50,
           "count_available": 50,
           "cutoff_rank": 16,
-          "cutoff_sec": 198.52,
-          "cutoff_str": "3:18.52",
-          "max_rank_cutoff_sec": 206.97,
-          "max_rank_cutoff_str": "3:26.97",
+          "cutoff_sec": 198.51,
+          "cutoff_str": "3:18.51",
+          "max_rank_cutoff_sec": 206.93,
+          "max_rank_cutoff_str": "3:26.93",
           "leader_sec": 190.66,
           "leader_str": "3:10.66",
           "leader_name": "University of Chicago",
@@ -33438,6 +33438,18 @@
             },
             {
               "rank": 13,
+              "name": "Amherst College",
+              "team": "Amherst College",
+              "team_id": 103,
+              "swimmer_id": null,
+              "time_sec": 197.82,
+              "time_str": "3:17.82",
+              "date": "2026-12-04",
+              "meet_name": "Jayden Szkirka Memorial Invite",
+              "meet_id": 417100
+            },
+            {
+              "rank": 14,
               "name": "College of New Jersey, The",
               "team": "College of New Jersey, The",
               "team_id": 52,
@@ -33449,7 +33461,7 @@
               "meet_id": 416724
             },
             {
-              "rank": 14,
+              "rank": 15,
               "name": "Trinity University (Texas)",
               "team": "Trinity University (Texas)",
               "team_id": 322,
@@ -33461,7 +33473,7 @@
               "meet_id": 414803
             },
             {
-              "rank": 15,
+              "rank": 16,
               "name": "Rochester Institute of Technology",
               "team": "Rochester Institute of Technology",
               "team_id": 30,
@@ -33473,7 +33485,7 @@
               "meet_id": 415589
             },
             {
-              "rank": 16,
+              "rank": 17,
               "name": "Case Western Reserve University",
               "team": "Case Western Reserve University",
               "team_id": 200,
@@ -33485,7 +33497,7 @@
               "meet_id": 414555
             },
             {
-              "rank": 17,
+              "rank": 18,
               "name": "Bridgewater College",
               "team": "Bridgewater College",
               "team_id": 549,
@@ -33497,7 +33509,19 @@
               "meet_id": 416430
             },
             {
-              "rank": 18,
+              "rank": 19,
+              "name": "Williams College",
+              "team": "Williams College",
+              "team_id": 119,
+              "swimmer_id": null,
+              "time_sec": 198.97,
+              "time_str": "3:18.97",
+              "date": "2026-12-04",
+              "meet_name": "Jayden Szkirka Memorial Invite",
+              "meet_id": 417100
+            },
+            {
+              "rank": 20,
               "name": "Hope College",
               "team": "Hope College",
               "team_id": 99,
@@ -33509,7 +33533,7 @@
               "meet_id": 414555
             },
             {
-              "rank": 19,
+              "rank": 21,
               "name": "Calvin University",
               "team": "Calvin University",
               "team_id": 55,
@@ -33521,7 +33545,7 @@
               "meet_id": 414374
             },
             {
-              "rank": 20,
+              "rank": 22,
               "name": "University of California-Santa Cruz",
               "team": "University of California-Santa Cruz",
               "team_id": 182,
@@ -33533,7 +33557,7 @@
               "meet_id": 405729
             },
             {
-              "rank": 21,
+              "rank": 23,
               "name": "State University of New York at Geneseo",
               "team": "State University of New York at Geneseo",
               "team_id": 346,
@@ -33545,7 +33569,7 @@
               "meet_id": 414555
             },
             {
-              "rank": 22,
+              "rank": 24,
               "name": "Grinnell College",
               "team": "Grinnell College",
               "team_id": 2,
@@ -33557,7 +33581,7 @@
               "meet_id": 414688
             },
             {
-              "rank": 23,
+              "rank": 25,
               "name": "Pomona-Pitzer Colleges",
               "team": "Pomona-Pitzer Colleges",
               "team_id": 10,
@@ -33569,7 +33593,7 @@
               "meet_id": 413120
             },
             {
-              "rank": 24,
+              "rank": 26,
               "name": "Chapman University",
               "team": "Chapman University",
               "team_id": 85,
@@ -33581,7 +33605,7 @@
               "meet_id": 413243
             },
             {
-              "rank": 25,
+              "rank": 27,
               "name": "U.S. Merchant Marine Academy",
               "team": "U.S. Merchant Marine Academy",
               "team_id": 311,
@@ -33593,7 +33617,7 @@
               "meet_id": 416724
             },
             {
-              "rank": 26,
+              "rank": 28,
               "name": "Milwaukee School of Engineering",
               "team": "Milwaukee School of Engineering",
               "team_id": 10033686,
@@ -33605,7 +33629,7 @@
               "meet_id": 412483
             },
             {
-              "rank": 27,
+              "rank": 29,
               "name": "Roger Williams University",
               "team": "Roger Williams University",
               "team_id": 560,
@@ -33617,7 +33641,7 @@
               "meet_id": 415006
             },
             {
-              "rank": 28,
+              "rank": 30,
               "name": "Augustana College",
               "team": "Augustana College",
               "team_id": 232,
@@ -33629,7 +33653,7 @@
               "meet_id": 412483
             },
             {
-              "rank": 29,
+              "rank": 31,
               "name": "Claremont McKenna-Harvey Mudd-Scripps Colleges",
               "team": "Claremont McKenna-Harvey Mudd-Scripps Colleges",
               "team_id": 261,
@@ -33641,7 +33665,7 @@
               "meet_id": 408963
             },
             {
-              "rank": 30,
+              "rank": 32,
               "name": "Gustavus Adolphus College",
               "team": "Gustavus Adolphus College",
               "team_id": 88,
@@ -33653,7 +33677,7 @@
               "meet_id": 397674
             },
             {
-              "rank": 31,
+              "rank": 33,
               "name": "Centre College",
               "team": "Centre College",
               "team_id": 244,
@@ -33665,7 +33689,7 @@
               "meet_id": 388433
             },
             {
-              "rank": 32,
+              "rank": 34,
               "name": "University of Mary Washington",
               "team": "University of Mary Washington",
               "team_id": 144,
@@ -33677,7 +33701,7 @@
               "meet_id": 414464
             },
             {
-              "rank": 33,
+              "rank": 35,
               "name": "Massachusetts Institute of Technology",
               "team": "Massachusetts Institute of Technology",
               "team_id": 14,
@@ -33689,7 +33713,7 @@
               "meet_id": 411319
             },
             {
-              "rank": 34,
+              "rank": 36,
               "name": "Whitworth University",
               "team": "Whitworth University",
               "team_id": 40,
@@ -33701,7 +33725,7 @@
               "meet_id": 415319
             },
             {
-              "rank": 35,
+              "rank": 37,
               "name": "University of Wisconsin-Eau Claire",
               "team": "University of Wisconsin-Eau Claire",
               "team_id": 367,
@@ -33713,19 +33737,7 @@
               "meet_id": 413120
             },
             {
-              "rank": 36,
-              "name": "Amherst College",
-              "team": "Amherst College",
-              "team_id": 103,
-              "swimmer_id": null,
-              "time_sec": 204.0,
-              "time_str": "3:24.00",
-              "date": "2026-11-23",
-              "meet_name": "Wesleyan vs. Amherst",
-              "meet_id": 414650
-            },
-            {
-              "rank": 37,
+              "rank": 38,
               "name": "Rowan University",
               "team": "Rowan University",
               "team_id": 488,
@@ -33737,7 +33749,7 @@
               "meet_id": 416430
             },
             {
-              "rank": 38,
+              "rank": 39,
               "name": "Washington and Lee University",
               "team": "Washington and Lee University",
               "team_id": 286,
@@ -33749,7 +33761,7 @@
               "meet_id": 416453
             },
             {
-              "rank": 39,
+              "rank": 40,
               "name": "U.S. Coast Guard Academy",
               "team": "U.S. Coast Guard Academy",
               "team_id": 324,
@@ -33761,7 +33773,7 @@
               "meet_id": 416289
             },
             {
-              "rank": 40,
+              "rank": 41,
               "name": "Berry College",
               "team": "Berry College",
               "team_id": 611,
@@ -33773,7 +33785,7 @@
               "meet_id": 388433
             },
             {
-              "rank": 41,
+              "rank": 42,
               "name": "DePauw University",
               "team": "DePauw University",
               "team_id": 274,
@@ -33785,7 +33797,7 @@
               "meet_id": 414555
             },
             {
-              "rank": 42,
+              "rank": 43,
               "name": "California Institute of Technology",
               "team": "California Institute of Technology",
               "team_id": 187,
@@ -33797,7 +33809,7 @@
               "meet_id": 416194
             },
             {
-              "rank": 43,
+              "rank": 44,
               "name": "Swarthmore College",
               "team": "Swarthmore College",
               "team_id": 315,
@@ -33809,7 +33821,7 @@
               "meet_id": 413120
             },
             {
-              "rank": 44,
+              "rank": 45,
               "name": "Colorado College",
               "team": "Colorado College",
               "team_id": 13,
@@ -33821,7 +33833,7 @@
               "meet_id": 414803
             },
             {
-              "rank": 45,
+              "rank": 46,
               "name": "Babson College",
               "team": "Babson College",
               "team_id": 207,
@@ -33833,7 +33845,7 @@
               "meet_id": 415006
             },
             {
-              "rank": 46,
+              "rank": 47,
               "name": "Marymount University (Virginia)",
               "team": "Marymount University (Virginia)",
               "team_id": 473,
@@ -33845,7 +33857,7 @@
               "meet_id": 414861
             },
             {
-              "rank": 47,
+              "rank": 48,
               "name": "Clarkson University",
               "team": "Clarkson University",
               "team_id": 263,
@@ -33857,7 +33869,7 @@
               "meet_id": 415589
             },
             {
-              "rank": 48,
+              "rank": 49,
               "name": "California Lutheran University",
               "team": "California Lutheran University",
               "team_id": 619,
@@ -33869,7 +33881,7 @@
               "meet_id": 416194
             },
             {
-              "rank": 49,
+              "rank": 50,
               "name": "Stevens Institute",
               "team": "Stevens Institute",
               "team_id": 313,
@@ -33879,18 +33891,6 @@
               "date": "2026-11-20",
               "meet_name": "TCNJ Invitational",
               "meet_id": 416724
-            },
-            {
-              "rank": 50,
-              "name": "Carthage College",
-              "team": "Carthage College",
-              "team_id": 199,
-              "swimmer_id": null,
-              "time_sec": 206.97,
-              "time_str": "3:26.97",
-              "date": "2026-11-20",
-              "meet_name": "Carthage Classic Firebird Fest",
-              "meet_id": 412483
             }
           ]
         },
