@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T02:52:49Z",
-  "generated_at_et": "Dec 04, 2026 at 09:52 PM ET",
+  "generated_at": "2026-12-05T03:00:44Z",
+  "generated_at_et": "Dec 04, 2026 at 10:00 PM ET",
   "team": {
     "name": "DePauw University",
     "short_name": "DePauw",
@@ -59183,6 +59183,116 @@
     }
   },
   "meets": [
+    {
+      "meet_id": "2027-kenyon-first-chance",
+      "meet_name": "Kenyon College First Chance Meet",
+      "source": "Pending upload to SwimCloud / Live Stats",
+      "is_live_or_active": false,
+      "completed_event_files": 0,
+      "total_event_files": 0,
+      "summary": {
+        "total_swims": 0,
+        "notable_swims": 0,
+        "d3_highlight": 0,
+        "d3_top50": 0,
+        "ncaa_b_cut": 0,
+        "nationals_invite": 0,
+        "ncac_top": 0,
+        "ncac_a_final": 0,
+        "on_bubble": 0,
+        "pb_count": 0,
+        "sb_count": 0
+      },
+      "entries": []
+    },
+    {
+      "meet_id": "2027-ncac-championships",
+      "meet_name": "2027 NCAC Championships",
+      "source": "Pending upload to SwimCloud / Live Stats",
+      "is_live_or_active": false,
+      "completed_event_files": 0,
+      "total_event_files": 0,
+      "summary": {
+        "total_swims": 0,
+        "notable_swims": 0,
+        "d3_highlight": 0,
+        "d3_top50": 0,
+        "ncaa_b_cut": 0,
+        "nationals_invite": 0,
+        "ncac_top": 0,
+        "ncac_a_final": 0,
+        "on_bubble": 0,
+        "pb_count": 0,
+        "sb_count": 0
+      },
+      "entries": []
+    },
+    {
+      "meet_id": "2027-depauw-at-washu",
+      "meet_name": "DePauw at WashU",
+      "source": "Pending upload to SwimCloud / Live Stats",
+      "is_live_or_active": false,
+      "completed_event_files": 0,
+      "total_event_files": 0,
+      "summary": {
+        "total_swims": 0,
+        "notable_swims": 0,
+        "d3_highlight": 0,
+        "d3_top50": 0,
+        "ncaa_b_cut": 0,
+        "nationals_invite": 0,
+        "ncac_top": 0,
+        "ncac_a_final": 0,
+        "on_bubble": 0,
+        "pb_count": 0,
+        "sb_count": 0
+      },
+      "entries": []
+    },
+    {
+      "meet_id": "2027-depauw-vs-franklin",
+      "meet_name": "DePauw vs. Franklin",
+      "source": "Pending upload to SwimCloud / Live Stats",
+      "is_live_or_active": false,
+      "completed_event_files": 0,
+      "total_event_files": 0,
+      "summary": {
+        "total_swims": 0,
+        "notable_swims": 0,
+        "d3_highlight": 0,
+        "d3_top50": 0,
+        "ncaa_b_cut": 0,
+        "nationals_invite": 0,
+        "ncac_top": 0,
+        "ncac_a_final": 0,
+        "on_bubble": 0,
+        "pb_count": 0,
+        "sb_count": 0
+      },
+      "entries": []
+    },
+    {
+      "meet_id": "2027-depauw-vs-lewis",
+      "meet_name": "DePauw vs. Lewis",
+      "source": "Pending upload to SwimCloud / Live Stats",
+      "is_live_or_active": false,
+      "completed_event_files": 0,
+      "total_event_files": 0,
+      "summary": {
+        "total_swims": 0,
+        "notable_swims": 0,
+        "d3_highlight": 0,
+        "d3_top50": 0,
+        "ncaa_b_cut": 0,
+        "nationals_invite": 0,
+        "ncac_top": 0,
+        "ncac_a_final": 0,
+        "on_bubble": 0,
+        "pb_count": 0,
+        "sb_count": 0
+      },
+      "entries": []
+    },
     {
       "meet_id": "2026-wabash-vs-depauw",
       "meet_name": "Wabash vs. DePauw",

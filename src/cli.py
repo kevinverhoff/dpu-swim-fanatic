@@ -130,6 +130,7 @@ def run_pipeline(
                         swimcloud_meet_id=int(sc_id),
                         meet_id=mid,
                         meet_name=mname,
+                        genders=m_cfg.get("genders"),
                     )
                     if sc_data.get("splashes"):
                         meet_raw = sc_data

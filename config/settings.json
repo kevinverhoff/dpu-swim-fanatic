@@ -89,6 +89,56 @@
   },
   "meets": [
     {
+      "id": "2027-kenyon-first-chance",
+      "name": "Kenyon College First Chance Meet",
+      "host": "Kenyon College (Gambier, OH)",
+      "start_date": "2027-02-19",
+      "end_date": "2027-02-19",
+      "source_type": "swimcloud",
+      "live_url": null,
+      "swimcloud_meet_id": null
+    },
+    {
+      "id": "2027-ncac-championships",
+      "name": "2027 NCAC Championships",
+      "host": "Denison University (Granville, OH)",
+      "start_date": "2027-02-10",
+      "end_date": "2027-02-13",
+      "source_type": "swimcloud",
+      "live_url": null,
+      "swimcloud_meet_id": null
+    },
+    {
+      "id": "2027-depauw-at-washu",
+      "name": "DePauw at WashU",
+      "host": "Washington University in St. Louis (St. Louis, MO)",
+      "start_date": "2027-01-30",
+      "end_date": "2027-01-30",
+      "source_type": "swimcloud",
+      "live_url": null,
+      "swimcloud_meet_id": null
+    },
+    {
+      "id": "2027-depauw-vs-franklin",
+      "name": "DePauw vs. Franklin",
+      "host": "DePauw University (Greencastle, IN)",
+      "start_date": "2027-01-16",
+      "end_date": "2027-01-16",
+      "source_type": "swimcloud",
+      "live_url": null,
+      "swimcloud_meet_id": null
+    },
+    {
+      "id": "2027-depauw-vs-lewis",
+      "name": "DePauw vs. Lewis",
+      "host": "DePauw University (Greencastle, IN)",
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-09",
+      "source_type": "swimcloud",
+      "live_url": null,
+      "swimcloud_meet_id": null
+    },
+    {
       "id": "2026-wabash-vs-depauw",
       "name": "Wabash vs. DePauw",
       "host": "Wabash College (Crawfordsville, IN)",
@@ -96,7 +146,8 @@
       "end_date": "2026-12-04",
       "source_type": "swimcloud",
       "live_url": null,
-      "swimcloud_meet_id": 415836
+      "swimcloud_meet_id": 415836,
+      "genders": ["M"]
     },
     {
       "id": "2026-total-performance",

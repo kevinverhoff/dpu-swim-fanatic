@@ -323,6 +323,7 @@ def fetch_swimcloud_meet_for_team(
     swimcloud_meet_id: int,
     meet_id: str,
     meet_name: str,
+    genders: Optional[list[str]] = None,
 ) -> dict[str, Any]:
     """Fetch all team splashes for a specific SwimCloud meet_id using /api/splashes/top_times/?dont_group=true."""
     team_id = int(settings["team"]["swimcloud_team_id"])
@@ -337,7 +338,8 @@ def fetch_swimcloud_meet_for_team(
         "SO": "Swim-Off",
     }
 
-    for gender in ("F", "M"):
+    target_genders = genders if genders else ["F", "M"]
+    for gender in target_genders:
         for ev in settings["events"]:
             ev_id = ev["id"]
             ev_code = ev["swimcloud_code"]
@@ -351,7 +353,8 @@ def fetch_swimcloud_meet_for_team(
                     dont_group=True,
                     max_pages=4,
                 )
-            except Exception:
+            except Exception as e:
+                print(f"    [warn] SwimCloud fetch failed for {gender} {ev_id} in {meet_name}: {e}")
                 rows = []
 
             for r in rows:

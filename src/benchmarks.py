@@ -3,6 +3,7 @@
 from __future__ import annotations
 import json
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -44,16 +45,33 @@ def fetch_swimcloud_top_times(
 
         qs = urllib.parse.urlencode(params, safe="|")
         url = f"https://www.swimcloud.com/api/splashes/top_times/?{qs}"
-        req = urllib.request.Request(url, headers=HEADERS)
-        with urllib.request.urlopen(req, timeout=20) as resp:
-            payload = json.loads(resp.read().decode("utf-8"))
-            if not isinstance(payload, dict):
+        payload: Any = None
+        for attempt in range(4):
+            if attempt > 0:
+                time.sleep(2.0 ** attempt)
+            else:
+                time.sleep(0.25)
+            req = urllib.request.Request(url, headers=HEADERS)
+            try:
+                with urllib.request.urlopen(req, timeout=20) as resp:
+                    payload = json.loads(resp.read().decode("utf-8"))
+                if isinstance(payload, dict) and "too many" in str(payload.get("error", "")).lower():
+                    if attempt < 3:
+                        continue
+                    raise urllib.error.HTTPError(url, 429, "Too Many Requests", resp.headers, None)
                 break
-            rows = payload.get("results", [])
-            all_results.extend(rows)
-            page_count = int(payload.get("page_count") or 1)
-            if page >= page_count or not rows:
-                break
+            except urllib.error.HTTPError as e:
+                if e.code in (429, 500, 502, 503, 504) and attempt < 3:
+                    continue
+                raise
+
+        if not isinstance(payload, dict):
+            break
+        rows = payload.get("results", [])
+        all_results.extend(rows)
+        page_count = int(payload.get("page_count") or 1)
+        if page >= page_count or not rows:
+            break
     return all_results
 
 

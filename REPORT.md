@@ -1,6 +1,31 @@
 # DePauw Swim Fanatic — Best Performances Report (2026-27)
-**Last Updated:** `Dec 04, 2026 at 09:52 PM ET`  
+**Last Updated:** `Dec 04, 2026 at 10:00 PM ET`  
 _Ordered by: 1) NCAA DIII Rank (Top 24 Individual / Top 16 Relays highlighted, shown through Top 50) · 2) NCAA B-Cut · 3) 2025-26 NCAA Qualifier Line · 4) NCAC Rank (Top 16 Individual / Top 8 Relays)_
+
+## Kenyon College First Chance Meet
+- **Source**: Pending upload to SwimCloud / Live Stats | **Swims Evaluated**: 0 | **Notable / On-Bubble**: **0** (🇺🇸 NCAA DIII Top 24/16: **0** [Top 50: **0**], 🏅 NCAA B-Cut: **0**, 🏆 NCAA Qualifier Line: **0**, 🐯 NCAC Top 16/8: **0** [Top 8 A-Final: **0**], 🔥 On the Bubble: **0**, ⭐ DePauw PB: **0**, ⚡ Season Best: **0**)
+
+_No swims currently loaded or matching thresholds for this meet yet._
+
+## 2027 NCAC Championships
+- **Source**: Pending upload to SwimCloud / Live Stats | **Swims Evaluated**: 0 | **Notable / On-Bubble**: **0** (🇺🇸 NCAA DIII Top 24/16: **0** [Top 50: **0**], 🏅 NCAA B-Cut: **0**, 🏆 NCAA Qualifier Line: **0**, 🐯 NCAC Top 16/8: **0** [Top 8 A-Final: **0**], 🔥 On the Bubble: **0**, ⭐ DePauw PB: **0**, ⚡ Season Best: **0**)
+
+_No swims currently loaded or matching thresholds for this meet yet._
+
+## DePauw at WashU
+- **Source**: Pending upload to SwimCloud / Live Stats | **Swims Evaluated**: 0 | **Notable / On-Bubble**: **0** (🇺🇸 NCAA DIII Top 24/16: **0** [Top 50: **0**], 🏅 NCAA B-Cut: **0**, 🏆 NCAA Qualifier Line: **0**, 🐯 NCAC Top 16/8: **0** [Top 8 A-Final: **0**], 🔥 On the Bubble: **0**, ⭐ DePauw PB: **0**, ⚡ Season Best: **0**)
+
+_No swims currently loaded or matching thresholds for this meet yet._
+
+## DePauw vs. Franklin
+- **Source**: Pending upload to SwimCloud / Live Stats | **Swims Evaluated**: 0 | **Notable / On-Bubble**: **0** (🇺🇸 NCAA DIII Top 24/16: **0** [Top 50: **0**], 🏅 NCAA B-Cut: **0**, 🏆 NCAA Qualifier Line: **0**, 🐯 NCAC Top 16/8: **0** [Top 8 A-Final: **0**], 🔥 On the Bubble: **0**, ⭐ DePauw PB: **0**, ⚡ Season Best: **0**)
+
+_No swims currently loaded or matching thresholds for this meet yet._
+
+## DePauw vs. Lewis
+- **Source**: Pending upload to SwimCloud / Live Stats | **Swims Evaluated**: 0 | **Notable / On-Bubble**: **0** (🇺🇸 NCAA DIII Top 24/16: **0** [Top 50: **0**], 🏅 NCAA B-Cut: **0**, 🏆 NCAA Qualifier Line: **0**, 🐯 NCAC Top 16/8: **0** [Top 8 A-Final: **0**], 🔥 On the Bubble: **0**, ⭐ DePauw PB: **0**, ⚡ Season Best: **0**)
+
+_No swims currently loaded or matching thresholds for this meet yet._
 
 ## Wabash vs. DePauw
 - **Source**: SwimCloud API (Meet #415836) | **Swims Evaluated**: 52 | **Notable / On-Bubble**: **8** (🇺🇸 NCAA DIII Top 24/16: **0** [Top 50: **0**], 🏅 NCAA B-Cut: **0**, 🏆 NCAA Qualifier Line: **0**, 🐯 NCAC Top 16/8: **1** [Top 8 A-Final: **1**], 🔥 On the Bubble: **4**, ⭐ DePauw PB: **1**, ⚡ Season Best: **3**)
