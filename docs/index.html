@@ -578,13 +578,13 @@
       const allOpt = document.createElement("option");
       allOpt.value = "ALL";
       allOpt.textContent = "All Tracked Meets Combined";
+      allOpt.selected = true;
       meetSel.appendChild(allOpt);
 
-      (DATA.meets || []).forEach((m, idx) => {
+      (DATA.meets || []).forEach((m) => {
         const opt = document.createElement("option");
         opt.value = m.meet_id;
         opt.textContent = `${m.meet_name} (${m.summary.notable_swims} notable / ${m.summary.total_swims} swims)`;
-        if (idx === 0) opt.selected = true;
         meetSel.appendChild(opt);
       });
 
