@@ -54,7 +54,7 @@ def run_pipeline(
         settings=settings,
         cache_path=cache_path,
         force_refresh=force_benchmarks and not use_cached_benchmarks,
-        max_age_hours=9999.0 if use_cached_benchmarks else 0.25,
+        max_age_hours=9999.0 if use_cached_benchmarks else 2.0,
     )
     team_bests_path = repo_root / "data" / "cache" / "team_bests.json"
     team_bests = load_or_refresh_team_bests(
