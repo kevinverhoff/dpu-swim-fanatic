@@ -1,6 +1,6 @@
 window.DPU_SWIM_DATA = {
-  "generated_at": "2026-12-05T02:41:29Z",
-  "generated_at_et": "Dec 04, 2026 at 09:41 PM ET",
+  "generated_at": "2026-12-05T02:51:29Z",
+  "generated_at_et": "Dec 04, 2026 at 09:51 PM ET",
   "team": {
     "name": "DePauw University",
     "short_name": "DePauw",
