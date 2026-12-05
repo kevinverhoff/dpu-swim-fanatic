@@ -1,6 +1,6 @@
 window.DPU_SWIM_DATA = {
-  "generated_at": "2026-12-05T05:27:19Z",
-  "generated_at_et": "Dec 05, 2026 at 12:27 AM ET",
+  "generated_at": "2026-12-05T21:44:17Z",
+  "generated_at_et": "Dec 05, 2026 at 04:44 PM ET",
   "team": {
     "name": "DePauw University",
     "short_name": "DePauw",
@@ -30,8 +30,8 @@ window.DPU_SWIM_DATA = {
   "benchmarks": {
     "season": "2026-27",
     "swimcloud_season_id": 30,
-    "fetched_epoch": 1796448359,
-    "fetched_iso": "2026-12-05T05:25:59Z",
+    "fetched_epoch": 1796506939,
+    "fetched_iso": "2026-12-05T21:42:19Z",
     "events": {
       "F": {
         "50_FREE": {
@@ -2252,10 +2252,10 @@ window.DPU_SWIM_DATA = {
             "max_rank": 50,
             "count_available": 50,
             "cutoff_rank": 24,
-            "cutoff_sec": 112.3,
-            "cutoff_str": "1:52.30",
-            "max_rank_cutoff_sec": 114.17,
-            "max_rank_cutoff_str": "1:54.17",
+            "cutoff_sec": 112.23,
+            "cutoff_str": "1:52.23",
+            "max_rank_cutoff_sec": 113.79,
+            "max_rank_cutoff_str": "1:53.79",
             "leader_sec": 109.89,
             "leader_str": "1:49.89",
             "leader_name": "Ella Roberson",
@@ -2275,6 +2275,18 @@ window.DPU_SWIM_DATA = {
               },
               {
                 "rank": 2,
+                "name": "Sophie Phelps",
+                "team": "Williams College",
+                "team_id": 119,
+                "swimmer_id": 1627121,
+                "time_sec": 110.02,
+                "time_str": "1:50.02",
+                "date": "2026-12-05",
+                "meet_name": "Jayden Szkirka Memorial Invite",
+                "meet_id": 417100
+              },
+              {
+                "rank": 3,
                 "name": "Rebecca Fury",
                 "team": "Emory University",
                 "team_id": 123,
@@ -2286,7 +2298,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 394923
               },
               {
-                "rank": 3,
+                "rank": 4,
                 "name": "Natalie Boorjian",
                 "team": "Emory University",
                 "team_id": 123,
@@ -2298,7 +2310,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 395727
               },
               {
-                "rank": 4,
+                "rank": 5,
                 "name": "Nora Lee Brown",
                 "team": "Kenyon College",
                 "team_id": 125,
@@ -2310,7 +2322,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414555
               },
               {
-                "rank": 5,
+                "rank": 6,
                 "name": "Liza Pozhenko",
                 "team": "Johns Hopkins University",
                 "team_id": 111,
@@ -2322,7 +2334,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 396825
               },
               {
-                "rank": 6,
+                "rank": 7,
                 "name": "Emma Lunn",
                 "team": "Emory University",
                 "team_id": 123,
@@ -2334,7 +2346,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 395727
               },
               {
-                "rank": 7,
+                "rank": 8,
                 "name": "Ellie Burkhardt",
                 "team": "Pomona-Pitzer Colleges",
                 "team_id": 10,
@@ -2346,7 +2358,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 413120
               },
               {
-                "rank": 8,
+                "rank": 9,
                 "name": "Mary Feliz",
                 "team": "Massachusetts Institute of Technology",
                 "team_id": 14,
@@ -2358,7 +2370,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 413824
               },
               {
-                "rank": 9,
+                "rank": 10,
                 "name": "Edie Patterson",
                 "team": "DePauw University",
                 "team_id": 274,
@@ -2370,7 +2382,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414555
               },
               {
-                "rank": 10,
+                "rank": 11,
                 "name": "Katie Swan",
                 "team": "Emory University",
                 "team_id": 123,
@@ -2382,7 +2394,19 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 395727
               },
               {
-                "rank": 11,
+                "rank": 12,
+                "name": "Esme Van Orden",
+                "team": "Williams College",
+                "team_id": 119,
+                "swimmer_id": 1895561,
+                "time_sec": 110.76,
+                "time_str": "1:50.76",
+                "date": "2026-12-05",
+                "meet_name": "Jayden Szkirka Memorial Invite",
+                "meet_id": 417100
+              },
+              {
+                "rank": 13,
                 "name": "Lorelai Bremer",
                 "team": "Swarthmore College",
                 "team_id": 315,
@@ -2394,7 +2418,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 413120
               },
               {
-                "rank": 12,
+                "rank": 14,
                 "name": "Rowan O'Donoghue",
                 "team": "Salisbury University",
                 "team_id": 495,
@@ -2406,7 +2430,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 407077
               },
               {
-                "rank": 13,
+                "rank": 15,
                 "name": "Llew Ladomirak",
                 "team": "New York University",
                 "team_id": 59,
@@ -2418,7 +2442,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 396825
               },
               {
-                "rank": 14,
+                "rank": 16,
                 "name": "Elodie Mitchell",
                 "team": "Emory University",
                 "team_id": 123,
@@ -2430,7 +2454,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 394923
               },
               {
-                "rank": 15,
+                "rank": 17,
                 "name": "Genine Collins",
                 "team": "Swarthmore College",
                 "team_id": 315,
@@ -2442,7 +2466,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 413120
               },
               {
-                "rank": 16,
+                "rank": 18,
                 "name": "Sydney Smith",
                 "team": "Massachusetts Institute of Technology",
                 "team_id": 14,
@@ -2454,7 +2478,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 413824
               },
               {
-                "rank": 17,
+                "rank": 19,
                 "name": "Sarah Cohen",
                 "team": "Washington University (Missouri)",
                 "team_id": 94,
@@ -2466,7 +2490,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414688
               },
               {
-                "rank": 18,
+                "rank": 20,
                 "name": "Gene Sunthornrangsri",
                 "team": "Carnegie Mellon University",
                 "team_id": 33,
@@ -2478,7 +2502,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414555
               },
               {
-                "rank": 19,
+                "rank": 21,
                 "name": "Reilly O'Hara",
                 "team": "Denison University",
                 "team_id": 118,
@@ -2490,7 +2514,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 395727
               },
               {
-                "rank": 20,
+                "rank": 22,
                 "name": "Alexandra Milisavljevic",
                 "team": "University of Chicago",
                 "team_id": 259,
@@ -2502,7 +2526,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414688
               },
               {
-                "rank": 21,
+                "rank": 23,
                 "name": "Meredith Teague",
                 "team": "Emory University",
                 "team_id": 123,
@@ -2514,7 +2538,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 394923
               },
               {
-                "rank": 22,
+                "rank": 24,
                 "name": "Lian Jeong Engle",
                 "team": "New York University",
                 "team_id": 59,
@@ -2526,7 +2550,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 396825
               },
               {
-                "rank": 23,
+                "rank": 25,
                 "name": "Layla Umstead",
                 "team": "Hope College",
                 "team_id": 99,
@@ -2538,7 +2562,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 399864
               },
               {
-                "rank": 24,
+                "rank": 26,
                 "name": "Aika Swanson",
                 "team": "Claremont McKenna-Harvey Mudd-Scripps Colleges",
                 "team_id": 261,
@@ -2550,7 +2574,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 411388
               },
               {
-                "rank": 25,
+                "rank": 27,
                 "name": "Iris Qi",
                 "team": "Washington University (Missouri)",
                 "team_id": 94,
@@ -2562,7 +2586,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414688
               },
               {
-                "rank": 26,
+                "rank": 28,
                 "name": "Katy Hawk",
                 "team": "University of California-Santa Cruz",
                 "team_id": 182,
@@ -2574,7 +2598,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 411170
               },
               {
-                "rank": 27,
+                "rank": 29,
                 "name": "Maya Garcia-Hale",
                 "team": "University of California-Santa Cruz",
                 "team_id": 182,
@@ -2586,7 +2610,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 413243
               },
               {
-                "rank": 28,
+                "rank": 30,
                 "name": "Emma Merkel",
                 "team": "Calvin University",
                 "team_id": 55,
@@ -2598,7 +2622,19 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414374
               },
               {
-                "rank": 29,
+                "rank": 31,
+                "name": "Anna Doherty",
+                "team": "Williams College",
+                "team_id": 119,
+                "swimmer_id": 1870036,
+                "time_sec": 112.58,
+                "time_str": "1:52.58",
+                "date": "2026-12-05",
+                "meet_name": "Jayden Szkirka Memorial Invite",
+                "meet_id": 417100
+              },
+              {
+                "rank": 32,
                 "name": "Emme D'Errico",
                 "team": "Hope College",
                 "team_id": 99,
@@ -2610,7 +2646,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414555
               },
               {
-                "rank": 30,
+                "rank": 33,
                 "name": "Jessie Crane",
                 "team": "Massachusetts Institute of Technology",
                 "team_id": 14,
@@ -2622,7 +2658,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 408993
               },
               {
-                "rank": 31,
+                "rank": 34,
                 "name": "Nina Schuerer",
                 "team": "Kenyon College",
                 "team_id": 125,
@@ -2634,7 +2670,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414555
               },
               {
-                "rank": 32,
+                "rank": 35,
                 "name": "Maren Rusk",
                 "team": "Pomona-Pitzer Colleges",
                 "team_id": 10,
@@ -2646,7 +2682,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 413120
               },
               {
-                "rank": 33,
+                "rank": 36,
                 "name": "Wesley Wales",
                 "team": "Washington University (Missouri)",
                 "team_id": 94,
@@ -2658,7 +2694,19 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414688
               },
               {
-                "rank": 34,
+                "rank": 37,
+                "name": "Ava Insteness",
+                "team": "Amherst College",
+                "team_id": 103,
+                "swimmer_id": 1821036,
+                "time_sec": 112.87,
+                "time_str": "1:52.87",
+                "date": "2026-12-05",
+                "meet_name": "Jayden Szkirka Memorial Invite",
+                "meet_id": 417100
+              },
+              {
+                "rank": 38,
                 "name": "Ava Craig",
                 "team": "Swarthmore College",
                 "team_id": 315,
@@ -2670,7 +2718,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414296
               },
               {
-                "rank": 35,
+                "rank": 39,
                 "name": "Grace Kovach",
                 "team": "Franklin & Marshall College",
                 "team_id": 64,
@@ -2682,7 +2730,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414296
               },
               {
-                "rank": 36,
+                "rank": 40,
                 "name": "Izzy Westling",
                 "team": "New York University",
                 "team_id": 59,
@@ -2694,7 +2742,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 396825
               },
               {
-                "rank": 37,
+                "rank": 41,
                 "name": "Alicia Maehara",
                 "team": "Johns Hopkins University",
                 "team_id": 111,
@@ -2706,7 +2754,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 396825
               },
               {
-                "rank": 38,
+                "rank": 42,
                 "name": "Sophia Xu",
                 "team": "University of Chicago",
                 "team_id": 259,
@@ -2718,7 +2766,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 413120
               },
               {
-                "rank": 39,
+                "rank": 43,
                 "name": "Eszter Kiss",
                 "team": "Stevens Institute",
                 "team_id": 313,
@@ -2730,7 +2778,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 416724
               },
               {
-                "rank": 40,
+                "rank": 44,
                 "name": "Jena Lawlor",
                 "team": "Denison University",
                 "team_id": 118,
@@ -2742,7 +2790,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 395727
               },
               {
-                "rank": 41,
+                "rank": 45,
                 "name": "Molly Sleman",
                 "team": "New York University",
                 "team_id": 59,
@@ -2754,7 +2802,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 396825
               },
               {
-                "rank": 42,
+                "rank": 46,
                 "name": "Lola Early",
                 "team": "Emory University",
                 "team_id": 123,
@@ -2766,7 +2814,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 395727
               },
               {
-                "rank": 43,
+                "rank": 47,
                 "name": "Deniz Guvenc",
                 "team": "Kenyon College",
                 "team_id": 125,
@@ -2778,7 +2826,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414555
               },
               {
-                "rank": 44,
+                "rank": 48,
                 "name": "Isabella Jin",
                 "team": "Bowdoin College",
                 "team_id": 36,
@@ -2790,7 +2838,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 415198
               },
               {
-                "rank": 45,
+                "rank": 49,
                 "name": "Maren Tattersall",
                 "team": "Pomona-Pitzer Colleges",
                 "team_id": 10,
@@ -2802,7 +2850,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 413243
               },
               {
-                "rank": 46,
+                "rank": 50,
                 "name": "Finnley Gore",
                 "team": "Chapman University",
                 "team_id": 85,
@@ -2812,54 +2860,6 @@ window.DPU_SWIM_DATA = {
                 "date": "2026-11-21",
                 "meet_name": "PCSC Invite @ELAC",
                 "meet_id": 413243
-              },
-              {
-                "rank": 47,
-                "name": "Olivia Morse",
-                "team": "Denison University",
-                "team_id": 118,
-                "swimmer_id": 1503192,
-                "time_sec": 113.96,
-                "time_str": "1:53.96",
-                "date": "2026-11-20",
-                "meet_name": "Denison Invitational",
-                "meet_id": 395727
-              },
-              {
-                "rank": 48,
-                "name": "Kaya Alvegaard-Struble",
-                "team": "Trinity University (Texas)",
-                "team_id": 322,
-                "swimmer_id": 1847797,
-                "time_sec": 113.98,
-                "time_str": "1:53.98",
-                "date": "2026-11-21",
-                "meet_name": "Trinity University Tiger Invitational",
-                "meet_id": 414803
-              },
-              {
-                "rank": 49,
-                "name": "Harper Stevenson",
-                "team": "Bowdoin College",
-                "team_id": 36,
-                "swimmer_id": 1640801,
-                "time_sec": 114.01,
-                "time_str": "1:54.01",
-                "date": "2026-11-21",
-                "meet_name": "Bowdoin vs. MIT, Wellesley",
-                "meet_id": 415198
-              },
-              {
-                "rank": 50,
-                "name": "Melissa Er",
-                "team": "Johns Hopkins University",
-                "team_id": 111,
-                "swimmer_id": 1715670,
-                "time_sec": 114.17,
-                "time_str": "1:54.17",
-                "date": "2026-11-21",
-                "meet_name": "H2ounds Invitational",
-                "meet_id": 396825
               }
             ]
           },
@@ -6026,8 +6026,8 @@ window.DPU_SWIM_DATA = {
             "cutoff_rank": 24,
             "cutoff_sec": 56.68,
             "cutoff_str": "56.68",
-            "max_rank_cutoff_sec": 57.71,
-            "max_rank_cutoff_str": "57.71",
+            "max_rank_cutoff_sec": 57.7,
+            "max_rank_cutoff_str": "57.70",
             "leader_sec": 54.11,
             "leader_str": "54.11",
             "leader_name": "Maeve O'Donnell",
@@ -6107,6 +6107,18 @@ window.DPU_SWIM_DATA = {
               },
               {
                 "rank": 7,
+                "name": "Alden White",
+                "team": "Williams College",
+                "team_id": 119,
+                "swimmer_id": 1394913,
+                "time_sec": 55.47,
+                "time_str": "55.47",
+                "date": "2026-12-05",
+                "meet_name": "Jayden Szkirka Memorial Invite",
+                "meet_id": 417100
+              },
+              {
+                "rank": 8,
                 "name": "Sydney Smith",
                 "team": "Massachusetts Institute of Technology",
                 "team_id": 14,
@@ -6116,18 +6128,6 @@ window.DPU_SWIM_DATA = {
                 "date": "2026-10-23",
                 "meet_name": "MIT vs. Harvard",
                 "meet_id": 408993
-              },
-              {
-                "rank": 8,
-                "name": "Alden White",
-                "team": "Williams College",
-                "team_id": 119,
-                "swimmer_id": 1394913,
-                "time_sec": 55.64,
-                "time_str": "55.64",
-                "date": "2026-12-04",
-                "meet_name": "Jayden Szkirka Memorial Invite",
-                "meet_id": 417100
               },
               {
                 "rank": 9,
@@ -6407,6 +6407,18 @@ window.DPU_SWIM_DATA = {
               },
               {
                 "rank": 32,
+                "name": "Sophie Phelps",
+                "team": "Williams College",
+                "team_id": 119,
+                "swimmer_id": 1627121,
+                "time_sec": 57.03,
+                "time_str": "57.03",
+                "date": "2026-12-05",
+                "meet_name": "Jayden Szkirka Memorial Invite",
+                "meet_id": 417100
+              },
+              {
+                "rank": 33,
                 "name": "Lanie McKenzie",
                 "team": "Gettysburg College",
                 "team_id": 254,
@@ -6418,7 +6430,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414688
               },
               {
-                "rank": 33,
+                "rank": 34,
                 "name": "Ava Easley",
                 "team": "Trinity University (Texas)",
                 "team_id": 322,
@@ -6430,7 +6442,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 413120
               },
               {
-                "rank": 34,
+                "rank": 35,
                 "name": "Chantee Nguyen",
                 "team": "Pomona-Pitzer Colleges",
                 "team_id": 10,
@@ -6442,7 +6454,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 409572
               },
               {
-                "rank": 35,
+                "rank": 36,
                 "name": "Arina Lazareva",
                 "team": "Denison University",
                 "team_id": 118,
@@ -6454,7 +6466,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 395727
               },
               {
-                "rank": 36,
+                "rank": 37,
                 "name": "Sarah Chen",
                 "team": "Carnegie Mellon University",
                 "team_id": 33,
@@ -6466,7 +6478,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414555
               },
               {
-                "rank": 37,
+                "rank": 38,
                 "name": "Jaya Veerapaneni",
                 "team": "Johns Hopkins University",
                 "team_id": 111,
@@ -6478,7 +6490,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 396825
               },
               {
-                "rank": 38,
+                "rank": 39,
                 "name": "Emma Lunn",
                 "team": "Emory University",
                 "team_id": 123,
@@ -6490,7 +6502,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 394923
               },
               {
-                "rank": 39,
+                "rank": 40,
                 "name": "Olivia Chow",
                 "team": "Kean University",
                 "team_id": 178,
@@ -6502,7 +6514,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 401995
               },
               {
-                "rank": 40,
+                "rank": 41,
                 "name": "Anna Miler",
                 "team": "Johns Hopkins University",
                 "team_id": 111,
@@ -6514,7 +6526,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 396825
               },
               {
-                "rank": 41,
+                "rank": 42,
                 "name": "Kim Lan",
                 "team": "Johns Hopkins University",
                 "team_id": 111,
@@ -6526,7 +6538,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 396825
               },
               {
-                "rank": 42,
+                "rank": 43,
                 "name": "Campbell Totton",
                 "team": "University of the South (Sewanee)",
                 "team_id": 344,
@@ -6538,7 +6550,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 388433
               },
               {
-                "rank": 43,
+                "rank": 44,
                 "name": "Lauren Opitz",
                 "team": "Emory University",
                 "team_id": 123,
@@ -6550,7 +6562,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 394923
               },
               {
-                "rank": 44,
+                "rank": 45,
                 "name": "Tara Wiarda",
                 "team": "Catholic University",
                 "team_id": 202,
@@ -6562,7 +6574,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 416453
               },
               {
-                "rank": 45,
+                "rank": 46,
                 "name": "NouNou Chang",
                 "team": "University of Chicago",
                 "team_id": 259,
@@ -6574,7 +6586,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 413120
               },
               {
-                "rank": 46,
+                "rank": 47,
                 "name": "Olivia Badaracco",
                 "team": "California Lutheran University",
                 "team_id": 619,
@@ -6586,7 +6598,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 416194
               },
               {
-                "rank": 47,
+                "rank": 48,
                 "name": "Marin Norlander",
                 "team": "Swarthmore College",
                 "team_id": 315,
@@ -6598,7 +6610,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414296
               },
               {
-                "rank": 48,
+                "rank": 49,
                 "name": "Eloise Emig",
                 "team": "New York University",
                 "team_id": 59,
@@ -6610,7 +6622,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 396825
               },
               {
-                "rank": 49,
+                "rank": 50,
                 "name": "Gillian Sato",
                 "team": "Azusa Pacific University",
                 "team_id": 639,
@@ -6620,18 +6632,6 @@ window.DPU_SWIM_DATA = {
                 "date": "2026-11-21",
                 "meet_name": "PCSC Invite @ELAC",
                 "meet_id": 413243
-              },
-              {
-                "rank": 50,
-                "name": "Sarah Pierson",
-                "team": "New York University",
-                "team_id": 59,
-                "swimmer_id": 1549473,
-                "time_sec": 57.71,
-                "time_str": "57.71",
-                "date": "2026-11-21",
-                "meet_name": "H2ounds Invitational",
-                "meet_id": 396825
               }
             ]
           },
@@ -7918,8 +7918,8 @@ window.DPU_SWIM_DATA = {
             "cutoff_rank": 24,
             "cutoff_sec": 64.41,
             "cutoff_str": "1:04.41",
-            "max_rank_cutoff_sec": 65.75,
-            "max_rank_cutoff_str": "1:05.75",
+            "max_rank_cutoff_sec": 65.72,
+            "max_rank_cutoff_str": "1:05.72",
             "leader_sec": 61.22,
             "leader_str": "1:01.22",
             "leader_name": "Gwen Bakker",
@@ -8335,6 +8335,18 @@ window.DPU_SWIM_DATA = {
               },
               {
                 "rank": 35,
+                "name": "Charlotte Murphree",
+                "team": "Trinity College (Connecticut)",
+                "team_id": 321,
+                "swimmer_id": 665034,
+                "time_sec": 65.08,
+                "time_str": "1:05.08",
+                "date": "2026-12-05",
+                "meet_name": "Jayden Szkirka Memorial Invite",
+                "meet_id": 417100
+              },
+              {
+                "rank": 36,
                 "name": "Sydnee Wilson",
                 "team": "Azusa Pacific University",
                 "team_id": 639,
@@ -8346,7 +8358,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 413243
               },
               {
-                "rank": 36,
+                "rank": 37,
                 "name": "Tara Hendrickson",
                 "team": "Whittier College",
                 "team_id": 307,
@@ -8358,7 +8370,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 413243
               },
               {
-                "rank": 37,
+                "rank": 38,
                 "name": "Ellis McGraw",
                 "team": "Emory University",
                 "team_id": 123,
@@ -8370,7 +8382,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 395727
               },
               {
-                "rank": 38,
+                "rank": 39,
                 "name": "Gabby Schmid",
                 "team": "Milwaukee School of Engineering",
                 "team_id": 10033686,
@@ -8382,7 +8394,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 412483
               },
               {
-                "rank": 39,
+                "rank": 40,
                 "name": "Francesca Coppo",
                 "team": "Pomona-Pitzer Colleges",
                 "team_id": 10,
@@ -8394,7 +8406,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 413243
               },
               {
-                "rank": 40,
+                "rank": 41,
                 "name": "Lily Wolfinger",
                 "team": "University of California-Santa Cruz",
                 "team_id": 182,
@@ -8406,7 +8418,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 413243
               },
               {
-                "rank": 41,
+                "rank": 42,
                 "name": "Maya Chan",
                 "team": "University of California-Santa Cruz",
                 "team_id": 182,
@@ -8418,7 +8430,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 413243
               },
               {
-                "rank": 42,
+                "rank": 43,
                 "name": "Sophia Joos",
                 "team": "Emory University",
                 "team_id": 123,
@@ -8430,7 +8442,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 395727
               },
               {
-                "rank": 43,
+                "rank": 44,
                 "name": "Renee Bak",
                 "team": "Johns Hopkins University",
                 "team_id": 111,
@@ -8442,7 +8454,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 396825
               },
               {
-                "rank": 44,
+                "rank": 45,
                 "name": "Pemma Norbu",
                 "team": "Pomona-Pitzer Colleges",
                 "team_id": 10,
@@ -8454,7 +8466,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 413243
               },
               {
-                "rank": 45,
+                "rank": 46,
                 "name": "Reilly Dolan",
                 "team": "Gettysburg College",
                 "team_id": 254,
@@ -8466,7 +8478,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 411344
               },
               {
-                "rank": 46,
+                "rank": 47,
                 "name": "Riess Estep",
                 "team": "Hope College",
                 "team_id": 99,
@@ -8478,7 +8490,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414555
               },
               {
-                "rank": 47,
+                "rank": 48,
                 "name": "Rhylee Cornell",
                 "team": "Rowan University",
                 "team_id": 488,
@@ -8490,7 +8502,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 416430
               },
               {
-                "rank": 48,
+                "rank": 49,
                 "name": "Natalie Bezanson",
                 "team": "Dickinson College",
                 "team_id": 277,
@@ -8502,7 +8514,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414296
               },
               {
-                "rank": 49,
+                "rank": 50,
                 "name": "Sofia Ye",
                 "team": "Johns Hopkins University",
                 "team_id": 111,
@@ -8512,18 +8524,6 @@ window.DPU_SWIM_DATA = {
                 "date": "2026-11-21",
                 "meet_name": "H2ounds Invitational",
                 "meet_id": 396825
-              },
-              {
-                "rank": 50,
-                "name": "Tran Doan",
-                "team": "Carnegie Mellon University",
-                "team_id": 33,
-                "swimmer_id": 2383309,
-                "time_sec": 65.75,
-                "time_str": "1:05.75",
-                "date": "2026-11-20",
-                "meet_name": "Total Performance Invite at Kenyon",
-                "meet_id": 414555
               }
             ]
           },
@@ -9808,10 +9808,10 @@ window.DPU_SWIM_DATA = {
             "max_rank": 50,
             "count_available": 50,
             "cutoff_rank": 24,
-            "cutoff_sec": 56.14,
-            "cutoff_str": "56.14",
-            "max_rank_cutoff_sec": 57.03,
-            "max_rank_cutoff_str": "57.03",
+            "cutoff_sec": 55.94,
+            "cutoff_str": "55.94",
+            "max_rank_cutoff_sec": 56.83,
+            "max_rank_cutoff_str": "56.83",
             "leader_sec": 54.13,
             "leader_str": "54.13",
             "leader_name": "Chloe Loo",
@@ -9855,6 +9855,18 @@ window.DPU_SWIM_DATA = {
               },
               {
                 "rank": 4,
+                "name": "Esme Van Orden",
+                "team": "Williams College",
+                "team_id": 119,
+                "swimmer_id": 1895561,
+                "time_sec": 55.02,
+                "time_str": "55.02",
+                "date": "2026-12-05",
+                "meet_name": "Jayden Szkirka Memorial Invite",
+                "meet_id": 417100
+              },
+              {
+                "rank": 5,
                 "name": "Reina Gomez",
                 "team": "New York University",
                 "team_id": 59,
@@ -9866,7 +9878,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 396825
               },
               {
-                "rank": 5,
+                "rank": 6,
                 "name": "Sydney Smith",
                 "team": "Massachusetts Institute of Technology",
                 "team_id": 14,
@@ -9878,7 +9890,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 408993
               },
               {
-                "rank": 6,
+                "rank": 7,
                 "name": "Audrey Gil",
                 "team": "Carnegie Mellon University",
                 "team_id": 33,
@@ -9890,7 +9902,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414555
               },
               {
-                "rank": 7,
+                "rank": 8,
                 "name": "Norah Rutkowski",
                 "team": "Swarthmore College",
                 "team_id": 315,
@@ -9902,7 +9914,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414296
               },
               {
-                "rank": 8,
+                "rank": 9,
                 "name": "Caitlin Crysel",
                 "team": "Emory University",
                 "team_id": 123,
@@ -9914,7 +9926,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 394923
               },
               {
-                "rank": 9,
+                "rank": 10,
                 "name": "Haley Zelen",
                 "team": "College of Saint Benedict",
                 "team_id": 456,
@@ -9926,7 +9938,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 405739
               },
               {
-                "rank": 10,
+                "rank": 11,
                 "name": "Gabriela Kaiser",
                 "team": "New York University",
                 "team_id": 59,
@@ -9938,7 +9950,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 396825
               },
               {
-                "rank": 11,
+                "rank": 12,
                 "name": "NouNou Chang",
                 "team": "University of Chicago",
                 "team_id": 259,
@@ -9950,7 +9962,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 413120
               },
               {
-                "rank": 12,
+                "rank": 13,
                 "name": "Elizabeth Cohen",
                 "team": "Johns Hopkins University",
                 "team_id": 111,
@@ -9962,7 +9974,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 396825
               },
               {
-                "rank": 13,
+                "rank": 14,
                 "name": "Sophianne Cortes",
                 "team": "University of Chicago",
                 "team_id": 259,
@@ -9974,7 +9986,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414688
               },
               {
-                "rank": 14,
+                "rank": 15,
                 "name": "Jasmine Park",
                 "team": "Denison University",
                 "team_id": 118,
@@ -9986,7 +9998,19 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 395727
               },
               {
-                "rank": 15,
+                "rank": 16,
+                "name": "Maggie Farley",
+                "team": "Williams College",
+                "team_id": 119,
+                "swimmer_id": 1892445,
+                "time_sec": 55.68,
+                "time_str": "55.68",
+                "date": "2026-12-05",
+                "meet_name": "Jayden Szkirka Memorial Invite",
+                "meet_id": 417100
+              },
+              {
+                "rank": 17,
                 "name": "Aubrey Mitchell",
                 "team": "Emory University",
                 "team_id": 123,
@@ -9998,7 +10022,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 394923
               },
               {
-                "rank": 16,
+                "rank": 18,
                 "name": "Libby Miyashita",
                 "team": "Salisbury University",
                 "team_id": 495,
@@ -10010,7 +10034,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 416453
               },
               {
-                "rank": 17,
+                "rank": 19,
                 "name": "Jerica Yuan",
                 "team": "Swarthmore College",
                 "team_id": 315,
@@ -10022,7 +10046,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414296
               },
               {
-                "rank": 18,
+                "rank": 20,
                 "name": "Nora Kortuem",
                 "team": "Kenyon College",
                 "team_id": 125,
@@ -10034,7 +10058,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414555
               },
               {
-                "rank": 19,
+                "rank": 21,
                 "name": "Afsana Rawlins",
                 "team": "Kenyon College",
                 "team_id": 125,
@@ -10046,7 +10070,19 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414555
               },
               {
-                "rank": 20,
+                "rank": 22,
+                "name": "Isabella Castano",
+                "team": "Williams College",
+                "team_id": 119,
+                "swimmer_id": 2402276,
+                "time_sec": 55.79,
+                "time_str": "55.79",
+                "date": "2026-12-05",
+                "meet_name": "Jayden Szkirka Memorial Invite",
+                "meet_id": 417100
+              },
+              {
+                "rank": 23,
                 "name": "Adelia Biello",
                 "team": "University of Chicago",
                 "team_id": 259,
@@ -10058,7 +10094,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414688
               },
               {
-                "rank": 21,
+                "rank": 24,
                 "name": "Allison Greeneway",
                 "team": "Emory University",
                 "team_id": 123,
@@ -10070,7 +10106,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 394923
               },
               {
-                "rank": 22,
+                "rank": 25,
                 "name": "Sofia Giordano",
                 "team": "Kenyon College",
                 "team_id": 125,
@@ -10082,7 +10118,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414555
               },
               {
-                "rank": 23,
+                "rank": 26,
                 "name": "Lauren Opitz",
                 "team": "Emory University",
                 "team_id": 123,
@@ -10094,7 +10130,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 394923
               },
               {
-                "rank": 24,
+                "rank": 27,
                 "name": "Peyton Watson",
                 "team": "Washington University (Missouri)",
                 "team_id": 94,
@@ -10106,7 +10142,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 413120
               },
               {
-                "rank": 25,
+                "rank": 28,
                 "name": "Lily Griffin",
                 "team": "Salisbury University",
                 "team_id": 495,
@@ -10118,7 +10154,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 416453
               },
               {
-                "rank": 26,
+                "rank": 29,
                 "name": "Sophia Xu",
                 "team": "University of Chicago",
                 "team_id": 259,
@@ -10130,7 +10166,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414688
               },
               {
-                "rank": 27,
+                "rank": 30,
                 "name": "Grace Biak",
                 "team": "New York University",
                 "team_id": 59,
@@ -10142,7 +10178,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 396825
               },
               {
-                "rank": 28,
+                "rank": 31,
                 "name": "Emily Knott",
                 "team": "DePauw University",
                 "team_id": 274,
@@ -10154,7 +10190,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414555
               },
               {
-                "rank": 29,
+                "rank": 32,
                 "name": "Celeste Hollis",
                 "team": "Franklin College",
                 "team_id": 654,
@@ -10166,7 +10202,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414760
               },
               {
-                "rank": 30,
+                "rank": 33,
                 "name": "Sophia Liwanag",
                 "team": "New York University",
                 "team_id": 59,
@@ -10178,7 +10214,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 396825
               },
               {
-                "rank": 31,
+                "rank": 34,
                 "name": "Taylor Park",
                 "team": "Pomona-Pitzer Colleges",
                 "team_id": 10,
@@ -10190,7 +10226,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 409572
               },
               {
-                "rank": 32,
+                "rank": 35,
                 "name": "Eliza Osada",
                 "team": "Washington and Lee University",
                 "team_id": 286,
@@ -10202,7 +10238,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 416453
               },
               {
-                "rank": 33,
+                "rank": 36,
                 "name": "Kathleen Papiernik",
                 "team": "Ithaca College",
                 "team_id": 35,
@@ -10214,7 +10250,31 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414210
               },
               {
-                "rank": 34,
+                "rank": 37,
+                "name": "Paige Arnold",
+                "team": "Amherst College",
+                "team_id": 103,
+                "swimmer_id": 1483596,
+                "time_sec": 56.4,
+                "time_str": "56.40",
+                "date": "2026-12-05",
+                "meet_name": "Jayden Szkirka Memorial Invite",
+                "meet_id": 417100
+              },
+              {
+                "rank": 38,
+                "name": "Clare McDermott",
+                "team": "Williams College",
+                "team_id": 119,
+                "swimmer_id": 2811966,
+                "time_sec": 56.43,
+                "time_str": "56.43",
+                "date": "2026-12-05",
+                "meet_name": "Jayden Szkirka Memorial Invite",
+                "meet_id": 417100
+              },
+              {
+                "rank": 39,
                 "name": "Peighton Kruzel",
                 "team": "Washington and Lee University",
                 "team_id": 286,
@@ -10226,7 +10286,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 416453
               },
               {
-                "rank": 35,
+                "rank": 40,
                 "name": "Riley Bacinski",
                 "team": "Swarthmore College",
                 "team_id": 315,
@@ -10238,7 +10298,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414296
               },
               {
-                "rank": 36,
+                "rank": 41,
                 "name": "Thi Tran",
                 "team": "New York University",
                 "team_id": 59,
@@ -10250,7 +10310,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 396825
               },
               {
-                "rank": 37,
+                "rank": 42,
                 "name": "Olivia Chow",
                 "team": "Kean University",
                 "team_id": 178,
@@ -10262,7 +10322,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 401995
               },
               {
-                "rank": 38,
+                "rank": 43,
                 "name": "Morgan Puckett",
                 "team": "Gettysburg College",
                 "team_id": 254,
@@ -10274,7 +10334,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 411344
               },
               {
-                "rank": 39,
+                "rank": 44,
                 "name": "Kate Petitt",
                 "team": "Johns Hopkins University",
                 "team_id": 111,
@@ -10286,7 +10346,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 396825
               },
               {
-                "rank": 40,
+                "rank": 45,
                 "name": "Julie Yang",
                 "team": "New York University",
                 "team_id": 59,
@@ -10298,7 +10358,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 396825
               },
               {
-                "rank": 41,
+                "rank": 46,
                 "name": "Maggie Grespin",
                 "team": "Kenyon College",
                 "team_id": 125,
@@ -10310,7 +10370,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414555
               },
               {
-                "rank": 42,
+                "rank": 47,
                 "name": "Olivia Polucha",
                 "team": "Salisbury University",
                 "team_id": 495,
@@ -10322,7 +10382,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 416453
               },
               {
-                "rank": 43,
+                "rank": 48,
                 "name": "Elizabeth Bodie",
                 "team": "Ithaca College",
                 "team_id": 35,
@@ -10334,7 +10394,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414210
               },
               {
-                "rank": 44,
+                "rank": 49,
                 "name": "Sibby Lowe",
                 "team": "State University of New York at Geneseo",
                 "team_id": 346,
@@ -10346,7 +10406,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414555
               },
               {
-                "rank": 45,
+                "rank": 50,
                 "name": "Sheila Monera Cabarique",
                 "team": "Case Western Reserve University",
                 "team_id": 200,
@@ -10356,66 +10416,6 @@ window.DPU_SWIM_DATA = {
                 "date": "2026-11-20",
                 "meet_name": "Total Performance Invite at Kenyon",
                 "meet_id": 414555
-              },
-              {
-                "rank": 46,
-                "name": "Ryan Vender",
-                "team": "Babson College",
-                "team_id": 207,
-                "swimmer_id": 2466619,
-                "time_sec": 56.87,
-                "time_str": "56.87",
-                "date": "2026-11-21",
-                "meet_name": "Chuck Nugent Invitational",
-                "meet_id": 415006
-              },
-              {
-                "rank": 47,
-                "name": "braelyn wilson",
-                "team": "Kean University",
-                "team_id": 178,
-                "swimmer_id": 1714864,
-                "time_sec": 56.89,
-                "time_str": "56.89",
-                "date": "2026-11-06",
-                "meet_name": "Franklin & Marshall vs. Kean, Rowan",
-                "meet_id": 412661
-              },
-              {
-                "rank": 48,
-                "name": "Alia Saba",
-                "team": "New York University",
-                "team_id": 59,
-                "swimmer_id": 2039726,
-                "time_sec": 56.89,
-                "time_str": "56.89",
-                "date": "2026-11-21",
-                "meet_name": "H2ounds Invitational",
-                "meet_id": 396825
-              },
-              {
-                "rank": 49,
-                "name": "Virginia Lathrop",
-                "team": "Washington and Lee University",
-                "team_id": 286,
-                "swimmer_id": 2194494,
-                "time_sec": 56.96,
-                "time_str": "56.96",
-                "date": "2026-11-21",
-                "meet_name": "R-MC Yellow Jacket Invitational",
-                "meet_id": 416453
-              },
-              {
-                "rank": 50,
-                "name": "Esme Van Orden",
-                "team": "Williams College",
-                "team_id": 119,
-                "swimmer_id": 1895561,
-                "time_sec": 57.03,
-                "time_str": "57.03",
-                "date": "2026-11-21",
-                "meet_name": "WPI vs. Trinity, Tufts, Williams",
-                "meet_id": 416293
               }
             ]
           },
@@ -12648,8 +12648,8 @@ window.DPU_SWIM_DATA = {
             "cutoff_rank": 24,
             "cutoff_sec": 271.67,
             "cutoff_str": "4:31.67",
-            "max_rank_cutoff_sec": 276.05,
-            "max_rank_cutoff_str": "4:36.05",
+            "max_rank_cutoff_sec": 275.85,
+            "max_rank_cutoff_str": "4:35.85",
             "leader_sec": 261.71,
             "leader_str": "4:21.71",
             "leader_name": "Kathryn Bennett Jones",
@@ -13029,6 +13029,18 @@ window.DPU_SWIM_DATA = {
               },
               {
                 "rank": 32,
+                "name": "Hope Taylor",
+                "team": "Amherst College",
+                "team_id": 103,
+                "swimmer_id": 2796290,
+                "time_sec": 273.26,
+                "time_str": "4:33.26",
+                "date": "2026-12-05",
+                "meet_name": "Jayden Szkirka Memorial Invite",
+                "meet_id": 417100
+              },
+              {
+                "rank": 33,
                 "name": "Malin Wolfson",
                 "team": "New York University",
                 "team_id": 59,
@@ -13040,7 +13052,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414334
               },
               {
-                "rank": 33,
+                "rank": 34,
                 "name": "Eliana King",
                 "team": "Washington University (Missouri)",
                 "team_id": 94,
@@ -13052,7 +13064,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 413120
               },
               {
-                "rank": 34,
+                "rank": 35,
                 "name": "Sylvia Thompson",
                 "team": "Kenyon College",
                 "team_id": 125,
@@ -13064,7 +13076,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414555
               },
               {
-                "rank": 35,
+                "rank": 36,
                 "name": "Kallie Badry",
                 "team": "Whitworth University",
                 "team_id": 40,
@@ -13076,7 +13088,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 415319
               },
               {
-                "rank": 36,
+                "rank": 37,
                 "name": "Chloe Marcyan",
                 "team": "State University of New York at Geneseo",
                 "team_id": 346,
@@ -13088,7 +13100,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414555
               },
               {
-                "rank": 37,
+                "rank": 38,
                 "name": "Sophia Zhu",
                 "team": "Johns Hopkins University",
                 "team_id": 111,
@@ -13100,7 +13112,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 396825
               },
               {
-                "rank": 38,
+                "rank": 39,
                 "name": "Taylor Thompson",
                 "team": "California Lutheran University",
                 "team_id": 619,
@@ -13112,7 +13124,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 416194
               },
               {
-                "rank": 39,
+                "rank": 40,
                 "name": "Maddy Dawidian",
                 "team": "Denison University",
                 "team_id": 118,
@@ -13124,7 +13136,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 395727
               },
               {
-                "rank": 40,
+                "rank": 41,
                 "name": "Lindsay Alisbah",
                 "team": "Washington University (Missouri)",
                 "team_id": 94,
@@ -13136,7 +13148,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414688
               },
               {
-                "rank": 41,
+                "rank": 42,
                 "name": "Maren Tattersall",
                 "team": "Pomona-Pitzer Colleges",
                 "team_id": 10,
@@ -13148,7 +13160,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 413120
               },
               {
-                "rank": 42,
+                "rank": 43,
                 "name": "Katelyn Smittle",
                 "team": "Carnegie Mellon University",
                 "team_id": 33,
@@ -13160,7 +13172,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414555
               },
               {
-                "rank": 43,
+                "rank": 44,
                 "name": "Desiree Blute",
                 "team": "Denison University",
                 "team_id": 118,
@@ -13172,7 +13184,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 395727
               },
               {
-                "rank": 44,
+                "rank": 45,
                 "name": "Sophie Cox",
                 "team": "New York University",
                 "team_id": 59,
@@ -13184,7 +13196,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 396825
               },
               {
-                "rank": 45,
+                "rank": 46,
                 "name": "Kate Krueger",
                 "team": "Washington University (Missouri)",
                 "team_id": 94,
@@ -13196,7 +13208,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414688
               },
               {
-                "rank": 46,
+                "rank": 47,
                 "name": "Olivia Savage",
                 "team": "State University of New York at Geneseo",
                 "team_id": 346,
@@ -13208,7 +13220,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414555
               },
               {
-                "rank": 47,
+                "rank": 48,
                 "name": "Kennedy Cauwels",
                 "team": "Johns Hopkins University",
                 "team_id": 111,
@@ -13220,7 +13232,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 396825
               },
               {
-                "rank": 48,
+                "rank": 49,
                 "name": "Lili Trinh",
                 "team": "Carnegie Mellon University",
                 "team_id": 33,
@@ -13232,7 +13244,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414555
               },
               {
-                "rank": 49,
+                "rank": 50,
                 "name": "Chantee Nguyen",
                 "team": "Pomona-Pitzer Colleges",
                 "team_id": 10,
@@ -13242,18 +13254,6 @@ window.DPU_SWIM_DATA = {
                 "date": "2026-11-21",
                 "meet_name": "PCSC Invite @ELAC",
                 "meet_id": 413243
-              },
-              {
-                "rank": 50,
-                "name": "Audrey Kilmer",
-                "team": "Lake Forest College",
-                "team_id": 15,
-                "swimmer_id": 1355762,
-                "time_sec": 276.05,
-                "time_str": "4:36.05",
-                "date": "2026-11-21",
-                "meet_name": "Carthage Classic Firebird Fest",
-                "meet_id": 412483
               }
             ]
           },
@@ -15602,10 +15602,10 @@ window.DPU_SWIM_DATA = {
             "max_rank": 50,
             "count_available": 50,
             "cutoff_rank": 16,
-            "cutoff_sec": 105.2,
-            "cutoff_str": "1:45.20",
-            "max_rank_cutoff_sec": 109.08,
-            "max_rank_cutoff_str": "1:49.08",
+            "cutoff_sec": 105.07,
+            "cutoff_str": "1:45.07",
+            "max_rank_cutoff_sec": 109.03,
+            "max_rank_cutoff_str": "1:49.03",
             "leader_sec": 100.34,
             "leader_str": "1:40.34",
             "leader_name": "New York University",
@@ -15697,6 +15697,18 @@ window.DPU_SWIM_DATA = {
               },
               {
                 "rank": 8,
+                "name": "Williams College",
+                "team": "Williams College",
+                "team_id": 119,
+                "swimmer_id": null,
+                "time_sec": 102.32,
+                "time_str": "1:42.32",
+                "date": "2026-12-05",
+                "meet_name": "Jayden Szkirka Memorial Invite",
+                "meet_id": 417100
+              },
+              {
+                "rank": 9,
                 "name": "Johns Hopkins University",
                 "team": "Johns Hopkins University",
                 "team_id": 111,
@@ -15708,7 +15720,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 396825
               },
               {
-                "rank": 9,
+                "rank": 10,
                 "name": "University of Chicago",
                 "team": "University of Chicago",
                 "team_id": 259,
@@ -15720,7 +15732,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414688
               },
               {
-                "rank": 10,
+                "rank": 11,
                 "name": "Pomona-Pitzer Colleges",
                 "team": "Pomona-Pitzer Colleges",
                 "team_id": 10,
@@ -15732,7 +15744,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 413120
               },
               {
-                "rank": 11,
+                "rank": 12,
                 "name": "Massachusetts Institute of Technology",
                 "team": "Massachusetts Institute of Technology",
                 "team_id": 14,
@@ -15744,7 +15756,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 408993
               },
               {
-                "rank": 12,
+                "rank": 13,
                 "name": "Carnegie Mellon University",
                 "team": "Carnegie Mellon University",
                 "team_id": 33,
@@ -15756,19 +15768,19 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414555
               },
               {
-                "rank": 13,
-                "name": "Williams College",
-                "team": "Williams College",
-                "team_id": 119,
+                "rank": 14,
+                "name": "Amherst College",
+                "team": "Amherst College",
+                "team_id": 103,
                 "swimmer_id": null,
-                "time_sec": 105.02,
-                "time_str": "1:45.02",
-                "date": "2026-11-21",
-                "meet_name": "WPI vs. Trinity, Tufts, Williams",
-                "meet_id": 416293
+                "time_sec": 105.01,
+                "time_str": "1:45.01",
+                "date": "2026-12-05",
+                "meet_name": "Jayden Szkirka Memorial Invite",
+                "meet_id": 417100
               },
               {
-                "rank": 14,
+                "rank": 15,
                 "name": "Salisbury University",
                 "team": "Salisbury University",
                 "team_id": 495,
@@ -15780,7 +15792,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 416453
               },
               {
-                "rank": 15,
+                "rank": 16,
                 "name": "University of California-Santa Cruz",
                 "team": "University of California-Santa Cruz",
                 "team_id": 182,
@@ -15792,7 +15804,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 411170
               },
               {
-                "rank": 16,
+                "rank": 17,
                 "name": "Bates College",
                 "team": "Bates College",
                 "team_id": 76,
@@ -15804,7 +15816,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414185
               },
               {
-                "rank": 17,
+                "rank": 18,
                 "name": "Washington and Lee University",
                 "team": "Washington and Lee University",
                 "team_id": 286,
@@ -15816,7 +15828,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 416453
               },
               {
-                "rank": 18,
+                "rank": 19,
                 "name": "Kean University",
                 "team": "Kean University",
                 "team_id": 178,
@@ -15828,7 +15840,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414296
               },
               {
-                "rank": 19,
+                "rank": 20,
                 "name": "Ithaca College",
                 "team": "Ithaca College",
                 "team_id": 35,
@@ -15840,7 +15852,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 395252
               },
               {
-                "rank": 20,
+                "rank": 21,
                 "name": "University of Mary Washington",
                 "team": "University of Mary Washington",
                 "team_id": 144,
@@ -15852,7 +15864,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414464
               },
               {
-                "rank": 21,
+                "rank": 22,
                 "name": "Babson College",
                 "team": "Babson College",
                 "team_id": 207,
@@ -15864,7 +15876,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 415006
               },
               {
-                "rank": 22,
+                "rank": 23,
                 "name": "Catholic University",
                 "team": "Catholic University",
                 "team_id": 202,
@@ -15876,7 +15888,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 416453
               },
               {
-                "rank": 23,
+                "rank": 24,
                 "name": "Gettysburg College",
                 "team": "Gettysburg College",
                 "team_id": 254,
@@ -15888,7 +15900,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414688
               },
               {
-                "rank": 24,
+                "rank": 25,
                 "name": "Colby College",
                 "team": "Colby College",
                 "team_id": 69,
@@ -15900,7 +15912,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 416427
               },
               {
-                "rank": 25,
+                "rank": 26,
                 "name": "Calvin University",
                 "team": "Calvin University",
                 "team_id": 55,
@@ -15910,18 +15922,6 @@ window.DPU_SWIM_DATA = {
                 "date": "2026-10-24",
                 "meet_name": "MIAA Fall Invite",
                 "meet_id": 398770
-              },
-              {
-                "rank": 26,
-                "name": "Amherst College",
-                "team": "Amherst College",
-                "team_id": 103,
-                "swimmer_id": null,
-                "time_sec": 106.44,
-                "time_str": "1:46.44",
-                "date": "2026-11-21",
-                "meet_name": "Colby vs. Amherst",
-                "meet_id": 416427
               },
               {
                 "rank": 27,
@@ -15997,6 +15997,18 @@ window.DPU_SWIM_DATA = {
               },
               {
                 "rank": 33,
+                "name": "Trinity College (Connecticut)",
+                "team": "Trinity College (Connecticut)",
+                "team_id": 321,
+                "swimmer_id": null,
+                "time_sec": 107.15,
+                "time_str": "1:47.15",
+                "date": "2026-12-05",
+                "meet_name": "Jayden Szkirka Memorial Invite",
+                "meet_id": 417100
+              },
+              {
+                "rank": 34,
                 "name": "Hope College",
                 "team": "Hope College",
                 "team_id": 99,
@@ -16008,7 +16020,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 413120
               },
               {
-                "rank": 34,
+                "rank": 35,
                 "name": "Tufts University",
                 "team": "Tufts University",
                 "team_id": 49,
@@ -16020,7 +16032,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 416293
               },
               {
-                "rank": 35,
+                "rank": 36,
                 "name": "Misericordia University",
                 "team": "Misericordia University",
                 "team_id": 267,
@@ -16032,7 +16044,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 391524
               },
               {
-                "rank": 36,
+                "rank": 37,
                 "name": "University of Wisconsin-LaCrosse",
                 "team": "University of Wisconsin-LaCrosse",
                 "team_id": 113,
@@ -16044,7 +16056,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 411930
               },
               {
-                "rank": 37,
+                "rank": 38,
                 "name": "Nebraska Wesleyan University",
                 "team": "Nebraska Wesleyan University",
                 "team_id": 10005094,
@@ -16056,7 +16068,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414688
               },
               {
-                "rank": 38,
+                "rank": 39,
                 "name": "California Lutheran University",
                 "team": "California Lutheran University",
                 "team_id": 619,
@@ -16068,7 +16080,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 416194
               },
               {
-                "rank": 39,
+                "rank": 40,
                 "name": "Gustavus Adolphus College",
                 "team": "Gustavus Adolphus College",
                 "team_id": 88,
@@ -16080,7 +16092,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 398891
               },
               {
-                "rank": 40,
+                "rank": 41,
                 "name": "John Carroll University",
                 "team": "John Carroll University",
                 "team_id": 150,
@@ -16092,7 +16104,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 416444
               },
               {
-                "rank": 41,
+                "rank": 42,
                 "name": "Chapman University",
                 "team": "Chapman University",
                 "team_id": 85,
@@ -16104,7 +16116,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 413243
               },
               {
-                "rank": 42,
+                "rank": 43,
                 "name": "Whitworth University",
                 "team": "Whitworth University",
                 "team_id": 40,
@@ -16116,7 +16128,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 415319
               },
               {
-                "rank": 43,
+                "rank": 44,
                 "name": "Colorado College",
                 "team": "Colorado College",
                 "team_id": 13,
@@ -16128,7 +16140,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414803
               },
               {
-                "rank": 44,
+                "rank": 45,
                 "name": "University of Wisconsin-Eau Claire",
                 "team": "University of Wisconsin-Eau Claire",
                 "team_id": 367,
@@ -16140,19 +16152,19 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 413120
               },
               {
-                "rank": 45,
-                "name": "Trinity College (Connecticut)",
-                "team": "Trinity College (Connecticut)",
-                "team_id": 321,
+                "rank": 46,
+                "name": "Skidmore College",
+                "team": "Skidmore College",
+                "team_id": 449,
                 "swimmer_id": null,
-                "time_sec": 108.65,
-                "time_str": "1:48.65",
-                "date": "2026-11-22",
-                "meet_name": "Trinity (CT) vs. Smith, Saint Joseph (CT)",
-                "meet_id": 414786
+                "time_sec": 108.63,
+                "time_str": "1:48.63",
+                "date": "2026-12-05",
+                "meet_name": "Jayden Szkirka Memorial Invite",
+                "meet_id": 417100
               },
               {
-                "rank": 46,
+                "rank": 47,
                 "name": "University of the South (Sewanee)",
                 "team": "University of the South (Sewanee)",
                 "team_id": 344,
@@ -16164,7 +16176,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 388433
               },
               {
-                "rank": 47,
+                "rank": 48,
                 "name": "Stevens Institute",
                 "team": "Stevens Institute",
                 "team_id": 313,
@@ -16176,7 +16188,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 416724
               },
               {
-                "rank": 48,
+                "rank": 49,
                 "name": "Franklin College",
                 "team": "Franklin College",
                 "team_id": 654,
@@ -16188,7 +16200,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414760
               },
               {
-                "rank": 49,
+                "rank": 50,
                 "name": "University of Scranton",
                 "team": "University of Scranton",
                 "team_id": 500,
@@ -16198,18 +16210,6 @@ window.DPU_SWIM_DATA = {
                 "date": "2026-11-20",
                 "meet_name": "Cougar Splash Invitational",
                 "meet_id": 391524
-              },
-              {
-                "rank": 50,
-                "name": "Wellesley College",
-                "team": "Wellesley College",
-                "team_id": 291,
-                "swimmer_id": null,
-                "time_sec": 109.08,
-                "time_str": "1:49.08",
-                "date": "2026-10-30",
-                "meet_name": "Wellesley vs. Wheaton",
-                "meet_id": 413141
               }
             ]
           },
@@ -19172,10 +19172,10 @@ window.DPU_SWIM_DATA = {
             "max_rank": 50,
             "count_available": 50,
             "cutoff_rank": 24,
-            "cutoff_sec": 98.88,
-            "cutoff_str": "1:38.88",
-            "max_rank_cutoff_sec": 100.25,
-            "max_rank_cutoff_str": "1:40.25",
+            "cutoff_sec": 98.76,
+            "cutoff_str": "1:38.76",
+            "max_rank_cutoff_sec": 100.15,
+            "max_rank_cutoff_str": "1:40.15",
             "leader_sec": 95.3,
             "leader_str": "1:35.30",
             "leader_name": "John Butler",
@@ -19303,6 +19303,18 @@ window.DPU_SWIM_DATA = {
               },
               {
                 "rank": 11,
+                "name": "Samuel Brozek",
+                "team": "Williams College",
+                "team_id": 119,
+                "swimmer_id": 2660032,
+                "time_sec": 97.95,
+                "time_str": "1:37.95",
+                "date": "2026-12-05",
+                "meet_name": "Jayden Szkirka Memorial Invite",
+                "meet_id": 417100
+              },
+              {
+                "rank": 12,
                 "name": "Cameron Cook",
                 "team": "John Carroll University",
                 "team_id": 150,
@@ -19314,7 +19326,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 416444
               },
               {
-                "rank": 12,
+                "rank": 13,
                 "name": "Roman Savage",
                 "team": "Kenyon College",
                 "team_id": 125,
@@ -19326,7 +19338,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414555
               },
               {
-                "rank": 13,
+                "rank": 14,
                 "name": "Hayden Tupper",
                 "team": "Emory University",
                 "team_id": 123,
@@ -19338,7 +19350,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 395727
               },
               {
-                "rank": 14,
+                "rank": 15,
                 "name": "Toby Winston",
                 "team": "Gettysburg College",
                 "team_id": 254,
@@ -19350,7 +19362,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414688
               },
               {
-                "rank": 15,
+                "rank": 16,
                 "name": "Harry Parsons",
                 "team": "Denison University",
                 "team_id": 118,
@@ -19362,7 +19374,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 395727
               },
               {
-                "rank": 16,
+                "rank": 17,
                 "name": "Joe Keroack",
                 "team": "Denison University",
                 "team_id": 118,
@@ -19374,7 +19386,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 395727
               },
               {
-                "rank": 17,
+                "rank": 18,
                 "name": "Luke Fender",
                 "team": "Trinity University (Texas)",
                 "team_id": 322,
@@ -19386,7 +19398,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414803
               },
               {
-                "rank": 18,
+                "rank": 19,
                 "name": "Luke Hartman",
                 "team": "Emory University",
                 "team_id": 123,
@@ -19398,7 +19410,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 395727
               },
               {
-                "rank": 19,
+                "rank": 20,
                 "name": "Everett Cox",
                 "team": "Hope College",
                 "team_id": 99,
@@ -19410,7 +19422,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414555
               },
               {
-                "rank": 20,
+                "rank": 21,
                 "name": "Roberto Gossmann",
                 "team": "Carnegie Mellon University",
                 "team_id": 33,
@@ -19422,7 +19434,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414555
               },
               {
-                "rank": 21,
+                "rank": 22,
                 "name": "Aiden Gouldson",
                 "team": "Kenyon College",
                 "team_id": 125,
@@ -19434,7 +19446,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414555
               },
               {
-                "rank": 22,
+                "rank": 23,
                 "name": "Pierce Downs",
                 "team": "New York University",
                 "team_id": 59,
@@ -19446,7 +19458,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 396825
               },
               {
-                "rank": 23,
+                "rank": 24,
                 "name": "Misha Kojanov",
                 "team": "University of Chicago",
                 "team_id": 259,
@@ -19458,7 +19470,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414688
               },
               {
-                "rank": 24,
+                "rank": 25,
                 "name": "Oliver Van Peteghem",
                 "team": "Massachusetts Institute of Technology",
                 "team_id": 14,
@@ -19470,7 +19482,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 408993
               },
               {
-                "rank": 25,
+                "rank": 26,
                 "name": "Evan Feilmeyer",
                 "team": "Grinnell College",
                 "team_id": 2,
@@ -19482,7 +19494,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414688
               },
               {
-                "rank": 26,
+                "rank": 27,
                 "name": "Ethan Wang",
                 "team": "University of Chicago",
                 "team_id": 259,
@@ -19494,7 +19506,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 413120
               },
               {
-                "rank": 27,
+                "rank": 28,
                 "name": "Grant Goins",
                 "team": "Denison University",
                 "team_id": 118,
@@ -19506,7 +19518,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 395727
               },
               {
-                "rank": 28,
+                "rank": 29,
                 "name": "Graham Eisenmann",
                 "team": "Hope College",
                 "team_id": 99,
@@ -19518,7 +19530,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414555
               },
               {
-                "rank": 29,
+                "rank": 30,
                 "name": "Parker Chan",
                 "team": "Washington University (Missouri)",
                 "team_id": 94,
@@ -19530,7 +19542,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 413120
               },
               {
-                "rank": 30,
+                "rank": 31,
                 "name": "Doug Sims",
                 "team": "Emory University",
                 "team_id": 123,
@@ -19542,7 +19554,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 395727
               },
               {
-                "rank": 31,
+                "rank": 32,
                 "name": "Hunter Latham",
                 "team": "Hope College",
                 "team_id": 99,
@@ -19554,7 +19566,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414555
               },
               {
-                "rank": 32,
+                "rank": 33,
                 "name": "Gavin Coggan",
                 "team": "Washington University (Missouri)",
                 "team_id": 94,
@@ -19566,7 +19578,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414688
               },
               {
-                "rank": 33,
+                "rank": 34,
                 "name": "Kristof Szappanos",
                 "team": "Kenyon College",
                 "team_id": 125,
@@ -19578,7 +19590,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414555
               },
               {
-                "rank": 34,
+                "rank": 35,
                 "name": "Gray Spencer",
                 "team": "University of Chicago",
                 "team_id": 259,
@@ -19590,7 +19602,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414688
               },
               {
-                "rank": 35,
+                "rank": 36,
                 "name": "Nicky Stratton",
                 "team": "Salisbury University",
                 "team_id": 495,
@@ -19602,7 +19614,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 416453
               },
               {
-                "rank": 36,
+                "rank": 37,
                 "name": "Ken Ning",
                 "team": "Johns Hopkins University",
                 "team_id": 111,
@@ -19614,7 +19626,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 396825
               },
               {
-                "rank": 37,
+                "rank": 38,
                 "name": "Chahine Said",
                 "team": "Oberlin College",
                 "team_id": 404,
@@ -19626,7 +19638,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414647
               },
               {
-                "rank": 38,
+                "rank": 39,
                 "name": "Alex Wu",
                 "team": "University of Chicago",
                 "team_id": 259,
@@ -19638,7 +19650,19 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 413120
               },
               {
-                "rank": 39,
+                "rank": 40,
+                "name": "Ryan Nunez",
+                "team": "Williams College",
+                "team_id": 119,
+                "swimmer_id": 1329747,
+                "time_sec": 99.89,
+                "time_str": "1:39.89",
+                "date": "2026-12-05",
+                "meet_name": "Jayden Szkirka Memorial Invite",
+                "meet_id": 417100
+              },
+              {
+                "rank": 41,
                 "name": "Trevor Novak",
                 "team": "Case Western Reserve University",
                 "team_id": 200,
@@ -19650,7 +19674,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414555
               },
               {
-                "rank": 40,
+                "rank": 42,
                 "name": "Max Gu",
                 "team": "Carnegie Mellon University",
                 "team_id": 33,
@@ -19662,7 +19686,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414555
               },
               {
-                "rank": 41,
+                "rank": 43,
                 "name": "Zander Muilenburg",
                 "team": "Kenyon College",
                 "team_id": 125,
@@ -19674,7 +19698,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414555
               },
               {
-                "rank": 42,
+                "rank": 44,
                 "name": "Nathanael Ridosko",
                 "team": "University of California-Santa Cruz",
                 "team_id": 182,
@@ -19686,7 +19710,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 413243
               },
               {
-                "rank": 43,
+                "rank": 45,
                 "name": "Jack Teasley",
                 "team": "Emory University",
                 "team_id": 123,
@@ -19698,7 +19722,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 395727
               },
               {
-                "rank": 44,
+                "rank": 46,
                 "name": "Jasper Shue",
                 "team": "Claremont McKenna-Harvey Mudd-Scripps Colleges",
                 "team_id": 261,
@@ -19710,7 +19734,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 411388
               },
               {
-                "rank": 45,
+                "rank": 47,
                 "name": "Shane Hall",
                 "team": "Salisbury University",
                 "team_id": 495,
@@ -19722,7 +19746,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 416453
               },
               {
-                "rank": 46,
+                "rank": 48,
                 "name": "Trifon Walser",
                 "team": "U.S. Merchant Marine Academy",
                 "team_id": 311,
@@ -19734,7 +19758,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 416724
               },
               {
-                "rank": 47,
+                "rank": 49,
                 "name": "Misha Kabunov",
                 "team": "New York University",
                 "team_id": 59,
@@ -19746,7 +19770,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 396825
               },
               {
-                "rank": 48,
+                "rank": 50,
                 "name": "Cole Venters",
                 "team": "Carnegie Mellon University",
                 "team_id": 33,
@@ -19756,30 +19780,6 @@ window.DPU_SWIM_DATA = {
                 "date": "2026-11-20",
                 "meet_name": "Total Performance Invite at Kenyon",
                 "meet_id": 414555
-              },
-              {
-                "rank": 49,
-                "name": "Graham Zucker",
-                "team": "Emory University",
-                "team_id": 123,
-                "swimmer_id": 1382686,
-                "time_sec": 100.24,
-                "time_str": "1:40.24",
-                "date": "2026-11-20",
-                "meet_name": "Denison Invitational",
-                "meet_id": 395727
-              },
-              {
-                "rank": 50,
-                "name": "Matheus Maule",
-                "team": "Kenyon College",
-                "team_id": 125,
-                "swimmer_id": 2337277,
-                "time_sec": 100.25,
-                "time_str": "1:40.25",
-                "date": "2026-10-17",
-                "meet_name": "Indianapolis vs Kenyon",
-                "meet_id": 405662
               }
             ]
           },
@@ -22958,8 +22958,8 @@ window.DPU_SWIM_DATA = {
             "cutoff_rank": 24,
             "cutoff_sec": 49.42,
             "cutoff_str": "49.42",
-            "max_rank_cutoff_sec": 50.2,
-            "max_rank_cutoff_str": "50.20",
+            "max_rank_cutoff_sec": 50.14,
+            "max_rank_cutoff_str": "50.14",
             "leader_sec": 46.92,
             "leader_str": "46.92",
             "leader_name": "Teddy McQuaid",
@@ -23447,6 +23447,18 @@ window.DPU_SWIM_DATA = {
               },
               {
                 "rank": 41,
+                "name": "Oskar Bauriedel",
+                "team": "Amherst College",
+                "team_id": 103,
+                "swimmer_id": 2757621,
+                "time_sec": 49.9,
+                "time_str": "49.90",
+                "date": "2026-12-05",
+                "meet_name": "Jayden Szkirka Memorial Invite",
+                "meet_id": 417100
+              },
+              {
+                "rank": 42,
                 "name": "Graham Zucker",
                 "team": "Emory University",
                 "team_id": 123,
@@ -23458,7 +23470,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 395727
               },
               {
-                "rank": 42,
+                "rank": 43,
                 "name": "Ozzy Jankowski",
                 "team": "Wabash College",
                 "team_id": 298,
@@ -23470,7 +23482,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414760
               },
               {
-                "rank": 43,
+                "rank": 44,
                 "name": "Max Nechydyuk",
                 "team": "New York University",
                 "team_id": 59,
@@ -23482,7 +23494,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 396825
               },
               {
-                "rank": 44,
+                "rank": 45,
                 "name": "Kanish Chakraborty",
                 "team": "University of Chicago",
                 "team_id": 259,
@@ -23494,7 +23506,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414688
               },
               {
-                "rank": 45,
+                "rank": 46,
                 "name": "Josh Bordovsky",
                 "team": "Hope College",
                 "team_id": 99,
@@ -23506,7 +23518,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414555
               },
               {
-                "rank": 46,
+                "rank": 47,
                 "name": "Parker Chan",
                 "team": "Washington University (Missouri)",
                 "team_id": 94,
@@ -23518,7 +23530,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414688
               },
               {
-                "rank": 47,
+                "rank": 48,
                 "name": "Dylan Jewett",
                 "team": "Johns Hopkins University",
                 "team_id": 111,
@@ -23530,7 +23542,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 396825
               },
               {
-                "rank": 48,
+                "rank": 49,
                 "name": "Jacob Florio",
                 "team": "John Carroll University",
                 "team_id": 150,
@@ -23542,7 +23554,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 416444
               },
               {
-                "rank": 49,
+                "rank": 50,
                 "name": "Landon Suaverdez",
                 "team": "Kenyon College",
                 "team_id": 125,
@@ -23552,18 +23564,6 @@ window.DPU_SWIM_DATA = {
                 "date": "2026-11-20",
                 "meet_name": "Total Performance Invite at Kenyon",
                 "meet_id": 414555
-              },
-              {
-                "rank": 50,
-                "name": "Maximus Fedorenko",
-                "team": "U.S. Merchant Marine Academy",
-                "team_id": 311,
-                "swimmer_id": 2216024,
-                "time_sec": 50.2,
-                "time_str": "50.20",
-                "date": "2026-11-21",
-                "meet_name": "TCNJ Invitational",
-                "meet_id": 416724
               }
             ]
           },
@@ -26742,8 +26742,8 @@ window.DPU_SWIM_DATA = {
             "cutoff_rank": 24,
             "cutoff_sec": 48.88,
             "cutoff_str": "48.88",
-            "max_rank_cutoff_sec": 49.5,
-            "max_rank_cutoff_str": "49.50",
+            "max_rank_cutoff_sec": 49.47,
+            "max_rank_cutoff_str": "49.47",
             "leader_sec": 45.56,
             "leader_str": "45.56",
             "leader_name": "Cooper Costello",
@@ -27219,6 +27219,18 @@ window.DPU_SWIM_DATA = {
               },
               {
                 "rank": 40,
+                "name": "Ryan Nunez",
+                "team": "Williams College",
+                "team_id": 119,
+                "swimmer_id": 1329747,
+                "time_sec": 49.24,
+                "time_str": "49.24",
+                "date": "2026-12-05",
+                "meet_name": "Jayden Szkirka Memorial Invite",
+                "meet_id": 417100
+              },
+              {
+                "rank": 41,
                 "name": "Ethan Nus",
                 "team": "Washington University (Missouri)",
                 "team_id": 94,
@@ -27230,7 +27242,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414688
               },
               {
-                "rank": 41,
+                "rank": 42,
                 "name": "Elliot Bartell",
                 "team": "Gustavus Adolphus College",
                 "team_id": 88,
@@ -27242,7 +27254,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 397674
               },
               {
-                "rank": 42,
+                "rank": 43,
                 "name": "Liam Tudor",
                 "team": "University of Puget Sound",
                 "team_id": 91,
@@ -27254,7 +27266,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 415319
               },
               {
-                "rank": 43,
+                "rank": 44,
                 "name": "Jacob Lee",
                 "team": "New York University",
                 "team_id": 59,
@@ -27266,7 +27278,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 396825
               },
               {
-                "rank": 44,
+                "rank": 45,
                 "name": "Jared Goldstein",
                 "team": "Emory University",
                 "team_id": 123,
@@ -27278,7 +27290,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 395727
               },
               {
-                "rank": 45,
+                "rank": 46,
                 "name": "Evan Ingraham",
                 "team": "Grinnell College",
                 "team_id": 2,
@@ -27290,7 +27302,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414688
               },
               {
-                "rank": 46,
+                "rank": 47,
                 "name": "Leo Karnitz",
                 "team": "Kenyon College",
                 "team_id": 125,
@@ -27302,7 +27314,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414555
               },
               {
-                "rank": 47,
+                "rank": 48,
                 "name": "Alexander Ruckel-Bekefi",
                 "team": "New York University",
                 "team_id": 59,
@@ -27314,7 +27326,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 396825
               },
               {
-                "rank": 48,
+                "rank": 49,
                 "name": "Thomson Parlette",
                 "team": "Kenyon College",
                 "team_id": 125,
@@ -27326,7 +27338,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414555
               },
               {
-                "rank": 49,
+                "rank": 50,
                 "name": "Peter Jarzab",
                 "team": "Montclair State University",
                 "team_id": 433,
@@ -27336,18 +27348,6 @@ window.DPU_SWIM_DATA = {
                 "date": "2026-10-10",
                 "meet_name": "2026 Dolphin Kick Off Invite",
                 "meet_id": 401995
-              },
-              {
-                "rank": 50,
-                "name": "ZiQiu Wang",
-                "team": "Carnegie Mellon University",
-                "team_id": 33,
-                "swimmer_id": 2696718,
-                "time_sec": 49.5,
-                "time_str": "49.50",
-                "date": "2026-11-20",
-                "meet_name": "Total Performance Invite at Kenyon",
-                "meet_id": 414555
               }
             ]
           },
@@ -29578,10 +29578,10 @@ window.DPU_SWIM_DATA = {
             "max_rank": 50,
             "count_available": 50,
             "cutoff_rank": 24,
-            "cutoff_sec": 240.11,
-            "cutoff_str": "4:00.11",
-            "max_rank_cutoff_sec": 244.28,
-            "max_rank_cutoff_str": "4:04.28",
+            "cutoff_sec": 239.98,
+            "cutoff_str": "3:59.98",
+            "max_rank_cutoff_sec": 244.25,
+            "max_rank_cutoff_str": "4:04.25",
             "leader_sec": 227.05,
             "leader_str": "3:47.05",
             "leader_name": "Conner Dean",
@@ -29649,6 +29649,18 @@ window.DPU_SWIM_DATA = {
               },
               {
                 "rank": 6,
+                "name": "Owen Vale",
+                "team": "Amherst College",
+                "team_id": 103,
+                "swimmer_id": 2381334,
+                "time_sec": 234.17,
+                "time_str": "3:54.17",
+                "date": "2026-12-05",
+                "meet_name": "Jayden Szkirka Memorial Invite",
+                "meet_id": 417100
+              },
+              {
+                "rank": 7,
                 "name": "Carson Kalish",
                 "team": "Emory University",
                 "team_id": 123,
@@ -29660,7 +29672,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 395727
               },
               {
-                "rank": 7,
+                "rank": 8,
                 "name": "Tenzin Wangpo",
                 "team": "Carnegie Mellon University",
                 "team_id": 33,
@@ -29672,7 +29684,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414555
               },
               {
-                "rank": 8,
+                "rank": 9,
                 "name": "Kale Chow",
                 "team": "Denison University",
                 "team_id": 118,
@@ -29684,7 +29696,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 395727
               },
               {
-                "rank": 9,
+                "rank": 10,
                 "name": "Jacob Florio",
                 "team": "John Carroll University",
                 "team_id": 150,
@@ -29696,7 +29708,19 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 416444
               },
               {
-                "rank": 10,
+                "rank": 11,
+                "name": "Oskar Bauriedel",
+                "team": "Amherst College",
+                "team_id": 103,
+                "swimmer_id": 2757621,
+                "time_sec": 237.75,
+                "time_str": "3:57.75",
+                "date": "2026-12-05",
+                "meet_name": "Jayden Szkirka Memorial Invite",
+                "meet_id": 417100
+              },
+              {
+                "rank": 12,
                 "name": "Ethan Wang",
                 "team": "University of Chicago",
                 "team_id": 259,
@@ -29708,7 +29732,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 413120
               },
               {
-                "rank": 11,
+                "rank": 13,
                 "name": "Alessandro Pereira",
                 "team": "Johns Hopkins University",
                 "team_id": 111,
@@ -29720,7 +29744,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 396825
               },
               {
-                "rank": 12,
+                "rank": 14,
                 "name": "Cole Radnay",
                 "team": "Emory University",
                 "team_id": 123,
@@ -29732,7 +29756,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 395727
               },
               {
-                "rank": 13,
+                "rank": 15,
                 "name": "Victor Derani",
                 "team": "New York University",
                 "team_id": 59,
@@ -29744,7 +29768,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 396825
               },
               {
-                "rank": 14,
+                "rank": 16,
                 "name": "Matthew Liu",
                 "team": "Carnegie Mellon University",
                 "team_id": 33,
@@ -29756,7 +29780,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414555
               },
               {
-                "rank": 15,
+                "rank": 17,
                 "name": "Matthew Ritchie",
                 "team": "New York University",
                 "team_id": 59,
@@ -29768,7 +29792,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 396825
               },
               {
-                "rank": 16,
+                "rank": 18,
                 "name": "Mark Jacobi-Krohn",
                 "team": "Denison University",
                 "team_id": 118,
@@ -29780,7 +29804,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 395727
               },
               {
-                "rank": 17,
+                "rank": 19,
                 "name": "Pierce McShane",
                 "team": "Claremont McKenna-Harvey Mudd-Scripps Colleges",
                 "team_id": 261,
@@ -29792,7 +29816,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 411388
               },
               {
-                "rank": 18,
+                "rank": 20,
                 "name": "Ben Scott",
                 "team": "Washington University (Missouri)",
                 "team_id": 94,
@@ -29804,7 +29828,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414688
               },
               {
-                "rank": 19,
+                "rank": 21,
                 "name": "Evan Jue",
                 "team": "New York University",
                 "team_id": 59,
@@ -29816,7 +29840,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 396825
               },
               {
-                "rank": 20,
+                "rank": 22,
                 "name": "Luke Wyrick",
                 "team": "Hope College",
                 "team_id": 99,
@@ -29828,19 +29852,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414555
               },
               {
-                "rank": 21,
-                "name": "Owen Vale",
-                "team": "Amherst College",
-                "team_id": 103,
-                "swimmer_id": 2381334,
-                "time_sec": 239.33,
-                "time_str": "3:59.33",
-                "date": "2026-11-23",
-                "meet_name": "Wesleyan vs. Amherst",
-                "meet_id": 414650
-              },
-              {
-                "rank": 22,
+                "rank": 23,
                 "name": "Nick Hardt",
                 "team": "U.S. Merchant Marine Academy",
                 "team_id": 311,
@@ -29852,7 +29864,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 416724
               },
               {
-                "rank": 23,
+                "rank": 24,
                 "name": "Chris Mo",
                 "team": "University of Chicago",
                 "team_id": 259,
@@ -29864,7 +29876,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414688
               },
               {
-                "rank": 24,
+                "rank": 25,
                 "name": "Larkin Helman",
                 "team": "Johns Hopkins University",
                 "team_id": 111,
@@ -29876,7 +29888,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 396825
               },
               {
-                "rank": 25,
+                "rank": 26,
                 "name": "Vincent Gookin",
                 "team": "Emory University",
                 "team_id": 123,
@@ -29888,7 +29900,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 395727
               },
               {
-                "rank": 26,
+                "rank": 27,
                 "name": "Sebastien Wenger",
                 "team": "New York University",
                 "team_id": 59,
@@ -29900,7 +29912,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 396825
               },
               {
-                "rank": 27,
+                "rank": 28,
                 "name": "Honza Zika",
                 "team": "Whittier College",
                 "team_id": 307,
@@ -29912,7 +29924,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 409265
               },
               {
-                "rank": 28,
+                "rank": 29,
                 "name": "Jimin Chung",
                 "team": "Carnegie Mellon University",
                 "team_id": 33,
@@ -29924,7 +29936,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414555
               },
               {
-                "rank": 29,
+                "rank": 30,
                 "name": "Hunter Raymer",
                 "team": "Denison University",
                 "team_id": 118,
@@ -29936,7 +29948,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 395727
               },
               {
-                "rank": 30,
+                "rank": 31,
                 "name": "Nate Stebbins",
                 "team": "Carnegie Mellon University",
                 "team_id": 33,
@@ -29948,7 +29960,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414555
               },
               {
-                "rank": 31,
+                "rank": 32,
                 "name": "Ethan Lloyd",
                 "team": "Salisbury University",
                 "team_id": 495,
@@ -29960,7 +29972,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 416453
               },
               {
-                "rank": 32,
+                "rank": 33,
                 "name": "Jonas Nissan",
                 "team": "Case Western Reserve University",
                 "team_id": 200,
@@ -29972,7 +29984,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414555
               },
               {
-                "rank": 33,
+                "rank": 34,
                 "name": "Zach Zauhar-Kurr",
                 "team": "California Lutheran University",
                 "team_id": 619,
@@ -29984,7 +29996,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 416194
               },
               {
-                "rank": 34,
+                "rank": 35,
                 "name": "Levi Grim",
                 "team": "Salisbury University",
                 "team_id": 495,
@@ -29996,7 +30008,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 416453
               },
               {
-                "rank": 35,
+                "rank": 36,
                 "name": "Ben Hu",
                 "team": "Washington University (Missouri)",
                 "team_id": 94,
@@ -30008,7 +30020,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414688
               },
               {
-                "rank": 36,
+                "rank": 37,
                 "name": "Zach Pestrikov",
                 "team": "California Institute of Technology",
                 "team_id": 187,
@@ -30020,7 +30032,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 416194
               },
               {
-                "rank": 37,
+                "rank": 38,
                 "name": "Max Yeoh",
                 "team": "Pomona-Pitzer Colleges",
                 "team_id": 10,
@@ -30032,7 +30044,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 413120
               },
               {
-                "rank": 38,
+                "rank": 39,
                 "name": "Edgar Rutkauskas",
                 "team": "Case Western Reserve University",
                 "team_id": 200,
@@ -30044,7 +30056,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414555
               },
               {
-                "rank": 39,
+                "rank": 40,
                 "name": "Carter Robertson",
                 "team": "Denison University",
                 "team_id": 118,
@@ -30056,7 +30068,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 395727
               },
               {
-                "rank": 40,
+                "rank": 41,
                 "name": "Turner Mitten",
                 "team": "Swarthmore College",
                 "team_id": 315,
@@ -30068,7 +30080,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414296
               },
               {
-                "rank": 41,
+                "rank": 42,
                 "name": "Harrison Greenwald",
                 "team": "Saint Mary's College of Maryland",
                 "team_id": 465,
@@ -30080,7 +30092,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 416453
               },
               {
-                "rank": 42,
+                "rank": 43,
                 "name": "Dean Ko",
                 "team": "Claremont McKenna-Harvey Mudd-Scripps Colleges",
                 "team_id": 261,
@@ -30092,7 +30104,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 413243
               },
               {
-                "rank": 43,
+                "rank": 44,
                 "name": "Gabe Beverini",
                 "team": "College of New Jersey, The",
                 "team_id": 52,
@@ -30104,7 +30116,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 416724
               },
               {
-                "rank": 44,
+                "rank": 45,
                 "name": "Benjamin Millar",
                 "team": "Denison University",
                 "team_id": 118,
@@ -30116,7 +30128,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 395727
               },
               {
-                "rank": 45,
+                "rank": 46,
                 "name": "Sebastian Santiago",
                 "team": "University of California-Santa Cruz",
                 "team_id": 182,
@@ -30128,7 +30140,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 413243
               },
               {
-                "rank": 46,
+                "rank": 47,
                 "name": "Matt Strada",
                 "team": "Lake Forest College",
                 "team_id": 15,
@@ -30140,7 +30152,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 412483
               },
               {
-                "rank": 47,
+                "rank": 48,
                 "name": "Nico Aldana Huelga",
                 "team": "Johns Hopkins University",
                 "team_id": 111,
@@ -30152,7 +30164,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 396825
               },
               {
-                "rank": 48,
+                "rank": 49,
                 "name": "Owen Gingras",
                 "team": "Kenyon College",
                 "team_id": 125,
@@ -30164,7 +30176,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414555
               },
               {
-                "rank": 49,
+                "rank": 50,
                 "name": "Tyler Klein",
                 "team": "John Carroll University",
                 "team_id": 150,
@@ -30174,18 +30186,6 @@ window.DPU_SWIM_DATA = {
                 "date": "2026-11-20",
                 "meet_name": "Magnus Cup Invitational",
                 "meet_id": 416444
-              },
-              {
-                "rank": 50,
-                "name": "Jack Cornish",
-                "team": "Johns Hopkins University",
-                "team_id": 111,
-                "swimmer_id": 1525995,
-                "time_sec": 244.28,
-                "time_str": "4:04.28",
-                "date": "2026-11-21",
-                "meet_name": "H2ounds Invitational",
-                "meet_id": 396825
               }
             ]
           },
@@ -32572,8 +32572,8 @@ window.DPU_SWIM_DATA = {
             "cutoff_rank": 16,
             "cutoff_sec": 89.92,
             "cutoff_str": "1:29.92",
-            "max_rank_cutoff_sec": 93.39,
-            "max_rank_cutoff_str": "1:33.39",
+            "max_rank_cutoff_sec": 92.91,
+            "max_rank_cutoff_str": "1:32.91",
             "leader_sec": 86.15,
             "leader_str": "1:26.15",
             "leader_name": "Denison University",
@@ -32845,6 +32845,18 @@ window.DPU_SWIM_DATA = {
               },
               {
                 "rank": 23,
+                "name": "Amherst College",
+                "team": "Amherst College",
+                "team_id": 103,
+                "swimmer_id": null,
+                "time_sec": 90.32,
+                "time_str": "1:30.32",
+                "date": "2026-12-05",
+                "meet_name": "Jayden Szkirka Memorial Invite",
+                "meet_id": 417100
+              },
+              {
+                "rank": 24,
                 "name": "Gettysburg College",
                 "team": "Gettysburg College",
                 "team_id": 254,
@@ -32856,7 +32868,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 411344
               },
               {
-                "rank": 24,
+                "rank": 25,
                 "name": "Pomona-Pitzer Colleges",
                 "team": "Pomona-Pitzer Colleges",
                 "team_id": 10,
@@ -32868,7 +32880,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 413243
               },
               {
-                "rank": 25,
+                "rank": 26,
                 "name": "Trinity University (Texas)",
                 "team": "Trinity University (Texas)",
                 "team_id": 322,
@@ -32880,7 +32892,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414803
               },
               {
-                "rank": 26,
+                "rank": 27,
                 "name": "Chapman University",
                 "team": "Chapman University",
                 "team_id": 85,
@@ -32892,7 +32904,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 413243
               },
               {
-                "rank": 27,
+                "rank": 28,
                 "name": "University of Mary Washington",
                 "team": "University of Mary Washington",
                 "team_id": 144,
@@ -32904,7 +32916,19 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414464
               },
               {
-                "rank": 28,
+                "rank": 29,
+                "name": "Williams College",
+                "team": "Williams College",
+                "team_id": 119,
+                "swimmer_id": null,
+                "time_sec": 91.06,
+                "time_str": "1:31.06",
+                "date": "2026-12-05",
+                "meet_name": "Jayden Szkirka Memorial Invite",
+                "meet_id": 417100
+              },
+              {
+                "rank": 30,
                 "name": "U.S. Merchant Marine Academy",
                 "team": "U.S. Merchant Marine Academy",
                 "team_id": 311,
@@ -32916,7 +32940,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 416724
               },
               {
-                "rank": 29,
+                "rank": 31,
                 "name": "University of Wisconsin-Eau Claire",
                 "team": "University of Wisconsin-Eau Claire",
                 "team_id": 367,
@@ -32928,7 +32952,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 413120
               },
               {
-                "rank": 30,
+                "rank": 32,
                 "name": "Gustavus Adolphus College",
                 "team": "Gustavus Adolphus College",
                 "team_id": 88,
@@ -32940,7 +32964,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 397674
               },
               {
-                "rank": 31,
+                "rank": 33,
                 "name": "Augustana College",
                 "team": "Augustana College",
                 "team_id": 232,
@@ -32952,7 +32976,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 412483
               },
               {
-                "rank": 32,
+                "rank": 34,
                 "name": "Centre College",
                 "team": "Centre College",
                 "team_id": 244,
@@ -32964,7 +32988,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 388433
               },
               {
-                "rank": 33,
+                "rank": 35,
                 "name": "Washington and Lee University",
                 "team": "Washington and Lee University",
                 "team_id": 286,
@@ -32976,7 +33000,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 416453
               },
               {
-                "rank": 34,
+                "rank": 36,
                 "name": "Claremont McKenna-Harvey Mudd-Scripps Colleges",
                 "team": "Claremont McKenna-Harvey Mudd-Scripps Colleges",
                 "team_id": 261,
@@ -32988,19 +33012,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 411388
               },
               {
-                "rank": 35,
-                "name": "Amherst College",
-                "team": "Amherst College",
-                "team_id": 103,
-                "swimmer_id": null,
-                "time_sec": 91.8,
-                "time_str": "1:31.80",
-                "date": "2026-11-21",
-                "meet_name": "Colby vs. Amherst",
-                "meet_id": 416427
-              },
-              {
-                "rank": 36,
+                "rank": 37,
                 "name": "Bates College",
                 "team": "Bates College",
                 "team_id": 76,
@@ -33012,7 +33024,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414185
               },
               {
-                "rank": 37,
+                "rank": 38,
                 "name": "DePauw University",
                 "team": "DePauw University",
                 "team_id": 274,
@@ -33024,7 +33036,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414555
               },
               {
-                "rank": 38,
+                "rank": 39,
                 "name": "University of Puget Sound",
                 "team": "University of Puget Sound",
                 "team_id": 91,
@@ -33036,7 +33048,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 415319
               },
               {
-                "rank": 39,
+                "rank": 40,
                 "name": "Marymount University (Virginia)",
                 "team": "Marymount University (Virginia)",
                 "team_id": 473,
@@ -33048,7 +33060,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414861
               },
               {
-                "rank": 40,
+                "rank": 41,
                 "name": "Nebraska Wesleyan University",
                 "team": "Nebraska Wesleyan University",
                 "team_id": 10005094,
@@ -33060,7 +33072,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414688
               },
               {
-                "rank": 41,
+                "rank": 42,
                 "name": "Case Western Reserve University",
                 "team": "Case Western Reserve University",
                 "team_id": 200,
@@ -33072,7 +33084,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 413939
               },
               {
-                "rank": 42,
+                "rank": 43,
                 "name": "California Institute of Technology",
                 "team": "California Institute of Technology",
                 "team_id": 187,
@@ -33084,7 +33096,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 416194
               },
               {
-                "rank": 43,
+                "rank": 44,
                 "name": "Rowan University",
                 "team": "Rowan University",
                 "team_id": 488,
@@ -33096,7 +33108,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 416430
               },
               {
-                "rank": 44,
+                "rank": 45,
                 "name": "Wabash College",
                 "team": "Wabash College",
                 "team_id": 298,
@@ -33108,7 +33120,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414760
               },
               {
-                "rank": 45,
+                "rank": 46,
                 "name": "U.S. Coast Guard Academy",
                 "team": "U.S. Coast Guard Academy",
                 "team_id": 324,
@@ -33120,7 +33132,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 409834
               },
               {
-                "rank": 46,
+                "rank": 47,
                 "name": "Milwaukee School of Engineering",
                 "team": "Milwaukee School of Engineering",
                 "team_id": 10033686,
@@ -33132,7 +33144,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 412483
               },
               {
-                "rank": 47,
+                "rank": 48,
                 "name": "Babson College",
                 "team": "Babson College",
                 "team_id": 207,
@@ -33144,7 +33156,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 415006
               },
               {
-                "rank": 48,
+                "rank": 49,
                 "name": "Swarthmore College",
                 "team": "Swarthmore College",
                 "team_id": 315,
@@ -33156,7 +33168,7 @@ window.DPU_SWIM_DATA = {
                 "meet_id": 414296
               },
               {
-                "rank": 49,
+                "rank": 50,
                 "name": "Pennsylvania State University-Behrend College",
                 "team": "Pennsylvania State University-Behrend College",
                 "team_id": 340,
@@ -33166,18 +33178,6 @@ window.DPU_SWIM_DATA = {
                 "date": "2026-11-21",
                 "meet_name": "Blue Devil Invite",
                 "meet_id": 416695
-              },
-              {
-                "rank": 50,
-                "name": "Tufts University",
-                "team": "Tufts University",
-                "team_id": 49,
-                "swimmer_id": null,
-                "time_sec": 93.39,
-                "time_str": "1:33.39",
-                "date": "2026-11-21",
-                "meet_name": "WPI vs. Trinity, Tufts, Williams",
-                "meet_id": 416293
               }
             ]
           },
@@ -33952,31 +33952,31 @@ window.DPU_SWIM_DATA = {
         "diving_reserved": 29,
         "swimmer_cap": 290,
         "step1_unique_swimmers": 141,
-        "step2_relay_only_initial": 76,
+        "step2_relay_only_initial": 73,
         "step2_relay_only_final": 44,
-        "step5_new_swimmers_added": 73,
-        "step5_total_entries_added": 220,
-        "bonus_optional_entries_added": 73,
+        "step5_new_swimmers_added": 76,
+        "step5_total_entries_added": 224,
+        "bonus_optional_entries_added": 70,
         "relay_bcut_entries_added": 0,
         "final_unique_swimmers": 290,
-        "last_selected_row": 37,
-        "last_selected_pct_over_b": 2.25,
+        "last_selected_row": 38,
+        "last_selected_pct_over_b": 1.05,
         "depauw_unique_qualified_swimmers": 3,
         "depauw_invited_entries_count": 6,
         "depauw_bonus_entries_count": 3,
-        "scoring_teams_count": 42,
-        "depauw_projected_rank": 19,
-        "depauw_projected_points": 24.0
+        "scoring_teams_count": 41,
+        "depauw_projected_rank": 20,
+        "depauw_projected_points": 22.0
       },
       "team_standings": [
         {
           "team": "Emory University",
           "is_depauw": false,
-          "total_points": 586.0,
-          "individual_points": 406.0,
+          "total_points": 576.0,
+          "individual_points": 396.0,
           "relay_points": 180.0,
-          "scoring_swims": 44,
-          "a_finals": 28,
+          "scoring_swims": 43,
+          "a_finals": 27,
           "b_finals": 16,
           "scorers": [
             {
@@ -34070,16 +34070,6 @@ window.DPU_SWIM_DATA = {
               "points": 17.0
             },
             {
-              "event_id": "200_FREE",
-              "event_label": "200 Free",
-              "is_relay": false,
-              "name": "Rebecca Fury",
-              "place": 2,
-              "is_tie": false,
-              "time_str": "1:50.06",
-              "points": 17.0
-            },
-            {
               "event_id": "100_BREAST",
               "event_label": "100 Breast",
               "is_relay": false,
@@ -34113,10 +34103,10 @@ window.DPU_SWIM_DATA = {
               "event_id": "200_FREE",
               "event_label": "200 Free",
               "is_relay": false,
-              "name": "Natalie Boorjian",
+              "name": "Rebecca Fury",
               "place": 3,
               "is_tie": false,
-              "time_str": "1:50.18",
+              "time_str": "1:50.06",
               "points": 16.0
             },
             {
@@ -34127,6 +34117,16 @@ window.DPU_SWIM_DATA = {
               "place": 4,
               "is_tie": false,
               "time_str": "2:01.28",
+              "points": 15.0
+            },
+            {
+              "event_id": "200_FREE",
+              "event_label": "200 Free",
+              "is_relay": false,
+              "name": "Natalie Boorjian",
+              "place": 4,
+              "is_tie": false,
+              "time_str": "1:50.18",
               "points": 15.0
             },
             {
@@ -34180,16 +34180,6 @@ window.DPU_SWIM_DATA = {
               "points": 13.0
             },
             {
-              "event_id": "200_FREE",
-              "event_label": "200 Free",
-              "is_relay": false,
-              "name": "Emma Lunn",
-              "place": 6,
-              "is_tie": false,
-              "time_str": "1:50.50",
-              "points": 13.0
-            },
-            {
               "event_id": "200_IM",
               "event_label": "200 IM",
               "is_relay": false,
@@ -34198,6 +34188,16 @@ window.DPU_SWIM_DATA = {
               "is_tie": false,
               "time_str": "2:04.54",
               "points": 13.0
+            },
+            {
+              "event_id": "200_FREE",
+              "event_label": "200 Free",
+              "is_relay": false,
+              "name": "Emma Lunn",
+              "place": 7,
+              "is_tie": false,
+              "time_str": "1:50.50",
+              "points": 12.0
             },
             {
               "event_id": "400_IM",
@@ -34218,16 +34218,6 @@ window.DPU_SWIM_DATA = {
               "is_tie": false,
               "time_str": "23.20",
               "points": 12.0
-            },
-            {
-              "event_id": "100_FLY",
-              "event_label": "100 Fly",
-              "is_relay": false,
-              "name": "Caitlin Crysel",
-              "place": 8,
-              "is_tie": false,
-              "time_str": "55.37",
-              "points": 11.0
             },
             {
               "event_id": "400_IM",
@@ -34270,6 +34260,16 @@ window.DPU_SWIM_DATA = {
               "points": 9.0
             },
             {
+              "event_id": "100_FLY",
+              "event_label": "100 Fly",
+              "is_relay": false,
+              "name": "Caitlin Crysel",
+              "place": 9,
+              "is_tie": false,
+              "time_str": "55.37",
+              "points": 9.0
+            },
+            {
               "event_id": "100_FREE",
               "event_label": "100 Free",
               "is_relay": false,
@@ -34287,16 +34287,6 @@ window.DPU_SWIM_DATA = {
               "place": 10,
               "is_tie": false,
               "time_str": "2:01.73",
-              "points": 7.0
-            },
-            {
-              "event_id": "200_FREE",
-              "event_label": "200 Free",
-              "is_relay": false,
-              "name": "Katie Swan",
-              "place": 10,
-              "is_tie": false,
-              "time_str": "1:50.72",
               "points": 7.0
             },
             {
@@ -34327,6 +34317,16 @@ window.DPU_SWIM_DATA = {
               "place": 11,
               "is_tie": false,
               "time_str": "2:19.05",
+              "points": 6.0
+            },
+            {
+              "event_id": "200_FREE",
+              "event_label": "200 Free",
+              "is_relay": false,
+              "name": "Katie Swan",
+              "place": 11,
+              "is_tie": false,
+              "time_str": "1:50.72",
               "points": 6.0
             },
             {
@@ -34380,26 +34380,6 @@ window.DPU_SWIM_DATA = {
               "points": 3.0
             },
             {
-              "event_id": "200_FREE",
-              "event_label": "200 Free",
-              "is_relay": false,
-              "name": "Elodie Mitchell",
-              "place": 14,
-              "is_tie": false,
-              "time_str": "1:51.48",
-              "points": 3.0
-            },
-            {
-              "event_id": "100_FLY",
-              "event_label": "100 Fly",
-              "is_relay": false,
-              "name": "Aubrey Mitchell",
-              "place": 15,
-              "is_tie": false,
-              "time_str": "55.72",
-              "points": 2.0
-            },
-            {
               "event_id": "500_FREE",
               "event_label": "500 Free",
               "is_relay": false,
@@ -34408,6 +34388,16 @@ window.DPU_SWIM_DATA = {
               "is_tie": false,
               "time_str": "5:01.09",
               "points": 2.0
+            },
+            {
+              "event_id": "200_FREE",
+              "event_label": "200 Free",
+              "is_relay": false,
+              "name": "Elodie Mitchell",
+              "place": 16,
+              "is_tie": false,
+              "time_str": "1:51.48",
+              "points": 1.0
             },
             {
               "event_id": "500_FREE",
@@ -34425,8 +34415,8 @@ window.DPU_SWIM_DATA = {
         {
           "team": "New York University",
           "is_depauw": false,
-          "total_points": 479.0,
-          "individual_points": 311.0,
+          "total_points": 475.0,
+          "individual_points": 307.0,
           "relay_points": 168.0,
           "scoring_swims": 32,
           "a_finals": 20,
@@ -34563,16 +34553,6 @@ window.DPU_SWIM_DATA = {
               "points": 16.0
             },
             {
-              "event_id": "100_FLY",
-              "event_label": "100 Fly",
-              "is_relay": false,
-              "name": "Reina Gomez",
-              "place": 4,
-              "is_tie": false,
-              "time_str": "55.05",
-              "points": 15.0
-            },
-            {
               "event_id": "200_BACK",
               "event_label": "200 Back",
               "is_relay": false,
@@ -34591,6 +34571,16 @@ window.DPU_SWIM_DATA = {
               "is_tie": false,
               "time_str": "23.05",
               "points": 15.0
+            },
+            {
+              "event_id": "100_FLY",
+              "event_label": "100 Fly",
+              "is_relay": false,
+              "name": "Reina Gomez",
+              "place": 5,
+              "is_tie": false,
+              "time_str": "55.05",
+              "points": 14.0
             },
             {
               "event_id": "200_BACK",
@@ -34663,16 +34653,6 @@ window.DPU_SWIM_DATA = {
               "points": 7.0
             },
             {
-              "event_id": "100_FLY",
-              "event_label": "100 Fly",
-              "is_relay": false,
-              "name": "Gabriela Kaiser",
-              "place": 10,
-              "is_tie": false,
-              "time_str": "55.49",
-              "points": 7.0
-            },
-            {
               "event_id": "1650_FREE",
               "event_label": "1650 Free",
               "is_relay": false,
@@ -34691,6 +34671,16 @@ window.DPU_SWIM_DATA = {
               "is_tie": false,
               "time_str": "23.29",
               "points": 7.0
+            },
+            {
+              "event_id": "100_FLY",
+              "event_label": "100 Fly",
+              "is_relay": false,
+              "name": "Gabriela Kaiser",
+              "place": 11,
+              "is_tie": false,
+              "time_str": "55.49",
+              "points": 6.0
             },
             {
               "event_id": "200_BACK",
@@ -34733,16 +34723,6 @@ window.DPU_SWIM_DATA = {
               "points": 4.0
             },
             {
-              "event_id": "200_FREE",
-              "event_label": "200 Free",
-              "is_relay": false,
-              "name": "Llew Ladomirak",
-              "place": 13,
-              "is_tie": false,
-              "time_str": "1:51.33",
-              "points": 4.0
-            },
-            {
               "event_id": "100_FREE",
               "event_label": "100 Free",
               "is_relay": false,
@@ -34751,6 +34731,16 @@ window.DPU_SWIM_DATA = {
               "is_tie": false,
               "time_str": "51.28",
               "points": 3.0
+            },
+            {
+              "event_id": "200_FREE",
+              "event_label": "200 Free",
+              "is_relay": false,
+              "name": "Llew Ladomirak",
+              "place": 15,
+              "is_tie": false,
+              "time_str": "1:51.33",
+              "points": 2.0
             }
           ],
           "rank": 2
@@ -34758,8 +34748,8 @@ window.DPU_SWIM_DATA = {
         {
           "team": "Kenyon College",
           "is_depauw": false,
-          "total_points": 367.0,
-          "individual_points": 211.0,
+          "total_points": 366.0,
+          "individual_points": 210.0,
           "relay_points": 156.0,
           "scoring_swims": 24,
           "a_finals": 16,
@@ -34880,10 +34870,10 @@ window.DPU_SWIM_DATA = {
               "event_label": "200 Free",
               "is_relay": false,
               "name": "Nora Lee Brown",
-              "place": 4,
+              "place": 5,
               "is_tie": false,
               "time_str": "1:50.21",
-              "points": 15.0
+              "points": 14.0
             },
             {
               "event_id": "1650_FREE",
@@ -35011,8 +35001,8 @@ window.DPU_SWIM_DATA = {
         {
           "team": "Denison University",
           "is_depauw": false,
-          "total_points": 240.0,
-          "individual_points": 112.0,
+          "total_points": 239.0,
+          "individual_points": 111.0,
           "relay_points": 128.0,
           "scoring_swims": 15,
           "a_finals": 11,
@@ -35153,10 +35143,10 @@ window.DPU_SWIM_DATA = {
               "event_label": "100 Fly",
               "is_relay": false,
               "name": "Jasmine Park",
-              "place": 14,
+              "place": 15,
               "is_tie": false,
               "time_str": "55.67",
-              "points": 3.0
+              "points": 2.0
             },
             {
               "event_id": "200_BACK",
@@ -35174,12 +35164,12 @@ window.DPU_SWIM_DATA = {
         {
           "team": "Johns Hopkins University",
           "is_depauw": false,
-          "total_points": 218.0,
-          "individual_points": 118.0,
-          "relay_points": 100.0,
+          "total_points": 212.0,
+          "individual_points": 116.0,
+          "relay_points": 96.0,
           "scoring_swims": 16,
-          "a_finals": 9,
-          "b_finals": 7,
+          "a_finals": 8,
+          "b_finals": 8,
           "scorers": [
             {
               "event_id": "400_FR_REL",
@@ -35196,10 +35186,10 @@ window.DPU_SWIM_DATA = {
               "event_label": "200 Medley Relay",
               "is_relay": true,
               "name": "Johns Hopkins University",
-              "place": 8,
+              "place": 9,
               "is_tie": false,
               "time_str": "1:42.54",
-              "points": 22.0
+              "points": 18.0
             },
             {
               "event_id": "400_MR_REL",
@@ -35242,16 +35232,6 @@ window.DPU_SWIM_DATA = {
               "points": 14.0
             },
             {
-              "event_id": "200_FREE",
-              "event_label": "200 Free",
-              "is_relay": false,
-              "name": "Liza Pozhenko",
-              "place": 5,
-              "is_tie": false,
-              "time_str": "1:50.38",
-              "points": 14.0
-            },
-            {
               "event_id": "200_FR_REL",
               "event_label": "200 Free Relay",
               "is_relay": true,
@@ -35260,6 +35240,16 @@ window.DPU_SWIM_DATA = {
               "is_tie": false,
               "time_str": "1:34.07",
               "points": 14.0
+            },
+            {
+              "event_id": "200_FREE",
+              "event_label": "200 Free",
+              "is_relay": false,
+              "name": "Liza Pozhenko",
+              "place": 6,
+              "is_tie": false,
+              "time_str": "1:50.38",
+              "points": 13.0
             },
             {
               "event_id": "500_FREE",
@@ -35312,16 +35302,6 @@ window.DPU_SWIM_DATA = {
               "points": 7.0
             },
             {
-              "event_id": "100_FLY",
-              "event_label": "100 Fly",
-              "is_relay": false,
-              "name": "Elizabeth Cohen",
-              "place": 11,
-              "is_tie": true,
-              "time_str": "55.57",
-              "points": 5.5
-            },
-            {
               "event_id": "50_FREE",
               "event_label": "50 Free",
               "is_relay": false,
@@ -35330,6 +35310,16 @@ window.DPU_SWIM_DATA = {
               "is_tie": true,
               "time_str": "23.36",
               "points": 5.5
+            },
+            {
+              "event_id": "100_FLY",
+              "event_label": "100 Fly",
+              "is_relay": false,
+              "name": "Elizabeth Cohen",
+              "place": 12,
+              "is_tie": true,
+              "time_str": "55.57",
+              "points": 4.5
             },
             {
               "event_id": "1650_FREE",
@@ -35347,9 +35337,9 @@ window.DPU_SWIM_DATA = {
         {
           "team": "University of Chicago",
           "is_depauw": false,
-          "total_points": 201.0,
-          "individual_points": 83.0,
-          "relay_points": 118.0,
+          "total_points": 195.0,
+          "individual_points": 81.0,
+          "relay_points": 114.0,
           "scoring_swims": 17,
           "a_finals": 8,
           "b_finals": 9,
@@ -35399,10 +35389,10 @@ window.DPU_SWIM_DATA = {
               "event_label": "200 Medley Relay",
               "is_relay": true,
               "name": "University of Chicago",
-              "place": 9,
+              "place": 10,
               "is_tie": false,
               "time_str": "1:42.72",
-              "points": 18.0
+              "points": 14.0
             },
             {
               "event_id": "100_BACK",
@@ -35469,20 +35459,10 @@ window.DPU_SWIM_DATA = {
               "event_label": "100 Fly",
               "is_relay": false,
               "name": "NouNou Chang",
-              "place": 11,
+              "place": 12,
               "is_tie": true,
               "time_str": "55.57",
-              "points": 5.5
-            },
-            {
-              "event_id": "100_FLY",
-              "event_label": "100 Fly",
-              "is_relay": false,
-              "name": "Sophianne Cortes",
-              "place": 13,
-              "is_tie": false,
-              "time_str": "55.65",
-              "points": 4.0
+              "points": 4.5
             },
             {
               "event_id": "200_BACK",
@@ -35493,6 +35473,16 @@ window.DPU_SWIM_DATA = {
               "is_tie": false,
               "time_str": "2:02.24",
               "points": 4.0
+            },
+            {
+              "event_id": "100_FLY",
+              "event_label": "100 Fly",
+              "is_relay": false,
+              "name": "Sophianne Cortes",
+              "place": 14,
+              "is_tie": false,
+              "time_str": "55.65",
+              "points": 3.0
             },
             {
               "event_id": "100_BREAST",
@@ -35528,14 +35518,147 @@ window.DPU_SWIM_DATA = {
           "rank": 6
         },
         {
+          "team": "Williams College",
+          "is_depauw": false,
+          "total_points": 189.0,
+          "individual_points": 105.0,
+          "relay_points": 84.0,
+          "scoring_swims": 12,
+          "a_finals": 9,
+          "b_finals": 3,
+          "scorers": [
+            {
+              "event_id": "400_MR_REL",
+              "event_label": "400 Medley Relay",
+              "is_relay": true,
+              "name": "Williams College",
+              "place": 1,
+              "is_tie": false,
+              "time_str": "3:43.85",
+              "points": 40.0
+            },
+            {
+              "event_id": "200_FR_REL",
+              "event_label": "200 Free Relay",
+              "is_relay": true,
+              "name": "Williams College",
+              "place": 8,
+              "is_tie": false,
+              "time_str": "1:33.53",
+              "points": 22.0
+            },
+            {
+              "event_id": "200_MR_REL",
+              "event_label": "200 Medley Relay",
+              "is_relay": true,
+              "name": "Williams College",
+              "place": 8,
+              "is_tie": false,
+              "time_str": "1:42.32",
+              "points": 22.0
+            },
+            {
+              "event_id": "200_IM",
+              "event_label": "200 IM",
+              "is_relay": false,
+              "name": "Sophie Phelps",
+              "place": 1,
+              "is_tie": false,
+              "time_str": "2:01.65",
+              "points": 20.0
+            },
+            {
+              "event_id": "200_FREE",
+              "event_label": "200 Free",
+              "is_relay": false,
+              "name": "Sophie Phelps",
+              "place": 2,
+              "is_tie": false,
+              "time_str": "1:50.02",
+              "points": 17.0
+            },
+            {
+              "event_id": "200_IM",
+              "event_label": "200 IM",
+              "is_relay": false,
+              "name": "Anna Doherty",
+              "place": 2,
+              "is_tie": false,
+              "time_str": "2:03.07",
+              "points": 17.0
+            },
+            {
+              "event_id": "200_IM",
+              "event_label": "200 IM",
+              "is_relay": false,
+              "name": "Esme Van Orden",
+              "place": 3,
+              "is_tie": false,
+              "time_str": "2:03.82",
+              "points": 16.0
+            },
+            {
+              "event_id": "100_FLY",
+              "event_label": "100 Fly",
+              "is_relay": false,
+              "name": "Esme Van Orden",
+              "place": 4,
+              "is_tie": false,
+              "time_str": "55.02",
+              "points": 15.0
+            },
+            {
+              "event_id": "100_BACK",
+              "event_label": "100 Back",
+              "is_relay": false,
+              "name": "Alden White",
+              "place": 7,
+              "is_tie": false,
+              "time_str": "55.47",
+              "points": 12.0
+            },
+            {
+              "event_id": "200_FREE",
+              "event_label": "200 Free",
+              "is_relay": false,
+              "name": "Esme Van Orden",
+              "place": 12,
+              "is_tie": false,
+              "time_str": "1:50.76",
+              "points": 5.0
+            },
+            {
+              "event_id": "50_FREE",
+              "event_label": "50 Free",
+              "is_relay": false,
+              "name": "Sophie Phelps",
+              "place": 15,
+              "is_tie": false,
+              "time_str": "23.44",
+              "points": 2.0
+            },
+            {
+              "event_id": "100_FLY",
+              "event_label": "100 Fly",
+              "is_relay": false,
+              "name": "Maggie Farley",
+              "place": 16,
+              "is_tie": false,
+              "time_str": "55.68",
+              "points": 1.0
+            }
+          ],
+          "rank": 7
+        },
+        {
           "team": "Swarthmore College",
           "is_depauw": false,
-          "total_points": 183.5,
-          "individual_points": 75.5,
+          "total_points": 178.0,
+          "individual_points": 70.0,
           "relay_points": 108.0,
-          "scoring_swims": 13,
+          "scoring_swims": 11,
           "a_finals": 8,
-          "b_finals": 5,
+          "b_finals": 3,
           "scorers": [
             {
               "event_id": "200_MR_REL",
@@ -35598,16 +35721,6 @@ window.DPU_SWIM_DATA = {
               "points": 15.0
             },
             {
-              "event_id": "100_FLY",
-              "event_label": "100 Fly",
-              "is_relay": false,
-              "name": "Norah Rutkowski",
-              "place": 7,
-              "is_tie": false,
-              "time_str": "55.34",
-              "points": 12.0
-            },
-            {
               "event_id": "200_BREAST",
               "event_label": "200 Breast",
               "is_relay": false,
@@ -35628,6 +35741,16 @@ window.DPU_SWIM_DATA = {
               "points": 11.0
             },
             {
+              "event_id": "100_FLY",
+              "event_label": "100 Fly",
+              "is_relay": false,
+              "name": "Norah Rutkowski",
+              "place": 8,
+              "is_tie": false,
+              "time_str": "55.34",
+              "points": 11.0
+            },
+            {
               "event_id": "800_FR_REL",
               "event_label": "800 Free Relay",
               "is_relay": true,
@@ -35642,33 +35765,13 @@ window.DPU_SWIM_DATA = {
               "event_label": "200 Free",
               "is_relay": false,
               "name": "Lorelai Bremer",
-              "place": 11,
+              "place": 13,
               "is_tie": false,
               "time_str": "1:50.96",
-              "points": 6.0
-            },
-            {
-              "event_id": "200_FREE",
-              "event_label": "200 Free",
-              "is_relay": false,
-              "name": "Genine Collins",
-              "place": 15,
-              "is_tie": false,
-              "time_str": "1:51.55",
-              "points": 2.0
-            },
-            {
-              "event_id": "100_FLY",
-              "event_label": "100 Fly",
-              "is_relay": false,
-              "name": "Jerica Yuan",
-              "place": 16,
-              "is_tie": true,
-              "time_str": "55.77",
-              "points": 0.5
+              "points": 4.0
             }
           ],
-          "rank": 7
+          "rank": 8
         },
         {
           "team": "Washington University (Missouri)",
@@ -35806,11 +35909,11 @@ window.DPU_SWIM_DATA = {
         {
           "team": "Massachusetts Institute of Technology",
           "is_depauw": false,
-          "total_points": 167.0,
-          "individual_points": 137.0,
-          "relay_points": 30.0,
-          "scoring_swims": 14,
-          "a_finals": 8,
+          "total_points": 160.0,
+          "individual_points": 132.0,
+          "relay_points": 28.0,
+          "scoring_swims": 13,
+          "a_finals": 7,
           "b_finals": 6,
           "scorers": [
             {
@@ -35858,10 +35961,10 @@ window.DPU_SWIM_DATA = {
               "event_label": "100 Fly",
               "is_relay": false,
               "name": "Sydney Smith",
-              "place": 5,
+              "place": 6,
               "is_tie": false,
               "time_str": "55.14",
-              "points": 14.0
+              "points": 13.0
             },
             {
               "event_id": "200_BREAST",
@@ -35888,30 +35991,30 @@ window.DPU_SWIM_DATA = {
               "event_label": "100 Back",
               "is_relay": false,
               "name": "Sydney Smith",
-              "place": 7,
+              "place": 8,
               "is_tie": false,
               "time_str": "55.54",
-              "points": 12.0
+              "points": 11.0
             },
             {
               "event_id": "200_MR_REL",
               "event_label": "200 Medley Relay",
               "is_relay": true,
               "name": "Massachusetts Institute of Technology",
-              "place": 11,
+              "place": 12,
               "is_tie": false,
               "time_str": "1:43.03",
-              "points": 12.0
+              "points": 10.0
             },
             {
               "event_id": "200_FREE",
               "event_label": "200 Free",
               "is_relay": false,
               "name": "Mary Feliz",
-              "place": 8,
+              "place": 9,
               "is_tie": false,
               "time_str": "1:50.64",
-              "points": 11.0
+              "points": 9.0
             },
             {
               "event_id": "200_IM",
@@ -35942,26 +36045,16 @@ window.DPU_SWIM_DATA = {
               "is_tie": false,
               "time_str": "5:00.80",
               "points": 3.0
-            },
-            {
-              "event_id": "200_FREE",
-              "event_label": "200 Free",
-              "is_relay": false,
-              "name": "Sydney Smith",
-              "place": 16,
-              "is_tie": false,
-              "time_str": "1:51.85",
-              "points": 1.0
             }
           ],
-          "rank": 9
+          "rank": 10
         },
         {
           "team": "Pomona-Pitzer Colleges",
           "is_depauw": false,
-          "total_points": 163.0,
-          "individual_points": 67.0,
-          "relay_points": 96.0,
+          "total_points": 160.0,
+          "individual_points": 66.0,
+          "relay_points": 94.0,
           "scoring_swims": 10,
           "a_finals": 6,
           "b_finals": 4,
@@ -36017,16 +36110,6 @@ window.DPU_SWIM_DATA = {
               "points": 14.0
             },
             {
-              "event_id": "200_MR_REL",
-              "event_label": "200 Medley Relay",
-              "is_relay": true,
-              "name": "Pomona-Pitzer Colleges",
-              "place": 10,
-              "is_tie": false,
-              "time_str": "1:42.98",
-              "points": 14.0
-            },
-            {
               "event_id": "400_MR_REL",
               "event_label": "400 Medley Relay",
               "is_relay": true,
@@ -36037,14 +36120,24 @@ window.DPU_SWIM_DATA = {
               "points": 14.0
             },
             {
+              "event_id": "200_MR_REL",
+              "event_label": "200 Medley Relay",
+              "is_relay": true,
+              "name": "Pomona-Pitzer Colleges",
+              "place": 11,
+              "is_tie": false,
+              "time_str": "1:42.98",
+              "points": 12.0
+            },
+            {
               "event_id": "200_FREE",
               "event_label": "200 Free",
               "is_relay": false,
               "name": "Ellie Burkhardt",
-              "place": 7,
+              "place": 8,
               "is_tie": false,
               "time_str": "1:50.59",
-              "points": 12.0
+              "points": 11.0
             },
             {
               "event_id": "400_FR_REL",
@@ -36068,99 +36161,6 @@ window.DPU_SWIM_DATA = {
             }
           ],
           "rank": 10
-        },
-        {
-          "team": "Williams College",
-          "is_depauw": false,
-          "total_points": 136.0,
-          "individual_points": 66.0,
-          "relay_points": 70.0,
-          "scoring_swims": 8,
-          "a_finals": 6,
-          "b_finals": 2,
-          "scorers": [
-            {
-              "event_id": "400_MR_REL",
-              "event_label": "400 Medley Relay",
-              "is_relay": true,
-              "name": "Williams College",
-              "place": 1,
-              "is_tie": false,
-              "time_str": "3:43.85",
-              "points": 40.0
-            },
-            {
-              "event_id": "200_FR_REL",
-              "event_label": "200 Free Relay",
-              "is_relay": true,
-              "name": "Williams College",
-              "place": 8,
-              "is_tie": false,
-              "time_str": "1:33.53",
-              "points": 22.0
-            },
-            {
-              "event_id": "200_IM",
-              "event_label": "200 IM",
-              "is_relay": false,
-              "name": "Sophie Phelps",
-              "place": 1,
-              "is_tie": false,
-              "time_str": "2:01.65",
-              "points": 20.0
-            },
-            {
-              "event_id": "200_IM",
-              "event_label": "200 IM",
-              "is_relay": false,
-              "name": "Anna Doherty",
-              "place": 2,
-              "is_tie": false,
-              "time_str": "2:03.07",
-              "points": 17.0
-            },
-            {
-              "event_id": "200_IM",
-              "event_label": "200 IM",
-              "is_relay": false,
-              "name": "Esme Van Orden",
-              "place": 3,
-              "is_tie": false,
-              "time_str": "2:03.82",
-              "points": 16.0
-            },
-            {
-              "event_id": "100_BACK",
-              "event_label": "100 Back",
-              "is_relay": false,
-              "name": "Alden White",
-              "place": 8,
-              "is_tie": false,
-              "time_str": "55.64",
-              "points": 11.0
-            },
-            {
-              "event_id": "200_MR_REL",
-              "event_label": "200 Medley Relay",
-              "is_relay": true,
-              "name": "Williams College",
-              "place": 13,
-              "is_tie": false,
-              "time_str": "1:45.02",
-              "points": 8.0
-            },
-            {
-              "event_id": "50_FREE",
-              "event_label": "50 Free",
-              "is_relay": false,
-              "name": "Sophie Phelps",
-              "place": 15,
-              "is_tie": false,
-              "time_str": "23.44",
-              "points": 2.0
-            }
-          ],
-          "rank": 11
         },
         {
           "team": "State University of New York at Geneseo",
@@ -36258,9 +36258,9 @@ window.DPU_SWIM_DATA = {
         {
           "team": "Carnegie Mellon University",
           "is_depauw": false,
-          "total_points": 88.5,
-          "individual_points": 18.5,
-          "relay_points": 70.0,
+          "total_points": 85.5,
+          "individual_points": 17.5,
+          "relay_points": 68.0,
           "scoring_swims": 9,
           "a_finals": 3,
           "b_finals": 6,
@@ -36290,20 +36290,10 @@ window.DPU_SWIM_DATA = {
               "event_label": "100 Fly",
               "is_relay": false,
               "name": "Audrey Gil",
-              "place": 6,
+              "place": 7,
               "is_tie": false,
               "time_str": "55.20",
-              "points": 13.0
-            },
-            {
-              "event_id": "200_MR_REL",
-              "event_label": "200 Medley Relay",
-              "is_relay": true,
-              "name": "Carnegie Mellon University",
-              "place": 12,
-              "is_tie": false,
-              "time_str": "1:44.69",
-              "points": 10.0
+              "points": 12.0
             },
             {
               "event_id": "400_MR_REL",
@@ -36314,6 +36304,16 @@ window.DPU_SWIM_DATA = {
               "is_tie": false,
               "time_str": "3:50.02",
               "points": 10.0
+            },
+            {
+              "event_id": "200_MR_REL",
+              "event_label": "200 Medley Relay",
+              "is_relay": true,
+              "name": "Carnegie Mellon University",
+              "place": 13,
+              "is_tie": false,
+              "time_str": "1:44.69",
+              "points": 8.0
             },
             {
               "event_id": "200_FR_REL",
@@ -36361,12 +36361,12 @@ window.DPU_SWIM_DATA = {
         {
           "team": "Salisbury University",
           "is_depauw": false,
-          "total_points": 71.5,
-          "individual_points": 47.5,
-          "relay_points": 24.0,
-          "scoring_swims": 9,
+          "total_points": 67.0,
+          "individual_points": 45.0,
+          "relay_points": 22.0,
+          "scoring_swims": 8,
           "a_finals": 2,
-          "b_finals": 7,
+          "b_finals": 6,
           "scorers": [
             {
               "event_id": "1650_FREE",
@@ -36413,20 +36413,10 @@ window.DPU_SWIM_DATA = {
               "event_label": "200 Medley Relay",
               "is_relay": true,
               "name": "Salisbury University",
-              "place": 14,
+              "place": 15,
               "is_tie": false,
               "time_str": "1:45.04",
-              "points": 6.0
-            },
-            {
-              "event_id": "200_FREE",
-              "event_label": "200 Free",
-              "is_relay": false,
-              "name": "Rowan O'Donoghue",
-              "place": 12,
-              "is_tie": false,
-              "time_str": "1:51.30",
-              "points": 5.0
+              "points": 4.0
             },
             {
               "event_id": "800_FR_REL",
@@ -36439,6 +36429,16 @@ window.DPU_SWIM_DATA = {
               "points": 4.0
             },
             {
+              "event_id": "200_FREE",
+              "event_label": "200 Free",
+              "is_relay": false,
+              "name": "Rowan O'Donoghue",
+              "place": 14,
+              "is_tie": false,
+              "time_str": "1:51.30",
+              "points": 3.0
+            },
+            {
               "event_id": "200_IM",
               "event_label": "200 IM",
               "is_relay": false,
@@ -36447,16 +36447,6 @@ window.DPU_SWIM_DATA = {
               "is_tie": false,
               "time_str": "2:05.29",
               "points": 3.0
-            },
-            {
-              "event_id": "100_FLY",
-              "event_label": "100 Fly",
-              "is_relay": false,
-              "name": "Libby Miyashita",
-              "place": 16,
-              "is_tie": true,
-              "time_str": "55.77",
-              "points": 0.5
             }
           ],
           "rank": 14
@@ -36620,12 +36610,12 @@ window.DPU_SWIM_DATA = {
         {
           "team": "Amherst College",
           "is_depauw": false,
-          "total_points": 35.0,
+          "total_points": 41.0,
           "individual_points": 15.0,
-          "relay_points": 20.0,
-          "scoring_swims": 3,
+          "relay_points": 26.0,
+          "scoring_swims": 4,
           "a_finals": 1,
-          "b_finals": 2,
+          "b_finals": 3,
           "scorers": [
             {
               "event_id": "500_FREE",
@@ -36656,6 +36646,16 @@ window.DPU_SWIM_DATA = {
               "is_tie": false,
               "time_str": "3:51.37",
               "points": 8.0
+            },
+            {
+              "event_id": "200_MR_REL",
+              "event_label": "200 Medley Relay",
+              "is_relay": true,
+              "name": "Amherst College",
+              "place": 14,
+              "is_tie": false,
+              "time_str": "1:45.01",
+              "points": 6.0
             }
           ],
           "rank": 17
@@ -36714,39 +36714,6 @@ window.DPU_SWIM_DATA = {
           "rank": 18
         },
         {
-          "team": "DePauw University",
-          "is_depauw": true,
-          "total_points": 24.0,
-          "individual_points": 24.0,
-          "relay_points": 0.0,
-          "scoring_swims": 2,
-          "a_finals": 1,
-          "b_finals": 1,
-          "scorers": [
-            {
-              "event_id": "1650_FREE",
-              "event_label": "1650 Free",
-              "is_relay": false,
-              "name": "Edie Patterson",
-              "place": 4,
-              "is_tie": false,
-              "time_str": "17:11.54",
-              "points": 15.0
-            },
-            {
-              "event_id": "200_FREE",
-              "event_label": "200 Free",
-              "is_relay": false,
-              "name": "Edie Patterson",
-              "place": 9,
-              "is_tie": false,
-              "time_str": "1:50.69",
-              "points": 9.0
-            }
-          ],
-          "rank": 19
-        },
-        {
           "team": "Wheaton College (Illinois)",
           "is_depauw": false,
           "total_points": 23.0,
@@ -36787,60 +36754,40 @@ window.DPU_SWIM_DATA = {
               "points": 2.0
             }
           ],
-          "rank": 20
+          "rank": 19
         },
         {
-          "team": "University of California-Santa Cruz",
-          "is_depauw": false,
+          "team": "DePauw University",
+          "is_depauw": true,
           "total_points": 22.0,
-          "individual_points": 2.0,
-          "relay_points": 20.0,
-          "scoring_swims": 4,
-          "a_finals": 0,
-          "b_finals": 4,
+          "individual_points": 22.0,
+          "relay_points": 0.0,
+          "scoring_swims": 2,
+          "a_finals": 1,
+          "b_finals": 1,
           "scorers": [
             {
-              "event_id": "800_FR_REL",
-              "event_label": "800 Free Relay",
-              "is_relay": true,
-              "name": "University of California-Santa Cruz",
-              "place": 12,
-              "is_tie": false,
-              "time_str": "7:41.62",
-              "points": 10.0
-            },
-            {
-              "event_id": "400_MR_REL",
-              "event_label": "400 Medley Relay",
-              "is_relay": true,
-              "name": "University of California-Santa Cruz",
-              "place": 14,
-              "is_tie": false,
-              "time_str": "3:52.29",
-              "points": 6.0
-            },
-            {
-              "event_id": "200_MR_REL",
-              "event_label": "200 Medley Relay",
-              "is_relay": true,
-              "name": "University of California-Santa Cruz",
-              "place": 15,
-              "is_tie": false,
-              "time_str": "1:45.07",
-              "points": 4.0
-            },
-            {
-              "event_id": "400_IM",
-              "event_label": "400 IM",
+              "event_id": "1650_FREE",
+              "event_label": "1650 Free",
               "is_relay": false,
-              "name": "Miya Klatt",
-              "place": 15,
+              "name": "Edie Patterson",
+              "place": 4,
               "is_tie": false,
-              "time_str": "4:28.80",
-              "points": 2.0
+              "time_str": "17:11.54",
+              "points": 15.0
+            },
+            {
+              "event_id": "200_FREE",
+              "event_label": "200 Free",
+              "is_relay": false,
+              "name": "Edie Patterson",
+              "place": 10,
+              "is_tie": false,
+              "time_str": "1:50.69",
+              "points": 7.0
             }
           ],
-          "rank": 21
+          "rank": 20
         },
         {
           "team": "Lake Forest College",
@@ -36871,6 +36818,59 @@ window.DPU_SWIM_DATA = {
               "is_tie": false,
               "time_str": "4:27.95",
               "points": 6.0
+            }
+          ],
+          "rank": 21
+        },
+        {
+          "team": "University of California-Santa Cruz",
+          "is_depauw": false,
+          "total_points": 20.0,
+          "individual_points": 2.0,
+          "relay_points": 18.0,
+          "scoring_swims": 4,
+          "a_finals": 0,
+          "b_finals": 4,
+          "scorers": [
+            {
+              "event_id": "800_FR_REL",
+              "event_label": "800 Free Relay",
+              "is_relay": true,
+              "name": "University of California-Santa Cruz",
+              "place": 12,
+              "is_tie": false,
+              "time_str": "7:41.62",
+              "points": 10.0
+            },
+            {
+              "event_id": "400_MR_REL",
+              "event_label": "400 Medley Relay",
+              "is_relay": true,
+              "name": "University of California-Santa Cruz",
+              "place": 14,
+              "is_tie": false,
+              "time_str": "3:52.29",
+              "points": 6.0
+            },
+            {
+              "event_id": "400_IM",
+              "event_label": "400 IM",
+              "is_relay": false,
+              "name": "Miya Klatt",
+              "place": 15,
+              "is_tie": false,
+              "time_str": "4:28.80",
+              "points": 2.0
+            },
+            {
+              "event_id": "200_MR_REL",
+              "event_label": "200 Medley Relay",
+              "is_relay": true,
+              "name": "University of California-Santa Cruz",
+              "place": 16,
+              "is_tie": false,
+              "time_str": "1:45.07",
+              "points": 2.0
             }
           ],
           "rank": 22
@@ -37008,29 +37008,6 @@ window.DPU_SWIM_DATA = {
           "rank": 26
         },
         {
-          "team": "College of Saint Benedict",
-          "is_depauw": false,
-          "total_points": 9.0,
-          "individual_points": 9.0,
-          "relay_points": 0.0,
-          "scoring_swims": 1,
-          "a_finals": 0,
-          "b_finals": 1,
-          "scorers": [
-            {
-              "event_id": "100_FLY",
-              "event_label": "100 Fly",
-              "is_relay": false,
-              "name": "Haley Zelen",
-              "place": 9,
-              "is_tie": false,
-              "time_str": "55.48",
-              "points": 9.0
-            }
-          ],
-          "rank": 27
-        },
-        {
           "team": "Case Western Reserve University",
           "is_depauw": false,
           "total_points": 8.0,
@@ -37061,6 +37038,29 @@ window.DPU_SWIM_DATA = {
               "points": 4.0
             }
           ],
+          "rank": 27
+        },
+        {
+          "team": "College of Saint Benedict",
+          "is_depauw": false,
+          "total_points": 7.0,
+          "individual_points": 7.0,
+          "relay_points": 0.0,
+          "scoring_swims": 1,
+          "a_finals": 0,
+          "b_finals": 1,
+          "scorers": [
+            {
+              "event_id": "100_FLY",
+              "event_label": "100 Fly",
+              "is_relay": false,
+              "name": "Haley Zelen",
+              "place": 10,
+              "is_tie": false,
+              "time_str": "55.48",
+              "points": 7.0
+            }
+          ],
           "rank": 28
         },
         {
@@ -37084,7 +37084,7 @@ window.DPU_SWIM_DATA = {
               "points": 7.0
             }
           ],
-          "rank": 29
+          "rank": 28
         },
         {
           "team": "Saint Francis University (Pennsylvania)",
@@ -37117,7 +37117,7 @@ window.DPU_SWIM_DATA = {
               "points": 2.0
             }
           ],
-          "rank": 29
+          "rank": 28
         },
         {
           "team": "Whitworth University",
@@ -37324,29 +37324,6 @@ window.DPU_SWIM_DATA = {
           "rank": 37
         },
         {
-          "team": "Bates College",
-          "is_depauw": false,
-          "total_points": 2.0,
-          "individual_points": 0.0,
-          "relay_points": 2.0,
-          "scoring_swims": 1,
-          "a_finals": 0,
-          "b_finals": 1,
-          "scorers": [
-            {
-              "event_id": "200_MR_REL",
-              "event_label": "200 Medley Relay",
-              "is_relay": true,
-              "name": "Bates College",
-              "place": 16,
-              "is_tie": false,
-              "time_str": "1:45.20",
-              "points": 2.0
-            }
-          ],
-          "rank": 37
-        },
-        {
           "team": "Chapman University",
           "is_depauw": false,
           "total_points": 2.0,
@@ -37390,7 +37367,7 @@ window.DPU_SWIM_DATA = {
               "points": 1.5
             }
           ],
-          "rank": 41
+          "rank": 40
         },
         {
           "team": "Stevens Institute",
@@ -37413,7 +37390,7 @@ window.DPU_SWIM_DATA = {
               "points": 1.5
             }
           ],
-          "rank": 41
+          "rank": 40
         }
       ],
       "depauw_qualified_athletes": [
@@ -37432,7 +37409,7 @@ window.DPU_SWIM_DATA = {
             {
               "event_id": "200_FREE",
               "event_label": "200 Free",
-              "rank": 9,
+              "rank": 10,
               "time_sec": 110.69,
               "time_str": "1:50.69",
               "step": "Step 1",
@@ -37508,20 +37485,11 @@ window.DPU_SWIM_DATA = {
           "team_id": 274,
           "is_depauw": true,
           "step": "Step 5",
-          "step_label": "Step 5 (% to B-Cut: +0.72%)",
-          "primary_event_id": "100_FLY",
-          "primary_event_label": "100 Fly",
-          "primary_rank": 28,
+          "step_label": "Step 5 (% to B-Cut: +1.67%)",
+          "primary_event_id": "200_FLY",
+          "primary_event_label": "200 Fly",
+          "primary_rank": 29,
           "events": [
-            {
-              "event_id": "100_FLY",
-              "event_label": "100 Fly",
-              "rank": 28,
-              "time_sec": 56.19,
-              "time_str": "56.19",
-              "step": "Step 5",
-              "pct_over_b_cut": 0.72
-            },
             {
               "event_id": "200_FLY",
               "event_label": "200 Fly",
@@ -37532,13 +37500,22 @@ window.DPU_SWIM_DATA = {
               "pct_over_b_cut": 1.67
             },
             {
+              "event_id": "100_FLY",
+              "event_label": "100 Fly",
+              "rank": 31,
+              "time_sec": 56.19,
+              "time_str": "56.19",
+              "step": "Step 5",
+              "pct_over_b_cut": 0.72
+            },
+            {
               "event_id": "200_IM",
               "event_label": "200 IM",
               "rank": "NR",
               "time_sec": 133.9,
               "time_str": "2:13.90",
               "step": "3rd Event (Bonus)",
-              "entry_tag": "3rd Event (Bonus \u00b7 In via #28 100 Fly)",
+              "entry_tag": "3rd Event (Bonus \u00b7 In via #29 200 Fly)",
               "pct_over_b_cut": 6.6
             }
           ]
@@ -37552,7 +37529,7 @@ window.DPU_SWIM_DATA = {
           "event_label": "200 Free",
           "is_relay": false,
           "name": "Edie Patterson",
-          "rank": 9,
+          "rank": 10,
           "time_sec": 110.69,
           "time_str": "1:50.69",
           "selection_step": "Step 1",
@@ -37560,10 +37537,10 @@ window.DPU_SWIM_DATA = {
           "entry_tag": "2nd Event (Also #4 1650 Free)",
           "entry_tag_tone": "cyan",
           "pct_over_b_cut": -1.1,
-          "event_cutoff_rank": 37,
-          "event_cutoff_str": "1:53.17",
-          "margin_sec": -2.48,
-          "margin_str": "-2.48s",
+          "event_cutoff_rank": 38,
+          "event_cutoff_str": "1:52.91",
+          "margin_sec": -2.22,
+          "margin_str": "-2.22s",
           "estimated_members": []
         },
         {
@@ -37602,10 +37579,10 @@ window.DPU_SWIM_DATA = {
           "entry_tag": "1st Event (Primary Qualifier)",
           "entry_tag_tone": "blue",
           "pct_over_b_cut": -0.93,
-          "event_cutoff_rank": 36,
-          "event_cutoff_str": "17:54.37",
-          "margin_sec": -42.83,
-          "margin_str": "-42.83s",
+          "event_cutoff_rank": 37,
+          "event_cutoff_str": "17:54.68",
+          "margin_sec": -43.14,
+          "margin_str": "-43.14s",
           "estimated_members": []
         },
         {
@@ -37623,10 +37600,10 @@ window.DPU_SWIM_DATA = {
           "entry_tag": "1st Event (Primary Qualifier)",
           "entry_tag_tone": "blue",
           "pct_over_b_cut": 1.62,
-          "event_cutoff_rank": 36,
-          "event_cutoff_str": "17:54.37",
-          "margin_sec": -16.33,
-          "margin_str": "-16.33s",
+          "event_cutoff_rank": 37,
+          "event_cutoff_str": "17:54.68",
+          "margin_sec": -16.64,
+          "margin_str": "-16.64s",
           "estimated_members": []
         },
         {
@@ -37636,18 +37613,18 @@ window.DPU_SWIM_DATA = {
           "event_label": "100 Fly",
           "is_relay": false,
           "name": "Emily Knott",
-          "rank": 28,
+          "rank": 31,
           "time_sec": 56.19,
           "time_str": "56.19",
           "selection_step": "Step 5",
-          "selection_reason": "Step 5 (Row 28 \u00b7 +0.72% vs B-Cut)",
-          "entry_tag": "1st Event (Primary Qualifier)",
-          "entry_tag_tone": "blue",
+          "selection_reason": "Step 5 (Row 31 \u00b7 +0.72% vs B-Cut)",
+          "entry_tag": "2nd Event (Also #29 200 Fly)",
+          "entry_tag_tone": "cyan",
           "pct_over_b_cut": 0.72,
           "event_cutoff_rank": 37,
-          "event_cutoff_str": "56.64",
-          "margin_sec": -0.45,
-          "margin_str": "-0.45s",
+          "event_cutoff_str": "56.40",
+          "margin_sec": -0.21,
+          "margin_str": "-0.21s",
           "estimated_members": []
         },
         {
@@ -37662,8 +37639,8 @@ window.DPU_SWIM_DATA = {
           "time_str": "2:06.61",
           "selection_step": "Step 5",
           "selection_reason": "Step 5 (Row 29 \u00b7 +1.67% vs B-Cut)",
-          "entry_tag": "2nd Event (Also #28 100 Fly)",
-          "entry_tag_tone": "cyan",
+          "entry_tag": "1st Event (Primary Qualifier)",
+          "entry_tag_tone": "blue",
           "pct_over_b_cut": 1.67,
           "event_cutoff_rank": 37,
           "event_cutoff_str": "2:07.17",
@@ -37698,7 +37675,7 @@ window.DPU_SWIM_DATA = {
           "time_sec": 133.9,
           "time_str": "2:13.90",
           "selection_step": "3rd Event (Bonus)",
-          "entry_tag": "3rd Event (Bonus \u00b7 In via #28 100 Fly)",
+          "entry_tag": "3rd Event (Bonus \u00b7 In via #29 200 Fly)",
           "entry_tag_tone": "purple",
           "event_cutoff_rank": 37,
           "event_cutoff_str": "2:07.02"
@@ -37716,7 +37693,7 @@ window.DPU_SWIM_DATA = {
           "entry_tag": "3rd Event (Bonus \u00b7 In via #22 1650 Free)",
           "entry_tag_tone": "purple",
           "event_cutoff_rank": 37,
-          "event_cutoff_str": "4:34.75"
+          "event_cutoff_str": "4:34.71"
         }
       ],
       "depauw_bubble_entries": [
@@ -37730,10 +37707,10 @@ window.DPU_SWIM_DATA = {
           "d3_rank": null,
           "time_sec": 24.05,
           "time_str": "24.05",
-          "event_cutoff_rank": 37,
-          "event_cutoff_str": "23.72",
-          "delta_to_cutoff_sec": 0.33,
-          "delta_to_cutoff_str": "+0.33s",
+          "event_cutoff_rank": 38,
+          "event_cutoff_str": "23.73",
+          "delta_to_cutoff_sec": 0.32,
+          "delta_to_cutoff_str": "+0.32s",
           "pct_over_b_cut": 2.34,
           "relay_b_cut_note": null
         },
@@ -37781,7 +37758,7 @@ window.DPU_SWIM_DATA = {
           "d3_rank": null,
           "time_sec": 52.38,
           "time_str": "52.38",
-          "event_cutoff_rank": 37,
+          "event_cutoff_rank": 38,
           "event_cutoff_str": "51.78",
           "delta_to_cutoff_sec": 0.6,
           "delta_to_cutoff_str": "+0.60s",
@@ -37799,9 +37776,9 @@ window.DPU_SWIM_DATA = {
           "time_sec": 106.53,
           "time_str": "1:46.53",
           "event_cutoff_rank": 20,
-          "event_cutoff_str": "1:45.83",
-          "delta_to_cutoff_sec": 0.7,
-          "delta_to_cutoff_str": "+0.70s",
+          "event_cutoff_str": "1:45.77",
+          "delta_to_cutoff_sec": 0.76,
+          "delta_to_cutoff_str": "+0.76s",
           "pct_over_b_cut": 2.31,
           "relay_b_cut_note": null
         },
@@ -37884,9 +37861,9 @@ window.DPU_SWIM_DATA = {
           "time_sec": 278.16,
           "time_str": "4:38.16",
           "event_cutoff_rank": 37,
-          "event_cutoff_str": "4:34.75",
-          "delta_to_cutoff_sec": 3.41,
-          "delta_to_cutoff_str": "+3.41s",
+          "event_cutoff_str": "4:34.71",
+          "delta_to_cutoff_sec": 3.45,
+          "delta_to_cutoff_str": "+3.45s",
           "pct_over_b_cut": 3.52,
           "relay_b_cut_note": null
         },
@@ -37915,18 +37892,18 @@ window.DPU_SWIM_DATA = {
           "is_relay": false,
           "order": 1,
           "base_rows": 20,
-          "total_invited": 37,
-          "bonus_below_line_count": 7,
-          "total_psych_entries": 44,
+          "total_invited": 38,
+          "bonus_below_line_count": 5,
+          "total_psych_entries": 43,
           "step1_or_2_count": 20,
-          "step5_added_count": 17,
-          "cutoff_rank": 37,
-          "cutoff_sec": 23.72,
-          "cutoff_str": "23.72",
-          "cutoff_swimmer": "Emma Dimter",
-          "cutoff_team": "Williams College",
+          "step5_added_count": 18,
+          "cutoff_rank": 38,
+          "cutoff_sec": 23.73,
+          "cutoff_str": "23.73",
+          "cutoff_swimmer": "Amelia Amadio",
+          "cutoff_team": "Emory University",
           "cutoff_step": "Step 5",
-          "cutoff_pct_over_b": 0.94,
+          "cutoff_pct_over_b": 0.98,
           "b_cut_str": "23.50",
           "invited_prev_str": "23.45",
           "depauw_invited": [],
@@ -37935,7 +37912,7 @@ window.DPU_SWIM_DATA = {
             "name": "Gabby Koon",
             "time_str": "24.05",
             "d3_rank": null,
-            "delta_str": "+0.33s"
+            "delta_str": "+0.32s"
           },
           "invited_ladder": [
             {
@@ -38023,7 +38000,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "23.20",
               "step": "Step 1",
               "is_above_cutline": true,
-              "entry_tag": "3rd Event (Also #2 200 Free)",
+              "entry_tag": "3rd Event (Also #3 100 Free)",
               "entry_tag_tone": "cyan",
               "pct_over_b_cut": -1.28,
               "is_depauw": false,
@@ -38049,7 +38026,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "23.28",
               "step": "Step 1",
               "is_above_cutline": true,
-              "entry_tag": "3rd Event (Also #6 100 Free)",
+              "entry_tag": "2nd Event (Also #6 100 Free)",
               "entry_tag_tone": "cyan",
               "pct_over_b_cut": -0.94,
               "is_depauw": false,
@@ -38127,7 +38104,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "23.44",
               "step": "Step 1",
               "is_above_cutline": true,
-              "entry_tag": "2nd Event (Also #1 200 IM)",
+              "entry_tag": "3rd Event (Also #1 200 IM)",
               "entry_tag_tone": "cyan",
               "pct_over_b_cut": -0.26,
               "is_depauw": false,
@@ -38140,7 +38117,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "23.48",
               "step": "Step 1",
               "is_above_cutline": true,
-              "entry_tag": "2nd Event (Also #6 100 Fly)",
+              "entry_tag": "2nd Event (Also #7 100 Fly)",
               "entry_tag_tone": "cyan",
               "pct_over_b_cut": -0.09,
               "is_depauw": false,
@@ -38166,7 +38143,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "23.53",
               "step": "Step 1",
               "is_above_cutline": true,
-              "entry_tag": "3rd Event (Also #3 200 Free)",
+              "entry_tag": "3rd Event (Also #4 200 Free)",
               "entry_tag_tone": "cyan",
               "pct_over_b_cut": 0.13,
               "is_depauw": false,
@@ -38244,7 +38221,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "23.61",
               "step": "Step 5",
               "is_above_cutline": true,
-              "entry_tag": "2nd Event (Also #7 200 Free)",
+              "entry_tag": "2nd Event (Also #8 200 Free)",
               "entry_tag_tone": "cyan",
               "pct_over_b_cut": 0.47,
               "is_depauw": false,
@@ -38348,7 +38325,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "23.69",
               "step": "Step 5",
               "is_above_cutline": true,
-              "entry_tag": "2nd Event (Also #26 200 Free)",
+              "entry_tag": "2nd Event (Also #28 200 Free)",
               "entry_tag_tone": "cyan",
               "pct_over_b_cut": 0.81,
               "is_depauw": false,
@@ -38361,7 +38338,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "23.70",
               "step": "Step 5",
               "is_above_cutline": true,
-              "entry_tag": "3rd Event (Also #13 100 Fly)",
+              "entry_tag": "3rd Event (Also #14 100 Fly)",
               "entry_tag_tone": "cyan",
               "pct_over_b_cut": 0.85,
               "is_depauw": false,
@@ -38424,24 +38401,11 @@ window.DPU_SWIM_DATA = {
               "name": "Amelia Amadio",
               "team": "Emory University",
               "time_str": "23.73",
-              "step": "3rd Event (Bonus)",
-              "is_above_cutline": false,
-              "entry_tag": "3rd Event (Bonus \u00b7 In via #22 100 Free)",
-              "entry_tag_tone": "purple",
+              "step": "Step 5",
+              "is_above_cutline": true,
+              "entry_tag": "3rd Event (Also #22 100 Free)",
+              "entry_tag_tone": "cyan",
               "pct_over_b_cut": 0.98,
-              "is_depauw": false,
-              "estimated_members": []
-            },
-            {
-              "rank": 40,
-              "name": "Riley Bacinski",
-              "team": "Swarthmore College",
-              "time_str": "23.74",
-              "step": "2nd Event (Bonus)",
-              "is_above_cutline": false,
-              "entry_tag": "2nd Event (Bonus \u00b7 In via #35 100 Fly)",
-              "entry_tag_tone": "purple",
-              "pct_over_b_cut": 1.02,
               "is_depauw": false,
               "estimated_members": []
             },
@@ -38465,7 +38429,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "23.78",
               "step": "2nd Event (Bonus)",
               "is_above_cutline": false,
-              "entry_tag": "2nd Event (Bonus \u00b7 In via #29 100 Fly)",
+              "entry_tag": "2nd Event (Bonus \u00b7 In via #32 100 Fly)",
               "entry_tag_tone": "purple",
               "pct_over_b_cut": 1.19,
               "is_depauw": false,
@@ -38518,16 +38482,16 @@ window.DPU_SWIM_DATA = {
           "is_relay": false,
           "order": 2,
           "base_rows": 20,
-          "total_invited": 37,
-          "bonus_below_line_count": 9,
+          "total_invited": 38,
+          "bonus_below_line_count": 8,
           "total_psych_entries": 46,
           "step1_or_2_count": 20,
-          "step5_added_count": 17,
-          "cutoff_rank": 37,
+          "step5_added_count": 18,
+          "cutoff_rank": 38,
           "cutoff_sec": 51.78,
           "cutoff_str": "51.78",
-          "cutoff_swimmer": "Petal Sloan",
-          "cutoff_team": "Franklin College",
+          "cutoff_swimmer": "Izzy Westling",
+          "cutoff_team": "New York University",
           "cutoff_step": "Step 5",
           "cutoff_pct_over_b": 1.05,
           "b_cut_str": "51.24",
@@ -38574,8 +38538,8 @@ window.DPU_SWIM_DATA = {
               "time_str": "50.21",
               "step": "Step 1",
               "is_above_cutline": true,
-              "entry_tag": "2nd Event (Also #2 200 Free)",
-              "entry_tag_tone": "cyan",
+              "entry_tag": "1st Event (Primary Qualifier)",
+              "entry_tag_tone": "blue",
               "pct_over_b_cut": -2.01,
               "is_depauw": false,
               "estimated_members": []
@@ -38665,7 +38629,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "51.07",
               "step": "Step 1",
               "is_above_cutline": true,
-              "entry_tag": "2nd Event (Also #3 200 Free)",
+              "entry_tag": "2nd Event (Also #4 200 Free)",
               "entry_tag_tone": "cyan",
               "pct_over_b_cut": -0.33,
               "is_depauw": false,
@@ -38847,7 +38811,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "51.53",
               "step": "Step 5",
               "is_above_cutline": true,
-              "entry_tag": "3rd Event (Also #7 200 Free)",
+              "entry_tag": "3rd Event (Also #8 200 Free)",
               "entry_tag_tone": "cyan",
               "pct_over_b_cut": 0.57,
               "is_depauw": false,
@@ -38899,7 +38863,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "51.59",
               "step": "Step 5",
               "is_above_cutline": true,
-              "entry_tag": "2nd Event (Also #25 200 Free)",
+              "entry_tag": "2nd Event (Also #27 200 Free)",
               "entry_tag_tone": "cyan",
               "pct_over_b_cut": 0.68,
               "is_depauw": false,
@@ -39027,10 +38991,10 @@ window.DPU_SWIM_DATA = {
               "name": "Izzy Westling",
               "team": "New York University",
               "time_str": "51.78",
-              "step": "3rd Event (Bonus)",
-              "is_above_cutline": false,
-              "entry_tag": "3rd Event (Bonus \u00b7 In via #10 50 Free)",
-              "entry_tag_tone": "purple",
+              "step": "Step 5",
+              "is_above_cutline": true,
+              "entry_tag": "2nd Event (Also #10 50 Free)",
+              "entry_tag_tone": "cyan",
               "pct_over_b_cut": 1.05,
               "is_depauw": false,
               "estimated_members": []
@@ -39055,7 +39019,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "52.00",
               "step": "2nd Event (Bonus)",
               "is_above_cutline": false,
-              "entry_tag": "2nd Event (Bonus \u00b7 In via #13 200 Free)",
+              "entry_tag": "2nd Event (Bonus \u00b7 In via #15 200 Free)",
               "entry_tag_tone": "purple",
               "pct_over_b_cut": 1.48,
               "is_depauw": false,
@@ -39107,7 +39071,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "52.07",
               "step": "3rd Event (Bonus)",
               "is_above_cutline": false,
-              "entry_tag": "3rd Event (Bonus \u00b7 In via #26 200 Free)",
+              "entry_tag": "3rd Event (Bonus \u00b7 In via #28 200 Free)",
               "entry_tag_tone": "purple",
               "pct_over_b_cut": 1.62,
               "is_depauw": false,
@@ -39120,7 +39084,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "52.08",
               "step": "3rd Event (Bonus)",
               "is_above_cutline": false,
-              "entry_tag": "3rd Event (Bonus \u00b7 In via #36 100 Back)",
+              "entry_tag": "3rd Event (Bonus \u00b7 In via #37 100 Back)",
               "entry_tag_tone": "purple",
               "pct_over_b_cut": 1.64,
               "is_depauw": false,
@@ -39147,24 +39111,24 @@ window.DPU_SWIM_DATA = {
           "is_relay": false,
           "order": 3,
           "base_rows": 20,
-          "total_invited": 37,
+          "total_invited": 38,
           "bonus_below_line_count": 5,
-          "total_psych_entries": 42,
+          "total_psych_entries": 43,
           "step1_or_2_count": 20,
-          "step5_added_count": 17,
-          "cutoff_rank": 37,
-          "cutoff_sec": 113.17,
-          "cutoff_str": "1:53.17",
-          "cutoff_swimmer": "Alicia Maehara",
-          "cutoff_team": "Johns Hopkins University",
+          "step5_added_count": 18,
+          "cutoff_rank": 38,
+          "cutoff_sec": 112.91,
+          "cutoff_str": "1:52.91",
+          "cutoff_swimmer": "Ava Craig",
+          "cutoff_team": "Swarthmore College",
           "cutoff_step": "Step 5",
-          "cutoff_pct_over_b": 1.12,
+          "cutoff_pct_over_b": 0.88,
           "b_cut_str": "1:51.92",
           "invited_prev_str": "1:51.81",
           "depauw_invited": [
             {
               "name": "Edie Patterson",
-              "rank": 9,
+              "rank": 10,
               "time_str": "1:50.69",
               "step": "Step 1",
               "entry_tag": "2nd Event (Also #4 1650 Free)",
@@ -39176,7 +39140,7 @@ window.DPU_SWIM_DATA = {
             "name": "Hannah McNally",
             "time_str": "1:58.14",
             "d3_rank": null,
-            "delta_str": "+4.97s"
+            "delta_str": "+5.23s"
           },
           "invited_ladder": [
             {
@@ -39194,19 +39158,32 @@ window.DPU_SWIM_DATA = {
             },
             {
               "rank": 2,
-              "name": "Rebecca Fury",
-              "team": "Emory University",
-              "time_str": "1:50.06",
+              "name": "Sophie Phelps",
+              "team": "Williams College",
+              "time_str": "1:50.02",
               "step": "Step 1",
               "is_above_cutline": true,
-              "entry_tag": "1st Event (Primary Qualifier)",
-              "entry_tag_tone": "blue",
-              "pct_over_b_cut": -1.66,
+              "entry_tag": "2nd Event (Also #1 200 IM)",
+              "entry_tag_tone": "cyan",
+              "pct_over_b_cut": -1.7,
               "is_depauw": false,
               "estimated_members": []
             },
             {
               "rank": 3,
+              "name": "Rebecca Fury",
+              "team": "Emory University",
+              "time_str": "1:50.06",
+              "step": "Step 1",
+              "is_above_cutline": true,
+              "entry_tag": "2nd Event (Also #3 100 Free)",
+              "entry_tag_tone": "cyan",
+              "pct_over_b_cut": -1.66,
+              "is_depauw": false,
+              "estimated_members": []
+            },
+            {
+              "rank": 4,
               "name": "Natalie Boorjian",
               "team": "Emory University",
               "time_str": "1:50.18",
@@ -39219,7 +39196,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 4,
+              "rank": 5,
               "name": "Nora Lee Brown",
               "team": "Kenyon College",
               "time_str": "1:50.21",
@@ -39232,7 +39209,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 5,
+              "rank": 6,
               "name": "Liza Pozhenko",
               "team": "Johns Hopkins University",
               "time_str": "1:50.38",
@@ -39245,7 +39222,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 6,
+              "rank": 7,
               "name": "Emma Lunn",
               "team": "Emory University",
               "time_str": "1:50.50",
@@ -39258,7 +39235,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 7,
+              "rank": 8,
               "name": "Ellie Burkhardt",
               "team": "Pomona-Pitzer Colleges",
               "time_str": "1:50.59",
@@ -39271,7 +39248,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 8,
+              "rank": 9,
               "name": "Mary Feliz",
               "team": "Massachusetts Institute of Technology",
               "time_str": "1:50.64",
@@ -39284,7 +39261,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 9,
+              "rank": 10,
               "name": "Edie Patterson",
               "team": "DePauw University",
               "time_str": "1:50.69",
@@ -39297,7 +39274,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 10,
+              "rank": 11,
               "name": "Katie Swan",
               "team": "Emory University",
               "time_str": "1:50.72",
@@ -39310,7 +39287,20 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 11,
+              "rank": 12,
+              "name": "Esme Van Orden",
+              "team": "Williams College",
+              "time_str": "1:50.76",
+              "step": "Step 1",
+              "is_above_cutline": true,
+              "entry_tag": "3rd Event (Also #3 200 IM)",
+              "entry_tag_tone": "cyan",
+              "pct_over_b_cut": -1.04,
+              "is_depauw": false,
+              "estimated_members": []
+            },
+            {
+              "rank": 13,
               "name": "Lorelai Bremer",
               "team": "Swarthmore College",
               "time_str": "1:50.96",
@@ -39323,7 +39313,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 12,
+              "rank": 14,
               "name": "Rowan O'Donoghue",
               "team": "Salisbury University",
               "time_str": "1:51.30",
@@ -39336,7 +39326,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 13,
+              "rank": 15,
               "name": "Llew Ladomirak",
               "team": "New York University",
               "time_str": "1:51.33",
@@ -39349,7 +39339,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 14,
+              "rank": 16,
               "name": "Elodie Mitchell",
               "team": "Emory University",
               "time_str": "1:51.48",
@@ -39362,7 +39352,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 15,
+              "rank": 17,
               "name": "Genine Collins",
               "team": "Swarthmore College",
               "time_str": "1:51.55",
@@ -39375,20 +39365,20 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 16,
+              "rank": 18,
               "name": "Sydney Smith",
               "team": "Massachusetts Institute of Technology",
               "time_str": "1:51.85",
               "step": "Step 1",
               "is_above_cutline": true,
-              "entry_tag": "3rd Event (Also #5 100 Fly)",
+              "entry_tag": "3rd Event (Also #6 100 Fly)",
               "entry_tag_tone": "cyan",
               "pct_over_b_cut": -0.06,
               "is_depauw": false,
               "estimated_members": []
             },
             {
-              "rank": 17,
+              "rank": 19,
               "name": "Sarah Cohen",
               "team": "Washington University (Missouri)",
               "time_str": "1:51.98",
@@ -39401,24 +39391,24 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 18,
+              "rank": 20,
               "name": "Gene Sunthornrangsri",
               "team": "Carnegie Mellon University",
               "time_str": "1:51.99",
               "step": "Step 1",
               "is_above_cutline": true,
-              "entry_tag": "3rd Event (Also #13 400 IM)",
-              "entry_tag_tone": "cyan",
+              "entry_tag": "1st Event (Primary Qualifier)",
+              "entry_tag_tone": "blue",
               "pct_over_b_cut": 0.06,
               "is_depauw": false,
               "estimated_members": []
             },
             {
-              "rank": 19,
+              "rank": 21,
               "name": "Reilly O'Hara",
               "team": "Denison University",
               "time_str": "1:52.03",
-              "step": "Step 1",
+              "step": "Step 5",
               "is_above_cutline": true,
               "entry_tag": "1st Event (Primary Qualifier)",
               "entry_tag_tone": "blue",
@@ -39427,11 +39417,11 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 20,
+              "rank": 22,
               "name": "Alexandra Milisavljevic",
               "team": "University of Chicago",
               "time_str": "1:52.08",
-              "step": "Step 1",
+              "step": "Step 5",
               "is_above_cutline": true,
               "entry_tag": "1st Event (Primary Qualifier)",
               "entry_tag_tone": "blue",
@@ -39440,7 +39430,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 21,
+              "rank": 23,
               "name": "Meredith Teague",
               "team": "Emory University",
               "time_str": "1:52.18",
@@ -39453,7 +39443,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 22,
+              "rank": 24,
               "name": "Lian Jeong Engle",
               "team": "New York University",
               "time_str": "1:52.23",
@@ -39466,7 +39456,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 23,
+              "rank": 25,
               "name": "Layla Umstead",
               "team": "Hope College",
               "time_str": "1:52.25",
@@ -39479,7 +39469,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 24,
+              "rank": 26,
               "name": "Aika Swanson",
               "team": "Claremont McKenna-Harvey Mudd-Scripps Colleges",
               "time_str": "1:52.30",
@@ -39492,7 +39482,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 25,
+              "rank": 27,
               "name": "Iris Qi",
               "team": "Washington University (Missouri)",
               "time_str": "1:52.34",
@@ -39505,7 +39495,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 26,
+              "rank": 28,
               "name": "Katy Hawk",
               "team": "University of California-Santa Cruz",
               "time_str": "1:52.44",
@@ -39518,7 +39508,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 27,
+              "rank": 29,
               "name": "Maya Garcia-Hale",
               "team": "University of California-Santa Cruz",
               "time_str": "1:52.50",
@@ -39531,20 +39521,33 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 28,
+              "rank": 30,
               "name": "Emma Merkel",
               "team": "Calvin University",
               "time_str": "1:52.53",
               "step": "Step 5",
               "is_above_cutline": true,
-              "entry_tag": "1st Event (Primary Qualifier)",
-              "entry_tag_tone": "blue",
+              "entry_tag": "2nd Event (Also #28 100 Back)",
+              "entry_tag_tone": "cyan",
               "pct_over_b_cut": 0.55,
               "is_depauw": false,
               "estimated_members": []
             },
             {
-              "rank": 29,
+              "rank": 31,
+              "name": "Anna Doherty",
+              "team": "Williams College",
+              "time_str": "1:52.58",
+              "step": "Step 5",
+              "is_above_cutline": true,
+              "entry_tag": "2nd Event (Also #2 200 IM)",
+              "entry_tag_tone": "cyan",
+              "pct_over_b_cut": 0.59,
+              "is_depauw": false,
+              "estimated_members": []
+            },
+            {
+              "rank": 32,
               "name": "Emme D'Errico",
               "team": "Hope College",
               "time_str": "1:52.62",
@@ -39557,20 +39560,20 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 30,
+              "rank": 33,
               "name": "Jessie Crane",
               "team": "Massachusetts Institute of Technology",
               "time_str": "1:52.63",
               "step": "Step 5",
               "is_above_cutline": true,
-              "entry_tag": "1st Event (Primary Qualifier)",
-              "entry_tag_tone": "blue",
+              "entry_tag": "2nd Event (Also #32 500 Free)",
+              "entry_tag_tone": "cyan",
               "pct_over_b_cut": 0.63,
               "is_depauw": false,
               "estimated_members": []
             },
             {
-              "rank": 31,
+              "rank": 34,
               "name": "Nina Schuerer",
               "team": "Kenyon College",
               "time_str": "1:52.73",
@@ -39583,7 +39586,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 32,
+              "rank": 35,
               "name": "Maren Rusk",
               "team": "Pomona-Pitzer Colleges",
               "time_str": "1:52.74",
@@ -39596,7 +39599,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 33,
+              "rank": 36,
               "name": "Wesley Wales",
               "team": "Washington University (Missouri)",
               "time_str": "1:52.77",
@@ -39609,7 +39612,20 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 34,
+              "rank": 37,
+              "name": "Ava Insteness",
+              "team": "Amherst College",
+              "time_str": "1:52.87",
+              "step": "Step 5",
+              "is_above_cutline": true,
+              "entry_tag": "2nd Event (Also #4 500 Free)",
+              "entry_tag_tone": "cyan",
+              "pct_over_b_cut": 0.85,
+              "is_depauw": false,
+              "estimated_members": []
+            },
+            {
+              "rank": 38,
               "name": "Ava Craig",
               "team": "Swarthmore College",
               "time_str": "1:52.91",
@@ -39622,59 +39638,46 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 35,
+              "rank": 39,
               "name": "Grace Kovach",
               "team": "Franklin & Marshall College",
               "time_str": "1:52.94",
-              "step": "Step 5",
-              "is_above_cutline": true,
-              "entry_tag": "2nd Event (Also #25 100 Free)",
-              "entry_tag_tone": "cyan",
+              "step": "2nd Event (Bonus)",
+              "is_above_cutline": false,
+              "entry_tag": "2nd Event (Bonus \u00b7 In via #25 100 Free)",
+              "entry_tag_tone": "purple",
               "pct_over_b_cut": 0.91,
               "is_depauw": false,
               "estimated_members": []
             },
             {
-              "rank": 36,
+              "rank": 40,
               "name": "Izzy Westling",
               "team": "New York University",
               "time_str": "1:53.10",
-              "step": "Step 5",
-              "is_above_cutline": true,
-              "entry_tag": "2nd Event (Also #10 50 Free)",
-              "entry_tag_tone": "cyan",
+              "step": "3rd Event (Bonus)",
+              "is_above_cutline": false,
+              "entry_tag": "3rd Event (Bonus \u00b7 In via #10 50 Free)",
+              "entry_tag_tone": "purple",
               "pct_over_b_cut": 1.05,
               "is_depauw": false,
               "estimated_members": []
             },
             {
-              "rank": 37,
-              "name": "Alicia Maehara",
-              "team": "Johns Hopkins University",
-              "time_str": "1:53.17",
-              "step": "Step 5",
-              "is_above_cutline": true,
-              "entry_tag": "1st Event (Primary Qualifier)",
-              "entry_tag_tone": "blue",
-              "pct_over_b_cut": 1.12,
-              "is_depauw": false,
-              "estimated_members": []
-            },
-            {
-              "rank": 38,
+              "rank": 42,
               "name": "Sophia Xu",
               "team": "University of Chicago",
               "time_str": "1:53.27",
               "step": "2nd Event (Bonus)",
               "is_above_cutline": false,
-              "entry_tag": "2nd Event (Bonus \u00b7 In via #26 100 Fly)",
+              "entry_tag": "2nd Event (Bonus \u00b7 In via #29 100 Fly)",
               "entry_tag_tone": "purple",
               "pct_over_b_cut": 1.21,
               "is_depauw": false,
               "estimated_members": []
             },
             {
-              "rank": 40,
+              "rank": 44,
               "name": "Jena Lawlor",
               "team": "Denison University",
               "time_str": "1:53.40",
@@ -39687,7 +39690,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 42,
+              "rank": 46,
               "name": "Lola Early",
               "team": "Emory University",
               "time_str": "1:53.50",
@@ -39696,32 +39699,6 @@ window.DPU_SWIM_DATA = {
               "entry_tag": "3rd Event (Bonus \u00b7 In via #8 50 Free)",
               "entry_tag_tone": "purple",
               "pct_over_b_cut": 1.41,
-              "is_depauw": false,
-              "estimated_members": []
-            },
-            {
-              "rank": 47,
-              "name": "Olivia Morse",
-              "team": "Denison University",
-              "time_str": "1:53.96",
-              "step": "2nd Event (Bonus)",
-              "is_above_cutline": false,
-              "entry_tag": "2nd Event (Bonus \u00b7 In via #17 100 Free)",
-              "entry_tag_tone": "purple",
-              "pct_over_b_cut": 1.82,
-              "is_depauw": false,
-              "estimated_members": []
-            },
-            {
-              "rank": 48,
-              "name": "Kaya Alvegaard-Struble",
-              "team": "Trinity University (Texas)",
-              "time_str": "1:53.98",
-              "step": "2nd Event (Bonus)",
-              "is_above_cutline": false,
-              "entry_tag": "2nd Event (Bonus \u00b7 In via #31 200 Back)",
-              "entry_tag_tone": "purple",
-              "pct_over_b_cut": 1.84,
               "is_depauw": false,
               "estimated_members": []
             }
@@ -39909,7 +39886,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "5:00.01",
               "step": "Step 1",
               "is_above_cutline": true,
-              "entry_tag": "2nd Event (Also #10 200 Free)",
+              "entry_tag": "2nd Event (Also #11 200 Free)",
               "entry_tag_tone": "cyan",
               "pct_over_b_cut": 0.03,
               "is_depauw": false,
@@ -40000,8 +39977,8 @@ window.DPU_SWIM_DATA = {
               "time_str": "5:01.45",
               "step": "Step 1",
               "is_above_cutline": true,
-              "entry_tag": "1st Event (Primary Qualifier)",
-              "entry_tag_tone": "blue",
+              "entry_tag": "3rd Event (Also #13 400 IM)",
+              "entry_tag_tone": "cyan",
               "pct_over_b_cut": 0.51,
               "is_depauw": false,
               "estimated_members": []
@@ -40104,7 +40081,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "5:02.75",
               "step": "Step 5",
               "is_above_cutline": true,
-              "entry_tag": "2nd Event (Also #19 200 Free)",
+              "entry_tag": "2nd Event (Also #21 200 Free)",
               "entry_tag_tone": "cyan",
               "pct_over_b_cut": 0.95,
               "is_depauw": false,
@@ -40182,8 +40159,8 @@ window.DPU_SWIM_DATA = {
               "time_str": "5:04.67",
               "step": "Step 5",
               "is_above_cutline": true,
-              "entry_tag": "2nd Event (Also #30 200 Free)",
-              "entry_tag_tone": "cyan",
+              "entry_tag": "1st Event (Primary Qualifier)",
+              "entry_tag_tone": "blue",
               "pct_over_b_cut": 1.59,
               "is_depauw": false,
               "estimated_members": []
@@ -40247,7 +40224,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "5:05.76",
               "step": "Step 5",
               "is_above_cutline": true,
-              "entry_tag": "2nd Event (Also #27 200 Free)",
+              "entry_tag": "2nd Event (Also #29 200 Free)",
               "entry_tag_tone": "cyan",
               "pct_over_b_cut": 1.95,
               "is_depauw": false,
@@ -40260,7 +40237,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "5:05.91",
               "step": "2nd Event (Bonus)",
               "is_above_cutline": false,
-              "entry_tag": "2nd Event (Bonus \u00b7 In via #32 200 Free)",
+              "entry_tag": "2nd Event (Bonus \u00b7 In via #35 200 Free)",
               "entry_tag_tone": "purple",
               "pct_over_b_cut": 2.0,
               "is_depauw": false,
@@ -40378,18 +40355,18 @@ window.DPU_SWIM_DATA = {
           "is_relay": false,
           "order": 6,
           "base_rows": 20,
-          "total_invited": 36,
+          "total_invited": 37,
           "bonus_below_line_count": 0,
-          "total_psych_entries": 36,
+          "total_psych_entries": 37,
           "step1_or_2_count": 20,
-          "step5_added_count": 16,
-          "cutoff_rank": 36,
-          "cutoff_sec": 1074.37,
-          "cutoff_str": "17:54.37",
-          "cutoff_swimmer": "Sarah Mandy",
-          "cutoff_team": "College of New Jersey, The",
+          "step5_added_count": 17,
+          "cutoff_rank": 37,
+          "cutoff_sec": 1074.68,
+          "cutoff_str": "17:54.68",
+          "cutoff_swimmer": "Elle Floyd",
+          "cutoff_team": "Salisbury University",
           "cutoff_step": "Step 5",
-          "cutoff_pct_over_b": 3.19,
+          "cutoff_pct_over_b": 3.22,
           "b_cut_str": "17:21.20",
           "invited_prev_str": "17:21.11",
           "depauw_invited": [
@@ -40415,7 +40392,7 @@ window.DPU_SWIM_DATA = {
             "name": "Jordan Laba",
             "time_str": "18:25.87",
             "d3_rank": null,
-            "delta_str": "+31.50s"
+            "delta_str": "+31.19s"
           },
           "invited_ladder": [
             {
@@ -40841,7 +40818,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "17:52.07",
               "step": "Step 5",
               "is_above_cutline": true,
-              "entry_tag": "3rd Event (Also #19 200 Free)",
+              "entry_tag": "3rd Event (Also #21 200 Free)",
               "entry_tag_tone": "cyan",
               "pct_over_b_cut": 2.96,
               "is_depauw": false,
@@ -40885,6 +40862,19 @@ window.DPU_SWIM_DATA = {
               "pct_over_b_cut": 3.19,
               "is_depauw": false,
               "estimated_members": []
+            },
+            {
+              "rank": 37,
+              "name": "Elle Floyd",
+              "team": "Salisbury University",
+              "time_str": "17:54.68",
+              "step": "Step 5",
+              "is_above_cutline": true,
+              "entry_tag": "1st Event (Primary Qualifier)",
+              "entry_tag_tone": "blue",
+              "pct_over_b_cut": 3.22,
+              "is_depauw": false,
+              "estimated_members": []
             }
           ]
         },
@@ -40895,15 +40885,15 @@ window.DPU_SWIM_DATA = {
           "order": 7,
           "base_rows": 20,
           "total_invited": 37,
-          "bonus_below_line_count": 6,
-          "total_psych_entries": 43,
+          "bonus_below_line_count": 5,
+          "total_psych_entries": 42,
           "step1_or_2_count": 20,
           "step5_added_count": 17,
           "cutoff_rank": 37,
           "cutoff_sec": 57.23,
           "cutoff_str": "57.23",
-          "cutoff_swimmer": "Jaya Veerapaneni",
-          "cutoff_team": "Johns Hopkins University",
+          "cutoff_swimmer": "Sarah Chen",
+          "cutoff_team": "Carnegie Mellon University",
           "cutoff_step": "Step 5",
           "cutoff_pct_over_b": 1.33,
           "b_cut_str": "56.48",
@@ -40997,27 +40987,27 @@ window.DPU_SWIM_DATA = {
             },
             {
               "rank": 7,
-              "name": "Sydney Smith",
-              "team": "Massachusetts Institute of Technology",
-              "time_str": "55.54",
+              "name": "Alden White",
+              "team": "Williams College",
+              "time_str": "55.47",
               "step": "Step 1",
               "is_above_cutline": true,
-              "entry_tag": "2nd Event (Also #5 100 Fly)",
-              "entry_tag_tone": "cyan",
-              "pct_over_b_cut": -1.66,
+              "entry_tag": "1st Event (Primary Qualifier)",
+              "entry_tag_tone": "blue",
+              "pct_over_b_cut": -1.79,
               "is_depauw": false,
               "estimated_members": []
             },
             {
               "rank": 8,
-              "name": "Alden White",
-              "team": "Williams College",
-              "time_str": "55.64",
+              "name": "Sydney Smith",
+              "team": "Massachusetts Institute of Technology",
+              "time_str": "55.54",
               "step": "Step 1",
               "is_above_cutline": true,
-              "entry_tag": "1st Event (Primary Qualifier)",
-              "entry_tag_tone": "blue",
-              "pct_over_b_cut": -1.49,
+              "entry_tag": "2nd Event (Also #6 100 Fly)",
+              "entry_tag_tone": "cyan",
+              "pct_over_b_cut": -1.66,
               "is_depauw": false,
               "estimated_members": []
             },
@@ -41275,8 +41265,8 @@ window.DPU_SWIM_DATA = {
               "time_str": "56.96",
               "step": "Step 5",
               "is_above_cutline": true,
-              "entry_tag": "2nd Event (Also #28 200 Free)",
-              "entry_tag_tone": "cyan",
+              "entry_tag": "1st Event (Primary Qualifier)",
+              "entry_tag_tone": "blue",
               "pct_over_b_cut": 0.85,
               "is_depauw": false,
               "estimated_members": []
@@ -41322,6 +41312,19 @@ window.DPU_SWIM_DATA = {
             },
             {
               "rank": 32,
+              "name": "Sophie Phelps",
+              "team": "Williams College",
+              "time_str": "57.03",
+              "step": "Step 5",
+              "is_above_cutline": true,
+              "entry_tag": "1st Event (Primary Qualifier)",
+              "entry_tag_tone": "blue",
+              "pct_over_b_cut": 0.97,
+              "is_depauw": false,
+              "estimated_members": []
+            },
+            {
+              "rank": 33,
               "name": "Lanie McKenzie",
               "team": "Gettysburg College",
               "time_str": "57.08",
@@ -41334,7 +41337,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 33,
+              "rank": 34,
               "name": "Ava Easley",
               "team": "Trinity University (Texas)",
               "time_str": "57.17",
@@ -41347,7 +41350,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 34,
+              "rank": 35,
               "name": "Chantee Nguyen",
               "team": "Pomona-Pitzer Colleges",
               "time_str": "57.23",
@@ -41360,7 +41363,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 35,
+              "rank": 36,
               "name": "Arina Lazareva",
               "team": "Denison University",
               "time_str": "57.23",
@@ -41373,7 +41376,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 36,
+              "rank": 37,
               "name": "Sarah Chen",
               "team": "Carnegie Mellon University",
               "time_str": "57.23",
@@ -41386,20 +41389,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 37,
-              "name": "Jaya Veerapaneni",
-              "team": "Johns Hopkins University",
-              "time_str": "57.23",
-              "step": "Step 5",
-              "is_above_cutline": true,
-              "entry_tag": "1st Event (Primary Qualifier)",
-              "entry_tag_tone": "blue",
-              "pct_over_b_cut": 1.33,
-              "is_depauw": false,
-              "estimated_members": []
-            },
-            {
-              "rank": 43,
+              "rank": 44,
               "name": "Lauren Opitz",
               "team": "Emory University",
               "time_str": "57.46",
@@ -41412,7 +41402,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 44,
+              "rank": 45,
               "name": "Tara Wiarda",
               "team": "Catholic University",
               "time_str": "57.60",
@@ -41425,20 +41415,20 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 45,
+              "rank": 46,
               "name": "NouNou Chang",
               "team": "University of Chicago",
               "time_str": "57.62",
               "step": "2nd Event (Bonus)",
               "is_above_cutline": false,
-              "entry_tag": "2nd Event (Bonus \u00b7 In via #11 100 Fly)",
+              "entry_tag": "2nd Event (Bonus \u00b7 In via #12 100 Fly)",
               "entry_tag_tone": "purple",
               "pct_over_b_cut": 2.02,
               "is_depauw": false,
               "estimated_members": []
             },
             {
-              "rank": 46,
+              "rank": 47,
               "name": "Olivia Badaracco",
               "team": "California Lutheran University",
               "time_str": "57.62",
@@ -41451,7 +41441,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 48,
+              "rank": 49,
               "name": "Eloise Emig",
               "team": "New York University",
               "time_str": "57.67",
@@ -41460,19 +41450,6 @@ window.DPU_SWIM_DATA = {
               "entry_tag": "3rd Event (Bonus \u00b7 In via #4 200 Back)",
               "entry_tag_tone": "purple",
               "pct_over_b_cut": 2.11,
-              "is_depauw": false,
-              "estimated_members": []
-            },
-            {
-              "rank": 50,
-              "name": "Sarah Pierson",
-              "team": "New York University",
-              "time_str": "57.71",
-              "step": "2nd Event (Bonus)",
-              "is_above_cutline": false,
-              "entry_tag": "2nd Event (Bonus \u00b7 In via #12 200 Back)",
-              "entry_tag_tone": "purple",
-              "pct_over_b_cut": 2.18,
               "is_depauw": false,
               "estimated_members": []
             }
@@ -41485,8 +41462,8 @@ window.DPU_SWIM_DATA = {
           "order": 8,
           "base_rows": 20,
           "total_invited": 37,
-          "bonus_below_line_count": 3,
-          "total_psych_entries": 40,
+          "bonus_below_line_count": 4,
+          "total_psych_entries": 41,
           "step1_or_2_count": 20,
           "step5_added_count": 17,
           "cutoff_rank": 37,
@@ -41813,7 +41790,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "2:04.00",
               "step": "Step 5",
               "is_above_cutline": true,
-              "entry_tag": "2nd Event (Also #8 100 Back)",
+              "entry_tag": "2nd Event (Also #7 100 Back)",
               "entry_tag_tone": "cyan",
               "pct_over_b_cut": 0.67,
               "is_depauw": false,
@@ -41943,7 +41920,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "2:04.70",
               "step": "Step 5",
               "is_above_cutline": true,
-              "entry_tag": "3rd Event (Also #28 200 Free)",
+              "entry_tag": "3rd Event (Also #28 100 Back)",
               "entry_tag_tone": "cyan",
               "pct_over_b_cut": 1.24,
               "is_depauw": false,
@@ -41982,7 +41959,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "2:04.88",
               "step": "Step 5",
               "is_above_cutline": true,
-              "entry_tag": "2nd Event (Also #36 100 Back)",
+              "entry_tag": "2nd Event (Also #37 100 Back)",
               "entry_tag_tone": "cyan",
               "pct_over_b_cut": 1.39,
               "is_depauw": false,
@@ -42015,6 +41992,19 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
+              "rank": 48,
+              "name": "Hope Taylor",
+              "team": "Amherst College",
+              "time_str": "2:05.73",
+              "step": "2nd Event (Bonus)",
+              "is_above_cutline": false,
+              "entry_tag": "2nd Event (Bonus \u00b7 In via #32 400 IM)",
+              "entry_tag_tone": "purple",
+              "pct_over_b_cut": 2.08,
+              "is_depauw": false,
+              "estimated_members": []
+            },
+            {
               "rank": 50,
               "name": "Kate Chambon",
               "team": "Colorado College",
@@ -42036,17 +42026,17 @@ window.DPU_SWIM_DATA = {
           "order": 9,
           "base_rows": 20,
           "total_invited": 37,
-          "bonus_below_line_count": 5,
-          "total_psych_entries": 42,
+          "bonus_below_line_count": 6,
+          "total_psych_entries": 43,
           "step1_or_2_count": 20,
           "step5_added_count": 17,
           "cutoff_rank": 37,
-          "cutoff_sec": 65.21,
-          "cutoff_str": "1:05.21",
-          "cutoff_swimmer": "Ellis McGraw",
-          "cutoff_team": "Emory University",
+          "cutoff_sec": 65.19,
+          "cutoff_str": "1:05.19",
+          "cutoff_swimmer": "Tara Hendrickson",
+          "cutoff_team": "Whittier College",
           "cutoff_step": "Step 5",
-          "cutoff_pct_over_b": 1.7,
+          "cutoff_pct_over_b": 1.67,
           "b_cut_str": "1:04.12",
           "invited_prev_str": "1:04.12",
           "depauw_invited": [],
@@ -42055,7 +42045,7 @@ window.DPU_SWIM_DATA = {
             "name": "McKenzie Ortolano",
             "time_str": "1:07.28",
             "d3_rank": null,
-            "delta_str": "+2.07s"
+            "delta_str": "+2.09s"
           },
           "invited_ladder": [
             {
@@ -42502,6 +42492,19 @@ window.DPU_SWIM_DATA = {
             },
             {
               "rank": 35,
+              "name": "Charlotte Murphree",
+              "team": "Trinity College (Connecticut)",
+              "time_str": "1:05.08",
+              "step": "Step 5",
+              "is_above_cutline": true,
+              "entry_tag": "1st Event (Primary Qualifier)",
+              "entry_tag_tone": "blue",
+              "pct_over_b_cut": 1.5,
+              "is_depauw": false,
+              "estimated_members": []
+            },
+            {
+              "rank": 36,
               "name": "Sydnee Wilson",
               "team": "Azusa Pacific University",
               "time_str": "1:05.17",
@@ -42514,7 +42517,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 36,
+              "rank": 37,
               "name": "Tara Hendrickson",
               "team": "Whittier College",
               "time_str": "1:05.19",
@@ -42527,20 +42530,20 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 37,
+              "rank": 38,
               "name": "Ellis McGraw",
               "team": "Emory University",
               "time_str": "1:05.21",
-              "step": "Step 5",
-              "is_above_cutline": true,
-              "entry_tag": "2nd Event (Also #3 200 Breast)",
-              "entry_tag_tone": "cyan",
+              "step": "2nd Event (Bonus)",
+              "is_above_cutline": false,
+              "entry_tag": "2nd Event (Bonus \u00b7 In via #3 200 Breast)",
+              "entry_tag_tone": "purple",
               "pct_over_b_cut": 1.7,
               "is_depauw": false,
               "estimated_members": []
             },
             {
-              "rank": 39,
+              "rank": 40,
               "name": "Francesca Coppo",
               "team": "Pomona-Pitzer Colleges",
               "time_str": "1:05.24",
@@ -42553,7 +42556,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 41,
+              "rank": 42,
               "name": "Maya Chan",
               "team": "University of California-Santa Cruz",
               "time_str": "1:05.46",
@@ -42566,7 +42569,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 42,
+              "rank": 43,
               "name": "Sophia Joos",
               "team": "Emory University",
               "time_str": "1:05.47",
@@ -42579,7 +42582,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 45,
+              "rank": 46,
               "name": "Reilly Dolan",
               "team": "Gettysburg College",
               "time_str": "1:05.61",
@@ -42592,7 +42595,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 47,
+              "rank": 48,
               "name": "Rhylee Cornell",
               "team": "Rowan University",
               "time_str": "1:05.65",
@@ -43058,7 +43061,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "2:22.55",
               "step": "Step 5",
               "is_above_cutline": true,
-              "entry_tag": "2nd Event (Also #7 100 Fly)",
+              "entry_tag": "2nd Event (Also #8 100 Fly)",
               "entry_tag_tone": "cyan",
               "pct_over_b_cut": 1.76,
               "is_depauw": false,
@@ -43147,9 +43150,9 @@ window.DPU_SWIM_DATA = {
               "name": "Anna Doherty",
               "team": "Williams College",
               "time_str": "2:23.44",
-              "step": "2nd Event (Bonus)",
+              "step": "3rd Event (Bonus)",
               "is_above_cutline": false,
-              "entry_tag": "2nd Event (Bonus \u00b7 In via #2 200 IM)",
+              "entry_tag": "3rd Event (Bonus \u00b7 In via #2 200 IM)",
               "entry_tag_tone": "purple",
               "pct_over_b_cut": 2.39,
               "is_depauw": false,
@@ -43182,21 +43185,21 @@ window.DPU_SWIM_DATA = {
           "step1_or_2_count": 20,
           "step5_added_count": 17,
           "cutoff_rank": 37,
-          "cutoff_sec": 56.64,
-          "cutoff_str": "56.64",
-          "cutoff_swimmer": "Olivia Chow",
-          "cutoff_team": "Kean University",
+          "cutoff_sec": 56.4,
+          "cutoff_str": "56.40",
+          "cutoff_swimmer": "Paige Arnold",
+          "cutoff_team": "Amherst College",
           "cutoff_step": "Step 5",
-          "cutoff_pct_over_b": 1.52,
+          "cutoff_pct_over_b": 1.09,
           "b_cut_str": "55.79",
           "invited_prev_str": "55.83",
           "depauw_invited": [
             {
               "name": "Emily Knott",
-              "rank": 28,
+              "rank": 31,
               "time_str": "56.19",
               "step": "Step 5",
-              "entry_tag": "1st Event (Primary Qualifier)",
+              "entry_tag": "2nd Event (Also #29 200 Fly)",
               "estimated_members": []
             }
           ],
@@ -43205,7 +43208,7 @@ window.DPU_SWIM_DATA = {
             "name": "Jacki Ambrose",
             "time_str": "1:00.27",
             "d3_rank": null,
-            "delta_str": "+3.63s"
+            "delta_str": "+3.87s"
           },
           "invited_ladder": [
             {
@@ -43249,6 +43252,19 @@ window.DPU_SWIM_DATA = {
             },
             {
               "rank": 4,
+              "name": "Esme Van Orden",
+              "team": "Williams College",
+              "time_str": "55.02",
+              "step": "Step 1",
+              "is_above_cutline": true,
+              "entry_tag": "2nd Event (Also #3 200 IM)",
+              "entry_tag_tone": "cyan",
+              "pct_over_b_cut": -1.38,
+              "is_depauw": false,
+              "estimated_members": []
+            },
+            {
+              "rank": 5,
               "name": "Reina Gomez",
               "team": "New York University",
               "time_str": "55.05",
@@ -43261,7 +43277,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 5,
+              "rank": 6,
               "name": "Sydney Smith",
               "team": "Massachusetts Institute of Technology",
               "time_str": "55.14",
@@ -43274,7 +43290,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 6,
+              "rank": 7,
               "name": "Audrey Gil",
               "team": "Carnegie Mellon University",
               "time_str": "55.20",
@@ -43287,7 +43303,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 7,
+              "rank": 8,
               "name": "Norah Rutkowski",
               "team": "Swarthmore College",
               "time_str": "55.34",
@@ -43300,20 +43316,20 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 8,
+              "rank": 9,
               "name": "Caitlin Crysel",
               "team": "Emory University",
               "time_str": "55.37",
               "step": "Step 1",
               "is_above_cutline": true,
-              "entry_tag": "2nd Event (Also #6 100 Free)",
+              "entry_tag": "3rd Event (Also #6 100 Free)",
               "entry_tag_tone": "cyan",
               "pct_over_b_cut": -0.75,
               "is_depauw": false,
               "estimated_members": []
             },
             {
-              "rank": 9,
+              "rank": 10,
               "name": "Haley Zelen",
               "team": "College of Saint Benedict",
               "time_str": "55.48",
@@ -43326,7 +43342,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 10,
+              "rank": 11,
               "name": "Gabriela Kaiser",
               "team": "New York University",
               "time_str": "55.49",
@@ -43339,7 +43355,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 11,
+              "rank": 12,
               "name": "NouNou Chang",
               "team": "University of Chicago",
               "time_str": "55.57",
@@ -43352,7 +43368,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 12,
+              "rank": 13,
               "name": "Elizabeth Cohen",
               "team": "Johns Hopkins University",
               "time_str": "55.57",
@@ -43365,7 +43381,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 13,
+              "rank": 14,
               "name": "Sophianne Cortes",
               "team": "University of Chicago",
               "time_str": "55.65",
@@ -43378,7 +43394,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 14,
+              "rank": 15,
               "name": "Jasmine Park",
               "team": "Denison University",
               "time_str": "55.67",
@@ -43391,7 +43407,20 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 15,
+              "rank": 16,
+              "name": "Maggie Farley",
+              "team": "Williams College",
+              "time_str": "55.68",
+              "step": "Step 1",
+              "is_above_cutline": true,
+              "entry_tag": "1st Event (Primary Qualifier)",
+              "entry_tag_tone": "blue",
+              "pct_over_b_cut": -0.2,
+              "is_depauw": false,
+              "estimated_members": []
+            },
+            {
+              "rank": 17,
               "name": "Aubrey Mitchell",
               "team": "Emory University",
               "time_str": "55.72",
@@ -43404,7 +43433,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 16,
+              "rank": 18,
               "name": "Libby Miyashita",
               "team": "Salisbury University",
               "time_str": "55.77",
@@ -43417,7 +43446,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 17,
+              "rank": 19,
               "name": "Jerica Yuan",
               "team": "Swarthmore College",
               "time_str": "55.77",
@@ -43430,7 +43459,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 18,
+              "rank": 20,
               "name": "Nora Kortuem",
               "team": "Kenyon College",
               "time_str": "55.78",
@@ -43443,11 +43472,11 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 19,
+              "rank": 21,
               "name": "Afsana Rawlins",
               "team": "Kenyon College",
               "time_str": "55.79",
-              "step": "Step 1",
+              "step": "Step 5",
               "is_above_cutline": true,
               "entry_tag": "2nd Event (Also #2 100 Free)",
               "entry_tag_tone": "cyan",
@@ -43456,11 +43485,24 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 20,
+              "rank": 22,
+              "name": "Isabella Castano",
+              "team": "Williams College",
+              "time_str": "55.79",
+              "step": "Step 5",
+              "is_above_cutline": true,
+              "entry_tag": "2nd Event (Also #18 200 IM)",
+              "entry_tag_tone": "cyan",
+              "pct_over_b_cut": 0.0,
+              "is_depauw": false,
+              "estimated_members": []
+            },
+            {
+              "rank": 23,
               "name": "Adelia Biello",
               "team": "University of Chicago",
               "time_str": "55.92",
-              "step": "Step 1",
+              "step": "Step 5",
               "is_above_cutline": true,
               "entry_tag": "2nd Event (Also #8 100 Free)",
               "entry_tag_tone": "cyan",
@@ -43469,7 +43511,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 21,
+              "rank": 24,
               "name": "Allison Greeneway",
               "team": "Emory University",
               "time_str": "55.94",
@@ -43482,7 +43524,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 22,
+              "rank": 25,
               "name": "Sofia Giordano",
               "team": "Kenyon College",
               "time_str": "55.94",
@@ -43495,7 +43537,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 23,
+              "rank": 26,
               "name": "Lauren Opitz",
               "team": "Emory University",
               "time_str": "56.01",
@@ -43508,7 +43550,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 24,
+              "rank": 27,
               "name": "Peyton Watson",
               "team": "Washington University (Missouri)",
               "time_str": "56.14",
@@ -43521,7 +43563,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 25,
+              "rank": 28,
               "name": "Lily Griffin",
               "team": "Salisbury University",
               "time_str": "56.16",
@@ -43534,7 +43576,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 26,
+              "rank": 29,
               "name": "Sophia Xu",
               "team": "University of Chicago",
               "time_str": "56.16",
@@ -43547,7 +43589,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 27,
+              "rank": 30,
               "name": "Grace Biak",
               "team": "New York University",
               "time_str": "56.17",
@@ -43560,20 +43602,20 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 28,
+              "rank": 31,
               "name": "Emily Knott",
               "team": "DePauw University",
               "time_str": "56.19",
               "step": "Step 5",
               "is_above_cutline": true,
-              "entry_tag": "1st Event (Primary Qualifier)",
-              "entry_tag_tone": "blue",
+              "entry_tag": "2nd Event (Also #29 200 Fly)",
+              "entry_tag_tone": "cyan",
               "pct_over_b_cut": 0.72,
               "is_depauw": true,
               "estimated_members": []
             },
             {
-              "rank": 29,
+              "rank": 32,
               "name": "Celeste Hollis",
               "team": "Franklin College",
               "time_str": "56.20",
@@ -43586,7 +43628,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 30,
+              "rank": 33,
               "name": "Sophia Liwanag",
               "team": "New York University",
               "time_str": "56.21",
@@ -43599,7 +43641,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 31,
+              "rank": 34,
               "name": "Taylor Park",
               "team": "Pomona-Pitzer Colleges",
               "time_str": "56.29",
@@ -43612,7 +43654,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 32,
+              "rank": 35,
               "name": "Eliza Osada",
               "team": "Washington and Lee University",
               "time_str": "56.30",
@@ -43625,7 +43667,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 33,
+              "rank": 36,
               "name": "Kathleen Papiernik",
               "team": "Ithaca College",
               "time_str": "56.35",
@@ -43638,59 +43680,46 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 34,
-              "name": "Peighton Kruzel",
-              "team": "Washington and Lee University",
-              "time_str": "56.52",
+              "rank": 37,
+              "name": "Paige Arnold",
+              "team": "Amherst College",
+              "time_str": "56.40",
               "step": "Step 5",
               "is_above_cutline": true,
               "entry_tag": "1st Event (Primary Qualifier)",
               "entry_tag_tone": "blue",
-              "pct_over_b_cut": 1.31,
+              "pct_over_b_cut": 1.09,
               "is_depauw": false,
               "estimated_members": []
             },
             {
-              "rank": 35,
-              "name": "Riley Bacinski",
-              "team": "Swarthmore College",
-              "time_str": "56.52",
-              "step": "Step 5",
-              "is_above_cutline": true,
-              "entry_tag": "1st Event (Primary Qualifier)",
-              "entry_tag_tone": "blue",
-              "pct_over_b_cut": 1.31,
-              "is_depauw": false,
-              "estimated_members": []
-            },
-            {
-              "rank": 36,
+              "rank": 41,
               "name": "Thi Tran",
               "team": "New York University",
               "time_str": "56.61",
-              "step": "Step 5",
-              "is_above_cutline": true,
-              "entry_tag": "3rd Event (Also #10 100 Breast)",
-              "entry_tag_tone": "cyan",
+              "step": "3rd Event (Bonus)",
+              "is_above_cutline": false,
+              "entry_tag": "3rd Event (Bonus \u00b7 In via #10 100 Breast)",
+              "entry_tag_tone": "purple",
               "pct_over_b_cut": 1.47,
               "is_depauw": false,
               "estimated_members": []
             },
             {
-              "rank": 37,
+              "rank": 42,
               "name": "Olivia Chow",
               "team": "Kean University",
               "time_str": "56.64",
-              "step": "Step 5",
-              "is_above_cutline": true,
-              "entry_tag": "3rd Event (Also #10 200 IM)",
-              "entry_tag_tone": "cyan",
+              "step": "3rd Event (Bonus)",
+              "is_above_cutline": false,
+              "entry_tag": "3rd Event (Bonus \u00b7 In via #10 200 IM)",
+              "entry_tag_tone": "purple",
               "pct_over_b_cut": 1.52,
               "is_depauw": false,
               "estimated_members": []
             },
             {
-              "rank": 40,
+              "rank": 45,
               "name": "Julie Yang",
               "team": "New York University",
               "time_str": "56.74",
@@ -43703,7 +43732,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 42,
+              "rank": 47,
               "name": "Olivia Polucha",
               "team": "Salisbury University",
               "time_str": "56.77",
@@ -43716,7 +43745,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 43,
+              "rank": 48,
               "name": "Elizabeth Bodie",
               "team": "Ithaca College",
               "time_str": "56.77",
@@ -43729,7 +43758,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 45,
+              "rank": 50,
               "name": "Sheila Monera Cabarique",
               "team": "Case Western Reserve University",
               "time_str": "56.83",
@@ -43738,32 +43767,6 @@ window.DPU_SWIM_DATA = {
               "entry_tag": "2nd Event (Bonus \u00b7 In via #36 50 Free)",
               "entry_tag_tone": "purple",
               "pct_over_b_cut": 1.86,
-              "is_depauw": false,
-              "estimated_members": []
-            },
-            {
-              "rank": 46,
-              "name": "Ryan Vender",
-              "team": "Babson College",
-              "time_str": "56.87",
-              "step": "2nd Event (Bonus)",
-              "is_above_cutline": false,
-              "entry_tag": "2nd Event (Bonus \u00b7 In via #24 500 Free)",
-              "entry_tag_tone": "purple",
-              "pct_over_b_cut": 1.94,
-              "is_depauw": false,
-              "estimated_members": []
-            },
-            {
-              "rank": 50,
-              "name": "Esme Van Orden",
-              "team": "Williams College",
-              "time_str": "57.03",
-              "step": "2nd Event (Bonus)",
-              "is_above_cutline": false,
-              "entry_tag": "2nd Event (Bonus \u00b7 In via #3 200 IM)",
-              "entry_tag_tone": "purple",
-              "pct_over_b_cut": 2.22,
               "is_depauw": false,
               "estimated_members": []
             }
@@ -43776,8 +43779,8 @@ window.DPU_SWIM_DATA = {
           "order": 12,
           "base_rows": 20,
           "total_invited": 37,
-          "bonus_below_line_count": 6,
-          "total_psych_entries": 43,
+          "bonus_below_line_count": 5,
+          "total_psych_entries": 42,
           "step1_or_2_count": 20,
           "step5_added_count": 17,
           "cutoff_rank": 37,
@@ -43795,7 +43798,7 @@ window.DPU_SWIM_DATA = {
               "rank": 29,
               "time_str": "2:06.61",
               "step": "Step 5",
-              "entry_tag": "2nd Event (Also #28 100 Fly)",
+              "entry_tag": "1st Event (Primary Qualifier)",
               "estimated_members": []
             }
           ],
@@ -44009,7 +44012,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "2:04.74",
               "step": "Step 1",
               "is_above_cutline": true,
-              "entry_tag": "2nd Event (Also #13 100 Fly)",
+              "entry_tag": "2nd Event (Also #14 100 Fly)",
               "entry_tag_tone": "cyan",
               "pct_over_b_cut": 0.17,
               "is_depauw": false,
@@ -44152,7 +44155,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "2:06.34",
               "step": "Step 5",
               "is_above_cutline": true,
-              "entry_tag": "2nd Event (Also #18 200 IM)",
+              "entry_tag": "3rd Event (Also #18 200 IM)",
               "entry_tag_tone": "cyan",
               "pct_over_b_cut": 1.45,
               "is_depauw": false,
@@ -44165,7 +44168,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "2:06.48",
               "step": "Step 5",
               "is_above_cutline": true,
-              "entry_tag": "3rd Event (Also #10 200 Free)",
+              "entry_tag": "3rd Event (Also #11 200 Free)",
               "entry_tag_tone": "cyan",
               "pct_over_b_cut": 1.57,
               "is_depauw": false,
@@ -44178,8 +44181,8 @@ window.DPU_SWIM_DATA = {
               "time_str": "2:06.61",
               "step": "Step 5",
               "is_above_cutline": true,
-              "entry_tag": "2nd Event (Also #28 100 Fly)",
-              "entry_tag_tone": "cyan",
+              "entry_tag": "1st Event (Primary Qualifier)",
+              "entry_tag_tone": "blue",
               "pct_over_b_cut": 1.67,
               "is_depauw": true,
               "estimated_members": []
@@ -44243,7 +44246,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "2:06.95",
               "step": "Step 5",
               "is_above_cutline": true,
-              "entry_tag": "2nd Event (Also #27 100 Fly)",
+              "entry_tag": "2nd Event (Also #30 100 Fly)",
               "entry_tag_tone": "cyan",
               "pct_over_b_cut": 1.94,
               "is_depauw": false,
@@ -44282,7 +44285,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "2:07.17",
               "step": "Step 5",
               "is_above_cutline": true,
-              "entry_tag": "2nd Event (Also #25 100 Fly)",
+              "entry_tag": "2nd Event (Also #28 100 Fly)",
               "entry_tag_tone": "cyan",
               "pct_over_b_cut": 2.12,
               "is_depauw": false,
@@ -44308,7 +44311,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "2:07.52",
               "step": "3rd Event (Bonus)",
               "is_above_cutline": false,
-              "entry_tag": "3rd Event (Bonus \u00b7 In via #32 200 Free)",
+              "entry_tag": "3rd Event (Bonus \u00b7 In via #35 200 Free)",
               "entry_tag_tone": "purple",
               "pct_over_b_cut": 2.4,
               "is_depauw": false,
@@ -44321,7 +44324,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "2:07.67",
               "step": "2nd Event (Bonus)",
               "is_above_cutline": false,
-              "entry_tag": "2nd Event (Bonus \u00b7 In via #34 400 IM)",
+              "entry_tag": "2nd Event (Bonus \u00b7 In via #35 400 IM)",
               "entry_tag_tone": "purple",
               "pct_over_b_cut": 2.52,
               "is_depauw": false,
@@ -44334,22 +44337,9 @@ window.DPU_SWIM_DATA = {
               "time_str": "2:07.80",
               "step": "2nd Event (Bonus)",
               "is_above_cutline": false,
-              "entry_tag": "2nd Event (Bonus \u00b7 In via #36 400 IM)",
+              "entry_tag": "2nd Event (Bonus \u00b7 In via #37 400 IM)",
               "entry_tag_tone": "purple",
               "pct_over_b_cut": 2.63,
-              "is_depauw": false,
-              "estimated_members": []
-            },
-            {
-              "rank": 47,
-              "name": "Peighton Kruzel",
-              "team": "Washington and Lee University",
-              "time_str": "2:08.10",
-              "step": "2nd Event (Bonus)",
-              "is_above_cutline": false,
-              "entry_tag": "2nd Event (Bonus \u00b7 In via #34 100 Fly)",
-              "entry_tag_tone": "purple",
-              "pct_over_b_cut": 2.87,
               "is_depauw": false,
               "estimated_members": []
             },
@@ -44360,7 +44350,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "2:08.22",
               "step": "2nd Event (Bonus)",
               "is_above_cutline": false,
-              "entry_tag": "2nd Event (Bonus \u00b7 In via #10 100 Fly)",
+              "entry_tag": "2nd Event (Bonus \u00b7 In via #11 100 Fly)",
               "entry_tag_tone": "purple",
               "pct_over_b_cut": 2.96,
               "is_depauw": false,
@@ -44394,7 +44384,7 @@ window.DPU_SWIM_DATA = {
               "name": "Emily Knott",
               "rank": "NR",
               "time_str": "2:13.90",
-              "entry_tag": "3rd Event (Bonus \u00b7 In via #28 100 Fly)"
+              "entry_tag": "3rd Event (Bonus \u00b7 In via #29 200 Fly)"
             }
           ],
           "depauw_next_closest": {
@@ -44886,6 +44876,19 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
+              "rank": 38,
+              "name": "Paige Arnold",
+              "team": "Amherst College",
+              "time_str": "2:07.11",
+              "step": "2nd Event (Bonus)",
+              "is_above_cutline": false,
+              "entry_tag": "2nd Event (Bonus \u00b7 In via #37 100 Fly)",
+              "entry_tag_tone": "purple",
+              "pct_over_b_cut": 1.19,
+              "is_depauw": false,
+              "estimated_members": []
+            },
+            {
               "rank": 41,
               "name": "Calista Lynch",
               "team": "New York University",
@@ -44918,7 +44921,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "2:07.47",
               "step": "2nd Event (Bonus)",
               "is_above_cutline": false,
-              "entry_tag": "2nd Event (Bonus \u00b7 In via #30 100 Fly)",
+              "entry_tag": "2nd Event (Bonus \u00b7 In via #33 100 Fly)",
               "entry_tag_tone": "purple",
               "pct_over_b_cut": 1.48,
               "is_depauw": false,
@@ -44951,26 +44954,13 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 48,
-              "name": "Sophia Zhu",
-              "team": "Johns Hopkins University",
-              "time_str": "2:08.00",
-              "step": "2nd Event (Bonus)",
-              "is_above_cutline": false,
-              "entry_tag": "2nd Event (Bonus \u00b7 In via #37 400 IM)",
-              "entry_tag_tone": "purple",
-              "pct_over_b_cut": 1.9,
-              "is_depauw": false,
-              "estimated_members": []
-            },
-            {
               "rank": 49,
               "name": "Norah Rutkowski",
               "team": "Swarthmore College",
               "time_str": "2:08.01",
               "step": "3rd Event (Bonus)",
               "is_above_cutline": false,
-              "entry_tag": "3rd Event (Bonus \u00b7 In via #7 100 Fly)",
+              "entry_tag": "3rd Event (Bonus \u00b7 In via #8 100 Fly)",
               "entry_tag_tone": "purple",
               "pct_over_b_cut": 1.91,
               "is_depauw": false,
@@ -44996,7 +44986,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "2:13.90",
               "step": "3rd Event (Bonus)",
               "is_above_cutline": false,
-              "entry_tag": "3rd Event (Bonus \u00b7 In via #28 100 Fly)",
+              "entry_tag": "3rd Event (Bonus \u00b7 In via #29 200 Fly)",
               "entry_tag_tone": "purple",
               "pct_over_b_cut": 6.6,
               "is_depauw": true,
@@ -45016,12 +45006,12 @@ window.DPU_SWIM_DATA = {
           "step1_or_2_count": 20,
           "step5_added_count": 17,
           "cutoff_rank": 37,
-          "cutoff_sec": 274.75,
-          "cutoff_str": "4:34.75",
-          "cutoff_swimmer": "Sophia Zhu",
-          "cutoff_team": "Johns Hopkins University",
+          "cutoff_sec": 274.71,
+          "cutoff_str": "4:34.71",
+          "cutoff_swimmer": "Chloe Marcyan",
+          "cutoff_team": "State University of New York at Geneseo",
           "cutoff_step": "Step 5",
-          "cutoff_pct_over_b": 2.25,
+          "cutoff_pct_over_b": 2.24,
           "b_cut_str": "4:28.70",
           "invited_prev_str": "4:28.76",
           "depauw_invited": [],
@@ -45037,7 +45027,7 @@ window.DPU_SWIM_DATA = {
             "name": "Grace Stimac",
             "time_str": "4:38.16",
             "d3_rank": null,
-            "delta_str": "+3.41s"
+            "delta_str": "+3.45s"
           },
           "invited_ladder": [
             {
@@ -45281,8 +45271,8 @@ window.DPU_SWIM_DATA = {
               "time_str": "4:29.89",
               "step": "Step 1",
               "is_above_cutline": true,
-              "entry_tag": "3rd Event (Also #1 200 IM)",
-              "entry_tag_tone": "cyan",
+              "entry_tag": "1st Event (Primary Qualifier)",
+              "entry_tag_tone": "blue",
               "pct_over_b_cut": 0.44,
               "is_depauw": false,
               "estimated_members": []
@@ -45445,6 +45435,19 @@ window.DPU_SWIM_DATA = {
             },
             {
               "rank": 32,
+              "name": "Hope Taylor",
+              "team": "Amherst College",
+              "time_str": "4:33.26",
+              "step": "Step 5",
+              "is_above_cutline": true,
+              "entry_tag": "1st Event (Primary Qualifier)",
+              "entry_tag_tone": "blue",
+              "pct_over_b_cut": 1.7,
+              "is_depauw": false,
+              "estimated_members": []
+            },
+            {
+              "rank": 33,
               "name": "Malin Wolfson",
               "team": "New York University",
               "time_str": "4:33.90",
@@ -45457,7 +45460,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 33,
+              "rank": 34,
               "name": "Eliana King",
               "team": "Washington University (Missouri)",
               "time_str": "4:34.12",
@@ -45470,7 +45473,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 34,
+              "rank": 35,
               "name": "Sylvia Thompson",
               "team": "Kenyon College",
               "time_str": "4:34.32",
@@ -45483,7 +45486,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 35,
+              "rank": 36,
               "name": "Kallie Badry",
               "team": "Whitworth University",
               "time_str": "4:34.46",
@@ -45496,7 +45499,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 36,
+              "rank": 37,
               "name": "Chloe Marcyan",
               "team": "State University of New York at Geneseo",
               "time_str": "4:34.71",
@@ -45509,20 +45512,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 37,
-              "name": "Sophia Zhu",
-              "team": "Johns Hopkins University",
-              "time_str": "4:34.75",
-              "step": "Step 5",
-              "is_above_cutline": true,
-              "entry_tag": "1st Event (Primary Qualifier)",
-              "entry_tag_tone": "blue",
-              "pct_over_b_cut": 2.25,
-              "is_depauw": false,
-              "estimated_members": []
-            },
-            {
-              "rank": 43,
+              "rank": 44,
               "name": "Desiree Blute",
               "team": "Denison University",
               "time_str": "4:35.38",
@@ -45535,7 +45525,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 47,
+              "rank": 48,
               "name": "Kennedy Cauwels",
               "team": "Johns Hopkins University",
               "time_str": "4:35.59",
@@ -45548,13 +45538,13 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 49,
+              "rank": 50,
               "name": "Chantee Nguyen",
               "team": "Pomona-Pitzer Colleges",
               "time_str": "4:35.85",
               "step": "2nd Event (Bonus)",
               "is_above_cutline": false,
-              "entry_tag": "2nd Event (Bonus \u00b7 In via #34 100 Back)",
+              "entry_tag": "2nd Event (Bonus \u00b7 In via #35 100 Back)",
               "entry_tag_tone": "purple",
               "pct_over_b_cut": 2.66,
               "is_depauw": false,
@@ -45744,8 +45734,8 @@ window.DPU_SWIM_DATA = {
               "estimated_members": [
                 "Sophie Phelps",
                 "Emma Dimter",
-                "Alden White",
-                "Anna Doherty"
+                "Esme Van Orden",
+                "Alden White"
               ]
             },
             {
@@ -46489,9 +46479,9 @@ window.DPU_SWIM_DATA = {
               "is_depauw": false,
               "estimated_members": [
                 "Reilly O'Hara",
-                "Olivia Morse",
                 "Jena Lawlor",
-                "Hailey Kaminski"
+                "Hailey Kaminski",
+                "Olivia Morse"
               ]
             },
             {
@@ -46580,8 +46570,8 @@ window.DPU_SWIM_DATA = {
               "estimated_members": [
                 "Liza Pozhenko",
                 "Alicia Maehara",
-                "Melissa Er",
-                "Elizabeth Cohen"
+                "Elizabeth Cohen",
+                "Kennedy Cauwels"
               ]
             },
             {
@@ -46722,10 +46712,10 @@ window.DPU_SWIM_DATA = {
               "pct_over_b_cut": 2.74,
               "is_depauw": false,
               "estimated_members": [
-                "Kaya Alvegaard-Struble",
                 "Macy Williams",
                 "Ava Easley",
-                "Amy Benson"
+                "Amy Benson",
+                "Trinity University (Texas) Relay Swimmer #4"
               ]
             },
             {
@@ -46760,12 +46750,12 @@ window.DPU_SWIM_DATA = {
           "step1_or_2_count": 20,
           "step5_added_count": 0,
           "cutoff_rank": 20,
-          "cutoff_sec": 105.83,
-          "cutoff_str": "1:45.83",
-          "cutoff_swimmer": "University of Mary Washington",
-          "cutoff_team": "University of Mary Washington",
+          "cutoff_sec": 105.77,
+          "cutoff_str": "1:45.77",
+          "cutoff_swimmer": "Ithaca College",
+          "cutoff_team": "Ithaca College",
           "cutoff_step": "Step 2",
-          "cutoff_pct_over_b": 1.64,
+          "cutoff_pct_over_b": 1.58,
           "b_cut_str": "1:44.12",
           "invited_prev_str": "1:43.30",
           "depauw_invited": [],
@@ -46774,7 +46764,7 @@ window.DPU_SWIM_DATA = {
             "name": "DePauw 'A' Relay",
             "time_str": "1:46.53",
             "d3_rank": 30,
-            "delta_str": "+0.70s"
+            "delta_str": "+0.76s"
           },
           "invited_ladder": [
             {
@@ -46905,6 +46895,24 @@ window.DPU_SWIM_DATA = {
             },
             {
               "rank": 8,
+              "name": "Williams College",
+              "team": "Williams College",
+              "time_str": "1:42.32",
+              "step": "Step 2",
+              "is_above_cutline": true,
+              "entry_tag": "Top Relay Invite",
+              "entry_tag_tone": "amber",
+              "pct_over_b_cut": -1.73,
+              "is_depauw": false,
+              "estimated_members": [
+                "Alden White",
+                "Esme Van Orden",
+                "Sophie Phelps",
+                "Maggie Farley"
+              ]
+            },
+            {
+              "rank": 9,
               "name": "Johns Hopkins University",
               "team": "Johns Hopkins University",
               "time_str": "1:42.54",
@@ -46922,7 +46930,7 @@ window.DPU_SWIM_DATA = {
               ]
             },
             {
-              "rank": 9,
+              "rank": 10,
               "name": "University of Chicago",
               "team": "University of Chicago",
               "time_str": "1:42.72",
@@ -46940,7 +46948,7 @@ window.DPU_SWIM_DATA = {
               ]
             },
             {
-              "rank": 10,
+              "rank": 11,
               "name": "Pomona-Pitzer Colleges",
               "team": "Pomona-Pitzer Colleges",
               "time_str": "1:42.98",
@@ -46958,7 +46966,7 @@ window.DPU_SWIM_DATA = {
               ]
             },
             {
-              "rank": 11,
+              "rank": 12,
               "name": "Massachusetts Institute of Technology",
               "team": "Massachusetts Institute of Technology",
               "time_str": "1:43.03",
@@ -46976,7 +46984,7 @@ window.DPU_SWIM_DATA = {
               ]
             },
             {
-              "rank": 12,
+              "rank": 13,
               "name": "Carnegie Mellon University",
               "team": "Carnegie Mellon University",
               "time_str": "1:44.69",
@@ -46994,25 +47002,25 @@ window.DPU_SWIM_DATA = {
               ]
             },
             {
-              "rank": 13,
-              "name": "Williams College",
-              "team": "Williams College",
-              "time_str": "1:45.02",
+              "rank": 14,
+              "name": "Amherst College",
+              "team": "Amherst College",
+              "time_str": "1:45.01",
               "step": "Step 2",
               "is_above_cutline": true,
               "entry_tag": "Top Relay Invite",
               "entry_tag_tone": "amber",
-              "pct_over_b_cut": 0.86,
+              "pct_over_b_cut": 0.85,
               "is_depauw": false,
               "estimated_members": [
-                "Alden White",
-                "Esme Van Orden",
-                "Sophie Phelps",
-                "Anna Doherty"
+                "Paige Arnold",
+                "Sydney VanDeBoe",
+                "Ava Insteness",
+                "Sydney Thompson"
               ]
             },
             {
-              "rank": 14,
+              "rank": 15,
               "name": "Salisbury University",
               "team": "Salisbury University",
               "time_str": "1:45.04",
@@ -47030,7 +47038,7 @@ window.DPU_SWIM_DATA = {
               ]
             },
             {
-              "rank": 15,
+              "rank": 16,
               "name": "University of California-Santa Cruz",
               "team": "University of California-Santa Cruz",
               "time_str": "1:45.07",
@@ -47048,7 +47056,7 @@ window.DPU_SWIM_DATA = {
               ]
             },
             {
-              "rank": 16,
+              "rank": 17,
               "name": "Bates College",
               "team": "Bates College",
               "time_str": "1:45.20",
@@ -47066,7 +47074,7 @@ window.DPU_SWIM_DATA = {
               ]
             },
             {
-              "rank": 17,
+              "rank": 18,
               "name": "Washington and Lee University",
               "team": "Washington and Lee University",
               "time_str": "1:45.42",
@@ -47084,7 +47092,7 @@ window.DPU_SWIM_DATA = {
               ]
             },
             {
-              "rank": 18,
+              "rank": 19,
               "name": "Kean University",
               "team": "Kean University",
               "time_str": "1:45.75",
@@ -47102,7 +47110,7 @@ window.DPU_SWIM_DATA = {
               ]
             },
             {
-              "rank": 19,
+              "rank": 20,
               "name": "Ithaca College",
               "team": "Ithaca College",
               "time_str": "1:45.77",
@@ -47116,25 +47124,7 @@ window.DPU_SWIM_DATA = {
                 "Sydney Koehler",
                 "Elizabeth Bodie",
                 "Rebecca Clemente",
-                "Ithaca College Relay Swimmer #4"
-              ]
-            },
-            {
-              "rank": 20,
-              "name": "University of Mary Washington",
-              "team": "University of Mary Washington",
-              "time_str": "1:45.83",
-              "step": "Step 2",
-              "is_above_cutline": true,
-              "entry_tag": "Top Relay Invite",
-              "entry_tag_tone": "amber",
-              "pct_over_b_cut": 1.64,
-              "is_depauw": false,
-              "estimated_members": [
-                "Christina Korkos",
-                "Soleil Clifford",
-                "University of Mary Washington Relay Swimmer #3",
-                "University of Mary Washington Relay Swimmer #4"
+                "Ithaca College Relay Swimmer #3"
               ]
             }
           ]
@@ -47183,7 +47173,7 @@ window.DPU_SWIM_DATA = {
                 "Alden White",
                 "Esme Van Orden",
                 "Sophie Phelps",
-                "Anna Doherty"
+                "Maggie Farley"
               ]
             },
             {
@@ -47396,10 +47386,10 @@ window.DPU_SWIM_DATA = {
               "pct_over_b_cut": 0.84,
               "is_depauw": false,
               "estimated_members": [
+                "Paige Arnold",
                 "Ava Insteness",
                 "Sydney VanDeBoe",
-                "Sydney Thompson",
-                "Amherst College Relay Swimmer #4"
+                "Sydney Thompson"
               ]
             },
             {
@@ -47506,7 +47496,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": [
                 "Sydney Koehler",
                 "Elizabeth Bodie",
-                "Rebecca Clemente",
+                "Ithaca College Relay Swimmer #3",
                 "Ithaca College Relay Swimmer #4"
               ]
             },
@@ -47547,12 +47537,12 @@ window.DPU_SWIM_DATA = {
         "total_cap": 260,
         "diving_reserved": 24,
         "swimmer_cap": 236,
-        "step1_unique_swimmers": 114,
-        "step2_relay_only_initial": 67,
+        "step1_unique_swimmers": 113,
+        "step2_relay_only_initial": 66,
         "step2_relay_only_final": 44,
-        "step5_new_swimmers_added": 55,
+        "step5_new_swimmers_added": 57,
         "step5_total_entries_added": 146,
-        "bonus_optional_entries_added": 107,
+        "bonus_optional_entries_added": 109,
         "relay_bcut_entries_added": 0,
         "final_unique_swimmers": 236,
         "last_selected_row": 28,
@@ -47568,12 +47558,12 @@ window.DPU_SWIM_DATA = {
         {
           "team": "Denison University",
           "is_depauw": false,
-          "total_points": 599.0,
-          "individual_points": 405.0,
+          "total_points": 594.0,
+          "individual_points": 400.0,
           "relay_points": 194.0,
-          "scoring_swims": 43,
-          "a_finals": 27,
-          "b_finals": 16,
+          "scoring_swims": 41,
+          "a_finals": 26,
+          "b_finals": 15,
           "scorers": [
             {
               "event_id": "200_FR_REL",
@@ -47826,16 +47816,6 @@ window.DPU_SWIM_DATA = {
               "points": 11.0
             },
             {
-              "event_id": "400_IM",
-              "event_label": "400 IM",
-              "is_relay": false,
-              "name": "Kale Chow",
-              "place": 8,
-              "is_tie": false,
-              "time_str": "3:56.21",
-              "points": 11.0
-            },
-            {
               "event_id": "50_FREE",
               "event_label": "50 Free",
               "is_relay": false,
@@ -47873,6 +47853,16 @@ window.DPU_SWIM_DATA = {
               "place": 9,
               "is_tie": false,
               "time_str": "1:37.58",
+              "points": 9.0
+            },
+            {
+              "event_id": "400_IM",
+              "event_label": "400 IM",
+              "is_relay": false,
+              "name": "Kale Chow",
+              "place": 9,
+              "is_tie": false,
+              "time_str": "3:56.21",
               "points": 9.0
             },
             {
@@ -47970,29 +47960,9 @@ window.DPU_SWIM_DATA = {
               "event_label": "200 Free",
               "is_relay": false,
               "name": "Harry Parsons",
-              "place": 15,
+              "place": 16,
               "is_tie": false,
               "time_str": "1:38.24",
-              "points": 2.0
-            },
-            {
-              "event_id": "200_FREE",
-              "event_label": "200 Free",
-              "is_relay": false,
-              "name": "Joe Keroack",
-              "place": 16,
-              "is_tie": false,
-              "time_str": "1:38.35",
-              "points": 1.0
-            },
-            {
-              "event_id": "400_IM",
-              "event_label": "400 IM",
-              "is_relay": false,
-              "name": "Mark Jacobi-Krohn",
-              "place": 16,
-              "is_tie": false,
-              "time_str": "3:58.74",
               "points": 1.0
             },
             {
@@ -48011,8 +47981,8 @@ window.DPU_SWIM_DATA = {
         {
           "team": "University of Chicago",
           "is_depauw": false,
-          "total_points": 484.0,
-          "individual_points": 308.0,
+          "total_points": 482.0,
+          "individual_points": 306.0,
           "relay_points": 176.0,
           "scoring_swims": 29,
           "a_finals": 22,
@@ -48239,16 +48209,6 @@ window.DPU_SWIM_DATA = {
               "points": 11.0
             },
             {
-              "event_id": "400_IM",
-              "event_label": "400 IM",
-              "is_relay": false,
-              "name": "Ethan Wang",
-              "place": 10,
-              "is_tie": false,
-              "time_str": "3:57.92",
-              "points": 7.0
-            },
-            {
               "event_id": "50_FREE",
               "event_label": "50 Free",
               "is_relay": false,
@@ -48289,6 +48249,16 @@ window.DPU_SWIM_DATA = {
               "points": 5.0
             },
             {
+              "event_id": "400_IM",
+              "event_label": "400 IM",
+              "is_relay": false,
+              "name": "Ethan Wang",
+              "place": 12,
+              "is_tie": false,
+              "time_str": "3:57.92",
+              "points": 5.0
+            },
+            {
               "event_id": "200_BACK",
               "event_label": "200 Back",
               "is_relay": false,
@@ -48314,8 +48284,8 @@ window.DPU_SWIM_DATA = {
         {
           "team": "New York University",
           "is_depauw": false,
-          "total_points": 367.5,
-          "individual_points": 231.5,
+          "total_points": 363.5,
+          "individual_points": 227.5,
           "relay_points": 136.0,
           "scoring_swims": 25,
           "a_finals": 16,
@@ -48532,16 +48502,6 @@ window.DPU_SWIM_DATA = {
               "points": 5.0
             },
             {
-              "event_id": "400_IM",
-              "event_label": "400 IM",
-              "is_relay": false,
-              "name": "Victor Derani",
-              "place": 13,
-              "is_tie": false,
-              "time_str": "3:58.47",
-              "points": 4.0
-            },
-            {
               "event_id": "1650_FREE",
               "event_label": "1650 Free",
               "is_relay": false,
@@ -48552,16 +48512,6 @@ window.DPU_SWIM_DATA = {
               "points": 3.0
             },
             {
-              "event_id": "400_IM",
-              "event_label": "400 IM",
-              "is_relay": false,
-              "name": "Matthew Ritchie",
-              "place": 14,
-              "is_tie": true,
-              "time_str": "3:58.57",
-              "points": 2.5
-            },
-            {
               "event_id": "200_IM",
               "event_label": "200 IM",
               "is_relay": false,
@@ -48570,6 +48520,26 @@ window.DPU_SWIM_DATA = {
               "is_tie": false,
               "time_str": "1:48.97",
               "points": 2.0
+            },
+            {
+              "event_id": "400_IM",
+              "event_label": "400 IM",
+              "is_relay": false,
+              "name": "Victor Derani",
+              "place": 15,
+              "is_tie": false,
+              "time_str": "3:58.47",
+              "points": 2.0
+            },
+            {
+              "event_id": "400_IM",
+              "event_label": "400 IM",
+              "is_relay": false,
+              "name": "Matthew Ritchie",
+              "place": 16,
+              "is_tie": true,
+              "time_str": "3:58.57",
+              "points": 0.5
             }
           ],
           "rank": 3
@@ -48577,8 +48547,8 @@ window.DPU_SWIM_DATA = {
         {
           "team": "Kenyon College",
           "is_depauw": false,
-          "total_points": 307.5,
-          "individual_points": 155.5,
+          "total_points": 306.5,
+          "individual_points": 154.5,
           "relay_points": 152.0,
           "scoring_swims": 22,
           "a_finals": 14,
@@ -48779,10 +48749,10 @@ window.DPU_SWIM_DATA = {
               "event_label": "200 Free",
               "is_relay": false,
               "name": "Roman Savage",
-              "place": 12,
+              "place": 13,
               "is_tie": false,
               "time_str": "1:38.12",
-              "points": 5.0
+              "points": 4.0
             },
             {
               "event_id": "500_FREE",
@@ -48810,8 +48780,8 @@ window.DPU_SWIM_DATA = {
         {
           "team": "Emory University",
           "is_depauw": false,
-          "total_points": 288.5,
-          "individual_points": 172.5,
+          "total_points": 284.5,
+          "individual_points": 168.5,
           "relay_points": 116.0,
           "scoring_swims": 25,
           "a_finals": 12,
@@ -48918,16 +48888,6 @@ window.DPU_SWIM_DATA = {
               "points": 13.0
             },
             {
-              "event_id": "400_IM",
-              "event_label": "400 IM",
-              "is_relay": false,
-              "name": "Carson Kalish",
-              "place": 6,
-              "is_tie": false,
-              "time_str": "3:55.50",
-              "points": 13.0
-            },
-            {
               "event_id": "100_BACK",
               "event_label": "100 Back",
               "is_relay": false,
@@ -48935,6 +48895,16 @@ window.DPU_SWIM_DATA = {
               "place": 7,
               "is_tie": false,
               "time_str": "48.21",
+              "points": 12.0
+            },
+            {
+              "event_id": "400_IM",
+              "event_label": "400 IM",
+              "is_relay": false,
+              "name": "Carson Kalish",
+              "place": 7,
+              "is_tie": false,
+              "time_str": "3:55.50",
               "points": 12.0
             },
             {
@@ -48998,16 +48968,6 @@ window.DPU_SWIM_DATA = {
               "points": 5.5
             },
             {
-              "event_id": "400_IM",
-              "event_label": "400 IM",
-              "is_relay": false,
-              "name": "Cole Radnay",
-              "place": 12,
-              "is_tie": false,
-              "time_str": "3:58.14",
-              "points": 5.0
-            },
-            {
               "event_id": "100_FLY",
               "event_label": "100 Fly",
               "is_relay": false,
@@ -49015,16 +48975,6 @@ window.DPU_SWIM_DATA = {
               "place": 13,
               "is_tie": false,
               "time_str": "48.13",
-              "points": 4.0
-            },
-            {
-              "event_id": "200_FREE",
-              "event_label": "200 Free",
-              "is_relay": false,
-              "name": "Hayden Tupper",
-              "place": 13,
-              "is_tie": false,
-              "time_str": "1:38.15",
               "points": 4.0
             },
             {
@@ -49058,6 +49008,26 @@ window.DPU_SWIM_DATA = {
               "points": 3.0
             },
             {
+              "event_id": "200_FREE",
+              "event_label": "200 Free",
+              "is_relay": false,
+              "name": "Hayden Tupper",
+              "place": 14,
+              "is_tie": false,
+              "time_str": "1:38.15",
+              "points": 3.0
+            },
+            {
+              "event_id": "400_IM",
+              "event_label": "400 IM",
+              "is_relay": false,
+              "name": "Cole Radnay",
+              "place": 14,
+              "is_tie": false,
+              "time_str": "3:58.14",
+              "points": 3.0
+            },
+            {
               "event_id": "200_BREAST",
               "event_label": "200 Breast",
               "is_relay": false,
@@ -49073,8 +49043,8 @@ window.DPU_SWIM_DATA = {
         {
           "team": "Carnegie Mellon University",
           "is_depauw": false,
-          "total_points": 266.5,
-          "individual_points": 116.5,
+          "total_points": 263.5,
+          "individual_points": 113.5,
           "relay_points": 150.0,
           "scoring_swims": 16,
           "a_finals": 12,
@@ -49195,10 +49165,10 @@ window.DPU_SWIM_DATA = {
               "event_label": "400 IM",
               "is_relay": false,
               "name": "Tenzin Wangpo",
-              "place": 7,
+              "place": 8,
               "is_tie": false,
               "time_str": "3:56.09",
-              "points": 12.0
+              "points": 11.0
             },
             {
               "event_id": "200_FLY",
@@ -49221,16 +49191,6 @@ window.DPU_SWIM_DATA = {
               "points": 3.0
             },
             {
-              "event_id": "400_IM",
-              "event_label": "400 IM",
-              "is_relay": false,
-              "name": "Matthew Liu",
-              "place": 14,
-              "is_tie": true,
-              "time_str": "3:58.57",
-              "points": 2.5
-            },
-            {
               "event_id": "200_BACK",
               "event_label": "200 Back",
               "is_relay": false,
@@ -49239,6 +49199,16 @@ window.DPU_SWIM_DATA = {
               "is_tie": false,
               "time_str": "1:49.06",
               "points": 1.0
+            },
+            {
+              "event_id": "400_IM",
+              "event_label": "400 IM",
+              "is_relay": false,
+              "name": "Matthew Liu",
+              "place": 16,
+              "is_tie": true,
+              "time_str": "3:58.57",
+              "points": 0.5
             }
           ],
           "rank": 6
@@ -49399,8 +49369,8 @@ window.DPU_SWIM_DATA = {
         {
           "team": "Gettysburg College",
           "is_depauw": false,
-          "total_points": 126.0,
-          "individual_points": 88.0,
+          "total_points": 125.0,
+          "individual_points": 87.0,
           "relay_points": 38.0,
           "scoring_swims": 11,
           "a_finals": 6,
@@ -49511,126 +49481,13 @@ window.DPU_SWIM_DATA = {
               "event_label": "200 Free",
               "is_relay": false,
               "name": "Toby Winston",
-              "place": 14,
+              "place": 15,
               "is_tie": false,
               "time_str": "1:38.22",
-              "points": 3.0
+              "points": 2.0
             }
           ],
           "rank": 8
-        },
-        {
-          "team": "Johns Hopkins University",
-          "is_depauw": false,
-          "total_points": 117.0,
-          "individual_points": 48.0,
-          "relay_points": 69.0,
-          "scoring_swims": 10,
-          "a_finals": 4,
-          "b_finals": 6,
-          "scorers": [
-            {
-              "event_id": "200_MR_REL",
-              "event_label": "200 Medley Relay",
-              "is_relay": true,
-              "name": "Johns Hopkins University",
-              "place": 6,
-              "is_tie": false,
-              "time_str": "1:28.41",
-              "points": 26.0
-            },
-            {
-              "event_id": "100_BACK",
-              "event_label": "100 Back",
-              "is_relay": false,
-              "name": "Kai Henrikson-Brandt",
-              "place": 4,
-              "is_tie": false,
-              "time_str": "47.69",
-              "points": 15.0
-            },
-            {
-              "event_id": "200_BACK",
-              "event_label": "200 Back",
-              "is_relay": false,
-              "name": "Kai Henrikson-Brandt",
-              "place": 4,
-              "is_tie": false,
-              "time_str": "1:46.48",
-              "points": 15.0
-            },
-            {
-              "event_id": "400_MR_REL",
-              "event_label": "400 Medley Relay",
-              "is_relay": true,
-              "name": "Johns Hopkins University",
-              "place": 10,
-              "is_tie": false,
-              "time_str": "3:17.32",
-              "points": 14.0
-            },
-            {
-              "event_id": "800_FR_REL",
-              "event_label": "800 Free Relay",
-              "is_relay": true,
-              "name": "Johns Hopkins University",
-              "place": 10,
-              "is_tie": false,
-              "time_str": "6:41.92",
-              "points": 14.0
-            },
-            {
-              "event_id": "1650_FREE",
-              "event_label": "1650 Free",
-              "is_relay": false,
-              "name": "Alessandro Pereira",
-              "place": 8,
-              "is_tie": false,
-              "time_str": "15:43.73",
-              "points": 11.0
-            },
-            {
-              "event_id": "400_FR_REL",
-              "event_label": "400 Free Relay",
-              "is_relay": true,
-              "name": "Johns Hopkins University",
-              "place": 12,
-              "is_tie": false,
-              "time_str": "3:01.11",
-              "points": 10.0
-            },
-            {
-              "event_id": "400_IM",
-              "event_label": "400 IM",
-              "is_relay": false,
-              "name": "Alessandro Pereira",
-              "place": 11,
-              "is_tie": false,
-              "time_str": "3:58.03",
-              "points": 6.0
-            },
-            {
-              "event_id": "200_FR_REL",
-              "event_label": "200 Free Relay",
-              "is_relay": true,
-              "name": "Johns Hopkins University",
-              "place": 14,
-              "is_tie": true,
-              "time_str": "1:21.54",
-              "points": 5.0
-            },
-            {
-              "event_id": "100_BACK",
-              "event_label": "100 Back",
-              "is_relay": false,
-              "name": "Aden Li",
-              "place": 16,
-              "is_tie": false,
-              "time_str": "49.07",
-              "points": 1.0
-            }
-          ],
-          "rank": 9
         },
         {
           "team": "State University of New York at Geneseo",
@@ -49733,13 +49590,126 @@ window.DPU_SWIM_DATA = {
               "points": 1.0
             }
           ],
-          "rank": 10
+          "rank": 9
+        },
+        {
+          "team": "Johns Hopkins University",
+          "is_depauw": false,
+          "total_points": 115.0,
+          "individual_points": 46.0,
+          "relay_points": 69.0,
+          "scoring_swims": 10,
+          "a_finals": 4,
+          "b_finals": 6,
+          "scorers": [
+            {
+              "event_id": "200_MR_REL",
+              "event_label": "200 Medley Relay",
+              "is_relay": true,
+              "name": "Johns Hopkins University",
+              "place": 6,
+              "is_tie": false,
+              "time_str": "1:28.41",
+              "points": 26.0
+            },
+            {
+              "event_id": "100_BACK",
+              "event_label": "100 Back",
+              "is_relay": false,
+              "name": "Kai Henrikson-Brandt",
+              "place": 4,
+              "is_tie": false,
+              "time_str": "47.69",
+              "points": 15.0
+            },
+            {
+              "event_id": "200_BACK",
+              "event_label": "200 Back",
+              "is_relay": false,
+              "name": "Kai Henrikson-Brandt",
+              "place": 4,
+              "is_tie": false,
+              "time_str": "1:46.48",
+              "points": 15.0
+            },
+            {
+              "event_id": "400_MR_REL",
+              "event_label": "400 Medley Relay",
+              "is_relay": true,
+              "name": "Johns Hopkins University",
+              "place": 10,
+              "is_tie": false,
+              "time_str": "3:17.32",
+              "points": 14.0
+            },
+            {
+              "event_id": "800_FR_REL",
+              "event_label": "800 Free Relay",
+              "is_relay": true,
+              "name": "Johns Hopkins University",
+              "place": 10,
+              "is_tie": false,
+              "time_str": "6:41.92",
+              "points": 14.0
+            },
+            {
+              "event_id": "1650_FREE",
+              "event_label": "1650 Free",
+              "is_relay": false,
+              "name": "Alessandro Pereira",
+              "place": 8,
+              "is_tie": false,
+              "time_str": "15:43.73",
+              "points": 11.0
+            },
+            {
+              "event_id": "400_FR_REL",
+              "event_label": "400 Free Relay",
+              "is_relay": true,
+              "name": "Johns Hopkins University",
+              "place": 12,
+              "is_tie": false,
+              "time_str": "3:01.11",
+              "points": 10.0
+            },
+            {
+              "event_id": "200_FR_REL",
+              "event_label": "200 Free Relay",
+              "is_relay": true,
+              "name": "Johns Hopkins University",
+              "place": 14,
+              "is_tie": true,
+              "time_str": "1:21.54",
+              "points": 5.0
+            },
+            {
+              "event_id": "400_IM",
+              "event_label": "400 IM",
+              "is_relay": false,
+              "name": "Alessandro Pereira",
+              "place": 13,
+              "is_tie": false,
+              "time_str": "3:58.03",
+              "points": 4.0
+            },
+            {
+              "event_id": "100_BACK",
+              "event_label": "100 Back",
+              "is_relay": false,
+              "name": "Aden Li",
+              "place": 16,
+              "is_tie": false,
+              "time_str": "49.07",
+              "points": 1.0
+            }
+          ],
+          "rank": 9
         },
         {
           "team": "John Carroll University",
           "is_depauw": false,
-          "total_points": 101.0,
-          "individual_points": 55.0,
+          "total_points": 98.0,
+          "individual_points": 52.0,
           "relay_points": 46.0,
           "scoring_swims": 9,
           "a_finals": 3,
@@ -49786,16 +49756,6 @@ window.DPU_SWIM_DATA = {
               "points": 14.0
             },
             {
-              "event_id": "400_IM",
-              "event_label": "400 IM",
-              "is_relay": false,
-              "name": "Jacob Florio",
-              "place": 9,
-              "is_tie": false,
-              "time_str": "3:57.74",
-              "points": 9.0
-            },
-            {
               "event_id": "800_FR_REL",
               "event_label": "800 Free Relay",
               "is_relay": true,
@@ -49816,14 +49776,24 @@ window.DPU_SWIM_DATA = {
               "points": 7.0
             },
             {
+              "event_id": "400_IM",
+              "event_label": "400 IM",
+              "is_relay": false,
+              "name": "Jacob Florio",
+              "place": 10,
+              "is_tie": false,
+              "time_str": "3:57.74",
+              "points": 7.0
+            },
+            {
               "event_id": "200_FREE",
               "event_label": "200 Free",
               "is_relay": false,
               "name": "Cameron Cook",
-              "place": 11,
+              "place": 12,
               "is_tie": false,
               "time_str": "1:38.01",
-              "points": 6.0
+              "points": 5.0
             },
             {
               "event_id": "1650_FREE",
@@ -50194,6 +50164,122 @@ window.DPU_SWIM_DATA = {
           "rank": 16
         },
         {
+          "team": "Williams College",
+          "is_depauw": false,
+          "total_points": 45.0,
+          "individual_points": 31.0,
+          "relay_points": 14.0,
+          "scoring_swims": 4,
+          "a_finals": 2,
+          "b_finals": 2,
+          "scorers": [
+            {
+              "event_id": "200_FR_REL",
+              "event_label": "200 Free Relay",
+              "is_relay": true,
+              "name": "Williams College",
+              "place": 10,
+              "is_tie": false,
+              "time_str": "1:21.03",
+              "points": 14.0
+            },
+            {
+              "event_id": "50_FREE",
+              "event_label": "50 Free",
+              "is_relay": false,
+              "name": "Samuel Brozek",
+              "place": 6,
+              "is_tie": false,
+              "time_str": "19.97",
+              "points": 13.0
+            },
+            {
+              "event_id": "500_FREE",
+              "event_label": "500 Free",
+              "is_relay": false,
+              "name": "Ryan Nunez",
+              "place": 7,
+              "is_tie": false,
+              "time_str": "4:28.23",
+              "points": 12.0
+            },
+            {
+              "event_id": "200_FREE",
+              "event_label": "200 Free",
+              "is_relay": false,
+              "name": "Samuel Brozek",
+              "place": 11,
+              "is_tie": false,
+              "time_str": "1:37.95",
+              "points": 6.0
+            }
+          ],
+          "rank": 17
+        },
+        {
+          "team": "Amherst College",
+          "is_depauw": false,
+          "total_points": 44.0,
+          "individual_points": 26.0,
+          "relay_points": 18.0,
+          "scoring_swims": 5,
+          "a_finals": 1,
+          "b_finals": 4,
+          "scorers": [
+            {
+              "event_id": "400_IM",
+              "event_label": "400 IM",
+              "is_relay": false,
+              "name": "Owen Vale",
+              "place": 6,
+              "is_tie": false,
+              "time_str": "3:54.17",
+              "points": 13.0
+            },
+            {
+              "event_id": "200_FR_REL",
+              "event_label": "200 Free Relay",
+              "is_relay": true,
+              "name": "Amherst College",
+              "place": 12,
+              "is_tie": false,
+              "time_str": "1:21.38",
+              "points": 10.0
+            },
+            {
+              "event_id": "400_MR_REL",
+              "event_label": "400 Medley Relay",
+              "is_relay": true,
+              "name": "Amherst College",
+              "place": 13,
+              "is_tie": false,
+              "time_str": "3:17.82",
+              "points": 8.0
+            },
+            {
+              "event_id": "200_IM",
+              "event_label": "200 IM",
+              "is_relay": false,
+              "name": "Owen Vale",
+              "place": 10,
+              "is_tie": false,
+              "time_str": "1:48.12",
+              "points": 7.0
+            },
+            {
+              "event_id": "400_IM",
+              "event_label": "400 IM",
+              "is_relay": false,
+              "name": "Oskar Bauriedel",
+              "place": 11,
+              "is_tie": false,
+              "time_str": "3:57.75",
+              "points": 6.0
+            }
+          ],
+          "rank": 18
+        },
+        {
           "team": "College of New Jersey, The",
           "is_depauw": false,
           "total_points": 41.0,
@@ -50264,50 +50350,7 @@ window.DPU_SWIM_DATA = {
               "points": 4.0
             }
           ],
-          "rank": 17
-        },
-        {
-          "team": "Williams College",
-          "is_depauw": false,
-          "total_points": 39.0,
-          "individual_points": 25.0,
-          "relay_points": 14.0,
-          "scoring_swims": 3,
-          "a_finals": 2,
-          "b_finals": 1,
-          "scorers": [
-            {
-              "event_id": "200_FR_REL",
-              "event_label": "200 Free Relay",
-              "is_relay": true,
-              "name": "Williams College",
-              "place": 10,
-              "is_tie": false,
-              "time_str": "1:21.03",
-              "points": 14.0
-            },
-            {
-              "event_id": "50_FREE",
-              "event_label": "50 Free",
-              "is_relay": false,
-              "name": "Samuel Brozek",
-              "place": 6,
-              "is_tie": false,
-              "time_str": "19.97",
-              "points": 13.0
-            },
-            {
-              "event_id": "500_FREE",
-              "event_label": "500 Free",
-              "is_relay": false,
-              "name": "Ryan Nunez",
-              "place": 7,
-              "is_tie": false,
-              "time_str": "4:28.23",
-              "points": 12.0
-            }
-          ],
-          "rank": 18
+          "rank": 19
         },
         {
           "team": "Bridgewater College",
@@ -50350,7 +50393,7 @@ window.DPU_SWIM_DATA = {
               "points": 2.0
             }
           ],
-          "rank": 19
+          "rank": 20
         },
         {
           "team": "Calvin University",
@@ -50391,49 +50434,6 @@ window.DPU_SWIM_DATA = {
               "is_tie": true,
               "time_str": "1:48.24",
               "points": 4.5
-            }
-          ],
-          "rank": 20
-        },
-        {
-          "team": "Amherst College",
-          "is_depauw": false,
-          "total_points": 25.0,
-          "individual_points": 7.0,
-          "relay_points": 18.0,
-          "scoring_swims": 3,
-          "a_finals": 0,
-          "b_finals": 3,
-          "scorers": [
-            {
-              "event_id": "200_FR_REL",
-              "event_label": "200 Free Relay",
-              "is_relay": true,
-              "name": "Amherst College",
-              "place": 12,
-              "is_tie": false,
-              "time_str": "1:21.38",
-              "points": 10.0
-            },
-            {
-              "event_id": "400_MR_REL",
-              "event_label": "400 Medley Relay",
-              "is_relay": true,
-              "name": "Amherst College",
-              "place": 13,
-              "is_tie": false,
-              "time_str": "3:17.82",
-              "points": 8.0
-            },
-            {
-              "event_id": "200_IM",
-              "event_label": "200 IM",
-              "is_relay": false,
-              "name": "Owen Vale",
-              "place": 10,
-              "is_tie": false,
-              "time_str": "1:48.12",
-              "points": 7.0
             }
           ],
           "rank": 21
@@ -51269,7 +51269,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "20.28",
               "step": "Step 1",
               "is_above_cutline": true,
-              "entry_tag": "3rd Event (Also #6 100 Free)",
+              "entry_tag": "2nd Event (Also #6 100 Free)",
               "entry_tag_tone": "cyan",
               "pct_over_b_cut": -0.25,
               "is_depauw": false,
@@ -51360,7 +51360,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "20.40",
               "step": "Step 5",
               "is_above_cutline": true,
-              "entry_tag": "2nd Event (Also #15 200 Free)",
+              "entry_tag": "2nd Event (Also #16 200 Free)",
               "entry_tag_tone": "cyan",
               "pct_over_b_cut": 0.34,
               "is_depauw": false,
@@ -51490,7 +51490,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "20.53",
               "step": "3rd Event (Bonus)",
               "is_above_cutline": false,
-              "entry_tag": "3rd Event (Bonus \u00b7 In via #11 200 Free)",
+              "entry_tag": "3rd Event (Bonus \u00b7 In via #12 200 Free)",
               "entry_tag_tone": "purple",
               "pct_over_b_cut": 0.98,
               "is_depauw": false,
@@ -51557,8 +51557,8 @@ window.DPU_SWIM_DATA = {
           "order": 2,
           "base_rows": 16,
           "total_invited": 28,
-          "bonus_below_line_count": 12,
-          "total_psych_entries": 40,
+          "bonus_below_line_count": 11,
+          "total_psych_entries": 39,
           "step1_or_2_count": 16,
           "step5_added_count": 12,
           "cutoff_rank": 28,
@@ -51846,7 +51846,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "44.74",
               "step": "Step 5",
               "is_above_cutline": true,
-              "entry_tag": "2nd Event (Also #11 200 Free)",
+              "entry_tag": "2nd Event (Also #12 200 Free)",
               "entry_tag_tone": "cyan",
               "pct_over_b_cut": -0.16,
               "is_depauw": false,
@@ -51937,7 +51937,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "44.82",
               "step": "Step 5",
               "is_above_cutline": true,
-              "entry_tag": "2nd Event (Also #22 200 Free)",
+              "entry_tag": "2nd Event (Also #23 200 Free)",
               "entry_tag_tone": "cyan",
               "pct_over_b_cut": 0.02,
               "is_depauw": false,
@@ -51950,22 +51950,9 @@ window.DPU_SWIM_DATA = {
               "time_str": "44.85",
               "step": "3rd Event (Bonus)",
               "is_above_cutline": false,
-              "entry_tag": "3rd Event (Bonus \u00b7 In via #15 200 Free)",
+              "entry_tag": "3rd Event (Bonus \u00b7 In via #16 200 Free)",
               "entry_tag_tone": "purple",
               "pct_over_b_cut": 0.09,
-              "is_depauw": false,
-              "estimated_members": []
-            },
-            {
-              "rank": 30,
-              "name": "Graham Eisenmann",
-              "team": "Hope College",
-              "time_str": "44.86",
-              "step": "2nd Event (Bonus)",
-              "is_above_cutline": false,
-              "entry_tag": "2nd Event (Bonus \u00b7 In via #28 200 Free)",
-              "entry_tag_tone": "purple",
-              "pct_over_b_cut": 0.11,
               "is_depauw": false,
               "estimated_members": []
             },
@@ -52108,17 +52095,17 @@ window.DPU_SWIM_DATA = {
           "order": 3,
           "base_rows": 16,
           "total_invited": 28,
-          "bonus_below_line_count": 8,
-          "total_psych_entries": 36,
+          "bonus_below_line_count": 7,
+          "total_psych_entries": 35,
           "step1_or_2_count": 16,
           "step5_added_count": 12,
           "cutoff_rank": 28,
-          "cutoff_sec": 99.05,
-          "cutoff_str": "1:39.05",
-          "cutoff_swimmer": "Graham Eisenmann",
-          "cutoff_team": "Hope College",
+          "cutoff_sec": 99.04,
+          "cutoff_str": "1:39.04",
+          "cutoff_swimmer": "Grant Goins",
+          "cutoff_team": "Denison University",
           "cutoff_step": "Step 5",
-          "cutoff_pct_over_b": 0.06,
+          "cutoff_pct_over_b": 0.05,
           "b_cut_str": "1:38.99",
           "invited_prev_str": "1:37.84",
           "depauw_invited": [],
@@ -52127,7 +52114,7 @@ window.DPU_SWIM_DATA = {
             "name": "Camden Bailey",
             "time_str": "1:42.01",
             "d3_rank": null,
-            "delta_str": "+2.96s"
+            "delta_str": "+2.97s"
           },
           "invited_ladder": [
             {
@@ -52262,6 +52249,19 @@ window.DPU_SWIM_DATA = {
             },
             {
               "rank": 11,
+              "name": "Samuel Brozek",
+              "team": "Williams College",
+              "time_str": "1:37.95",
+              "step": "Step 1",
+              "is_above_cutline": true,
+              "entry_tag": "2nd Event (Also #6 50 Free)",
+              "entry_tag_tone": "cyan",
+              "pct_over_b_cut": -1.05,
+              "is_depauw": false,
+              "estimated_members": []
+            },
+            {
+              "rank": 12,
               "name": "Cameron Cook",
               "team": "John Carroll University",
               "time_str": "1:38.01",
@@ -52274,33 +52274,33 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 12,
+              "rank": 13,
               "name": "Roman Savage",
               "team": "Kenyon College",
               "time_str": "1:38.12",
               "step": "Step 1",
               "is_above_cutline": true,
-              "entry_tag": "3rd Event (Also #3 100 Fly)",
-              "entry_tag_tone": "cyan",
+              "entry_tag": "1st Event (Primary Qualifier)",
+              "entry_tag_tone": "blue",
               "pct_over_b_cut": -0.88,
               "is_depauw": false,
               "estimated_members": []
             },
             {
-              "rank": 13,
+              "rank": 14,
               "name": "Hayden Tupper",
               "team": "Emory University",
               "time_str": "1:38.15",
               "step": "Step 1",
               "is_above_cutline": true,
-              "entry_tag": "2nd Event (Also #6 100 Free)",
+              "entry_tag": "3rd Event (Also #6 100 Free)",
               "entry_tag_tone": "cyan",
               "pct_over_b_cut": -0.85,
               "is_depauw": false,
               "estimated_members": []
             },
             {
-              "rank": 14,
+              "rank": 15,
               "name": "Toby Winston",
               "team": "Gettysburg College",
               "time_str": "1:38.22",
@@ -52313,7 +52313,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 15,
+              "rank": 16,
               "name": "Harry Parsons",
               "team": "Denison University",
               "time_str": "1:38.24",
@@ -52326,11 +52326,11 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 16,
+              "rank": 17,
               "name": "Joe Keroack",
               "team": "Denison University",
               "time_str": "1:38.35",
-              "step": "Step 1",
+              "step": "Step 5",
               "is_above_cutline": true,
               "entry_tag": "2nd Event (Also #4 1650 Free)",
               "entry_tag_tone": "cyan",
@@ -52339,7 +52339,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 17,
+              "rank": 18,
               "name": "Luke Fender",
               "team": "Trinity University (Texas)",
               "time_str": "1:38.47",
@@ -52352,7 +52352,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 18,
+              "rank": 19,
               "name": "Luke Hartman",
               "team": "Emory University",
               "time_str": "1:38.52",
@@ -52365,7 +52365,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 19,
+              "rank": 20,
               "name": "Everett Cox",
               "team": "Hope College",
               "time_str": "1:38.52",
@@ -52378,7 +52378,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 20,
+              "rank": 21,
               "name": "Roberto Gossmann",
               "team": "Carnegie Mellon University",
               "time_str": "1:38.56",
@@ -52391,7 +52391,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 21,
+              "rank": 22,
               "name": "Aiden Gouldson",
               "team": "Kenyon College",
               "time_str": "1:38.57",
@@ -52404,7 +52404,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 22,
+              "rank": 23,
               "name": "Pierce Downs",
               "team": "New York University",
               "time_str": "1:38.60",
@@ -52417,7 +52417,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 23,
+              "rank": 24,
               "name": "Misha Kojanov",
               "team": "University of Chicago",
               "time_str": "1:38.76",
@@ -52430,7 +52430,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 24,
+              "rank": 25,
               "name": "Oliver Van Peteghem",
               "team": "Massachusetts Institute of Technology",
               "time_str": "1:38.88",
@@ -52443,7 +52443,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 25,
+              "rank": 26,
               "name": "Evan Feilmeyer",
               "team": "Grinnell College",
               "time_str": "1:38.88",
@@ -52456,7 +52456,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 26,
+              "rank": 27,
               "name": "Ethan Wang",
               "team": "University of Chicago",
               "time_str": "1:38.94",
@@ -52469,7 +52469,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 27,
+              "rank": 28,
               "name": "Grant Goins",
               "team": "Denison University",
               "time_str": "1:39.04",
@@ -52482,20 +52482,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 28,
-              "name": "Graham Eisenmann",
-              "team": "Hope College",
-              "time_str": "1:39.05",
-              "step": "Step 5",
-              "is_above_cutline": true,
-              "entry_tag": "1st Event (Primary Qualifier)",
-              "entry_tag_tone": "blue",
-              "pct_over_b_cut": 0.06,
-              "is_depauw": false,
-              "estimated_members": []
-            },
-            {
-              "rank": 30,
+              "rank": 31,
               "name": "Doug Sims",
               "team": "Emory University",
               "time_str": "1:39.27",
@@ -52508,7 +52495,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 32,
+              "rank": 33,
               "name": "Gavin Coggan",
               "team": "Washington University (Missouri)",
               "time_str": "1:39.43",
@@ -52521,7 +52508,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 33,
+              "rank": 34,
               "name": "Kristof Szappanos",
               "team": "Kenyon College",
               "time_str": "1:39.44",
@@ -52534,7 +52521,20 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 39,
+              "rank": 40,
+              "name": "Ryan Nunez",
+              "team": "Williams College",
+              "time_str": "1:39.89",
+              "step": "2nd Event (Bonus)",
+              "is_above_cutline": false,
+              "entry_tag": "2nd Event (Bonus \u00b7 In via #7 500 Free)",
+              "entry_tag_tone": "purple",
+              "pct_over_b_cut": 0.91,
+              "is_depauw": false,
+              "estimated_members": []
+            },
+            {
+              "rank": 41,
               "name": "Trevor Novak",
               "team": "Case Western Reserve University",
               "time_str": "1:39.91",
@@ -52547,7 +52547,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 42,
+              "rank": 44,
               "name": "Nathanael Ridosko",
               "team": "University of California-Santa Cruz",
               "time_str": "1:39.98",
@@ -52560,7 +52560,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 47,
+              "rank": 49,
               "name": "Misha Kabunov",
               "team": "New York University",
               "time_str": "1:40.10",
@@ -52569,32 +52569,6 @@ window.DPU_SWIM_DATA = {
               "entry_tag": "2nd Event (Bonus \u00b7 In via #23 500 Free)",
               "entry_tag_tone": "purple",
               "pct_over_b_cut": 1.12,
-              "is_depauw": false,
-              "estimated_members": []
-            },
-            {
-              "rank": 49,
-              "name": "Graham Zucker",
-              "team": "Emory University",
-              "time_str": "1:40.24",
-              "step": "2nd Event (Bonus)",
-              "is_above_cutline": false,
-              "entry_tag": "2nd Event (Bonus \u00b7 In via #18 200 Back)",
-              "entry_tag_tone": "purple",
-              "pct_over_b_cut": 1.26,
-              "is_depauw": false,
-              "estimated_members": []
-            },
-            {
-              "rank": 50,
-              "name": "Matheus Maule",
-              "team": "Kenyon College",
-              "time_str": "1:40.25",
-              "step": "3rd Event (Bonus)",
-              "is_above_cutline": false,
-              "entry_tag": "3rd Event (Bonus \u00b7 In via #27 200 Breast)",
-              "entry_tag_tone": "purple",
-              "pct_over_b_cut": 1.27,
               "is_depauw": false,
               "estimated_members": []
             }
@@ -52740,7 +52714,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "4:29.10",
               "step": "Step 1",
               "is_above_cutline": true,
-              "entry_tag": "2nd Event (Also #8 400 IM)",
+              "entry_tag": "2nd Event (Also #9 400 IM)",
               "entry_tag_tone": "cyan",
               "pct_over_b_cut": -0.71,
               "is_depauw": false,
@@ -52935,7 +52909,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "4:32.16",
               "step": "Step 5",
               "is_above_cutline": true,
-              "entry_tag": "3rd Event (Also #18 200 Free)",
+              "entry_tag": "3rd Event (Also #19 200 Free)",
               "entry_tag_tone": "cyan",
               "pct_over_b_cut": 0.42,
               "is_depauw": false,
@@ -53039,7 +53013,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "4:33.46",
               "step": "2nd Event (Bonus)",
               "is_above_cutline": false,
-              "entry_tag": "2nd Event (Bonus \u00b7 In via #24 200 Free)",
+              "entry_tag": "2nd Event (Bonus \u00b7 In via #25 200 Free)",
               "entry_tag_tone": "purple",
               "pct_over_b_cut": 0.9,
               "is_depauw": false,
@@ -53091,7 +53065,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "4:34.39",
               "step": "2nd Event (Bonus)",
               "is_above_cutline": false,
-              "entry_tag": "2nd Event (Bonus \u00b7 In via #19 200 Free)",
+              "entry_tag": "2nd Event (Bonus \u00b7 In via #20 200 Free)",
               "entry_tag_tone": "purple",
               "pct_over_b_cut": 1.24,
               "is_depauw": false,
@@ -53330,8 +53304,8 @@ window.DPU_SWIM_DATA = {
               "time_str": "15:49.03",
               "step": "Step 1",
               "is_above_cutline": true,
-              "entry_tag": "1st Event (Primary Qualifier)",
-              "entry_tag_tone": "blue",
+              "entry_tag": "3rd Event (Also #3 100 Fly)",
+              "entry_tag_tone": "cyan",
               "pct_over_b_cut": -0.19,
               "is_depauw": false,
               "estimated_members": []
@@ -53564,7 +53538,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "16:08.75",
               "step": "2nd Event (Bonus)",
               "is_above_cutline": false,
-              "entry_tag": "2nd Event (Bonus \u00b7 In via #25 400 IM)",
+              "entry_tag": "2nd Event (Bonus \u00b7 In via #26 400 IM)",
               "entry_tag_tone": "purple",
               "pct_over_b_cut": 1.88,
               "is_depauw": false,
@@ -53577,7 +53551,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "16:11.55",
               "step": "3rd Event (Bonus)",
               "is_above_cutline": false,
-              "entry_tag": "3rd Event (Bonus \u00b7 In via #16 400 IM)",
+              "entry_tag": "3rd Event (Bonus \u00b7 In via #18 400 IM)",
               "entry_tag_tone": "purple",
               "pct_over_b_cut": 2.17,
               "is_depauw": false,
@@ -53605,8 +53579,8 @@ window.DPU_SWIM_DATA = {
           "order": 7,
           "base_rows": 16,
           "total_invited": 27,
-          "bonus_below_line_count": 5,
-          "total_psych_entries": 32,
+          "bonus_below_line_count": 6,
+          "total_psych_entries": 33,
           "step1_or_2_count": 16,
           "step5_added_count": 11,
           "cutoff_rank": 27,
@@ -53933,7 +53907,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "49.42",
               "step": "Step 5",
               "is_above_cutline": true,
-              "entry_tag": "2nd Event (Also #23 200 Free)",
+              "entry_tag": "2nd Event (Also #24 200 Free)",
               "entry_tag_tone": "cyan",
               "pct_over_b_cut": 0.47,
               "is_depauw": false,
@@ -54006,19 +53980,32 @@ window.DPU_SWIM_DATA = {
             },
             {
               "rank": 41,
+              "name": "Oskar Bauriedel",
+              "team": "Amherst College",
+              "time_str": "49.90",
+              "step": "2nd Event (Bonus)",
+              "is_above_cutline": false,
+              "entry_tag": "2nd Event (Bonus \u00b7 In via #11 400 IM)",
+              "entry_tag_tone": "purple",
+              "pct_over_b_cut": 1.44,
+              "is_depauw": false,
+              "estimated_members": []
+            },
+            {
+              "rank": 42,
               "name": "Graham Zucker",
               "team": "Emory University",
               "time_str": "49.92",
-              "step": "3rd Event (Bonus)",
+              "step": "2nd Event (Bonus)",
               "is_above_cutline": false,
-              "entry_tag": "3rd Event (Bonus \u00b7 In via #18 200 Back)",
+              "entry_tag": "2nd Event (Bonus \u00b7 In via #18 200 Back)",
               "entry_tag_tone": "purple",
               "pct_over_b_cut": 1.48,
               "is_depauw": false,
               "estimated_members": []
             },
             {
-              "rank": 42,
+              "rank": 43,
               "name": "Ozzy Jankowski",
               "team": "Wabash College",
               "time_str": "49.92",
@@ -54031,7 +54018,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 44,
+              "rank": 45,
               "name": "Kanish Chakraborty",
               "team": "University of Chicago",
               "time_str": "50.01",
@@ -54198,8 +54185,8 @@ window.DPU_SWIM_DATA = {
               "time_str": "1:47.99",
               "step": "Step 1",
               "is_above_cutline": true,
-              "entry_tag": "2nd Event (Also #9 400 IM)",
-              "entry_tag_tone": "cyan",
+              "entry_tag": "1st Event (Primary Qualifier)",
+              "entry_tag_tone": "blue",
               "pct_over_b_cut": -0.45,
               "is_depauw": false,
               "estimated_members": []
@@ -54276,7 +54263,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "1:49.06",
               "step": "Step 1",
               "is_above_cutline": true,
-              "entry_tag": "2nd Event (Also #7 400 IM)",
+              "entry_tag": "2nd Event (Also #8 400 IM)",
               "entry_tag_tone": "cyan",
               "pct_over_b_cut": 0.53,
               "is_depauw": false,
@@ -54354,7 +54341,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "1:49.35",
               "step": "Step 5",
               "is_above_cutline": true,
-              "entry_tag": "2nd Event (Also #12 400 IM)",
+              "entry_tag": "2nd Event (Also #14 400 IM)",
               "entry_tag_tone": "cyan",
               "pct_over_b_cut": 0.8,
               "is_depauw": false,
@@ -54458,7 +54445,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "1:50.37",
               "step": "3rd Event (Bonus)",
               "is_above_cutline": false,
-              "entry_tag": "3rd Event (Bonus \u00b7 In via #23 200 Free)",
+              "entry_tag": "3rd Event (Bonus \u00b7 In via #24 200 Free)",
               "entry_tag_tone": "purple",
               "pct_over_b_cut": 1.74,
               "is_depauw": false,
@@ -54471,7 +54458,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "1:50.54",
               "step": "2nd Event (Bonus)",
               "is_above_cutline": false,
-              "entry_tag": "2nd Event (Bonus \u00b7 In via #16 400 IM)",
+              "entry_tag": "2nd Event (Bonus \u00b7 In via #18 400 IM)",
               "entry_tag_tone": "purple",
               "pct_over_b_cut": 1.9,
               "is_depauw": false,
@@ -54510,7 +54497,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "1:50.96",
               "step": "2nd Event (Bonus)",
               "is_above_cutline": false,
-              "entry_tag": "2nd Event (Bonus \u00b7 In via #17 400 IM)",
+              "entry_tag": "2nd Event (Bonus \u00b7 In via #19 400 IM)",
               "entry_tag_tone": "purple",
               "pct_over_b_cut": 2.29,
               "is_depauw": false,
@@ -55313,7 +55300,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "2:01.55",
               "step": "Step 5",
               "is_above_cutline": true,
-              "entry_tag": "3rd Event (Also #14 400 IM)",
+              "entry_tag": "3rd Event (Also #16 400 IM)",
               "entry_tag_tone": "cyan",
               "pct_over_b_cut": 0.6,
               "is_depauw": false,
@@ -55443,7 +55430,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "2:02.68",
               "step": "3rd Event (Bonus)",
               "is_above_cutline": false,
-              "entry_tag": "3rd Event (Bonus \u00b7 In via #24 400 IM)",
+              "entry_tag": "3rd Event (Bonus \u00b7 In via #25 400 IM)",
               "entry_tag_tone": "purple",
               "pct_over_b_cut": 1.53,
               "is_depauw": false,
@@ -55456,7 +55443,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "2:02.85",
               "step": "3rd Event (Bonus)",
               "is_above_cutline": false,
-              "entry_tag": "3rd Event (Bonus \u00b7 In via #18 400 IM)",
+              "entry_tag": "3rd Event (Bonus \u00b7 In via #20 400 IM)",
               "entry_tag_tone": "purple",
               "pct_over_b_cut": 1.67,
               "is_depauw": false,
@@ -55549,8 +55536,8 @@ window.DPU_SWIM_DATA = {
           "order": 11,
           "base_rows": 16,
           "total_invited": 27,
-          "bonus_below_line_count": 4,
-          "total_psych_entries": 31,
+          "bonus_below_line_count": 5,
+          "total_psych_entries": 32,
           "step1_or_2_count": 16,
           "step5_added_count": 11,
           "cutoff_rank": 27,
@@ -55936,7 +55923,20 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 45,
+              "rank": 40,
+              "name": "Ryan Nunez",
+              "team": "Williams College",
+              "time_str": "49.24",
+              "step": "3rd Event (Bonus)",
+              "is_above_cutline": false,
+              "entry_tag": "3rd Event (Bonus \u00b7 In via #7 500 Free)",
+              "entry_tag_tone": "purple",
+              "pct_over_b_cut": 1.57,
+              "is_depauw": false,
+              "estimated_members": []
+            },
+            {
+              "rank": 46,
               "name": "Evan Ingraham",
               "team": "Grinnell College",
               "time_str": "49.39",
@@ -55949,7 +55949,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 47,
+              "rank": 48,
               "name": "Alexander Ruckel-Bekefi",
               "team": "New York University",
               "time_str": "49.43",
@@ -55962,7 +55962,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 48,
+              "rank": 49,
               "name": "Thomson Parlette",
               "team": "Kenyon College",
               "time_str": "49.45",
@@ -56142,7 +56142,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "1:48.35",
               "step": "Step 1",
               "is_above_cutline": true,
-              "entry_tag": "3rd Event (Also #8 500 Free)",
+              "entry_tag": "2nd Event (Also #8 500 Free)",
               "entry_tag_tone": "cyan",
               "pct_over_b_cut": -0.92,
               "is_depauw": false,
@@ -56168,7 +56168,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "1:49.30",
               "step": "Step 1",
               "is_above_cutline": true,
-              "entry_tag": "3rd Event (Also #8 400 IM)",
+              "entry_tag": "3rd Event (Also #9 400 IM)",
               "entry_tag_tone": "cyan",
               "pct_over_b_cut": -0.05,
               "is_depauw": false,
@@ -56259,7 +56259,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "1:49.92",
               "step": "Step 5",
               "is_above_cutline": true,
-              "entry_tag": "2nd Event (Also #15 400 IM)",
+              "entry_tag": "2nd Event (Also #17 400 IM)",
               "entry_tag_tone": "cyan",
               "pct_over_b_cut": 0.51,
               "is_depauw": false,
@@ -56272,7 +56272,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "1:49.95",
               "step": "Step 5",
               "is_above_cutline": true,
-              "entry_tag": "2nd Event (Also #18 200 Free)",
+              "entry_tag": "2nd Event (Also #19 200 Free)",
               "entry_tag_tone": "cyan",
               "pct_over_b_cut": 0.54,
               "is_depauw": false,
@@ -56285,7 +56285,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "1:50.08",
               "step": "Step 5",
               "is_above_cutline": true,
-              "entry_tag": "3rd Event (Also #7 400 IM)",
+              "entry_tag": "3rd Event (Also #8 400 IM)",
               "entry_tag_tone": "cyan",
               "pct_over_b_cut": 0.66,
               "is_depauw": false,
@@ -56402,7 +56402,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "1:51.33",
               "step": "2nd Event (Bonus)",
               "is_above_cutline": false,
-              "entry_tag": "2nd Event (Bonus \u00b7 In via #26 400 IM)",
+              "entry_tag": "2nd Event (Bonus \u00b7 In via #27 400 IM)",
               "entry_tag_tone": "purple",
               "pct_over_b_cut": 1.8,
               "is_depauw": false,
@@ -56415,7 +56415,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "1:51.71",
               "step": "3rd Event (Bonus)",
               "is_above_cutline": false,
-              "entry_tag": "3rd Event (Bonus \u00b7 In via #10 200 IM)",
+              "entry_tag": "3rd Event (Bonus \u00b7 In via #6 400 IM)",
               "entry_tag_tone": "purple",
               "pct_over_b_cut": 2.15,
               "is_depauw": false,
@@ -56443,8 +56443,8 @@ window.DPU_SWIM_DATA = {
           "order": 13,
           "base_rows": 16,
           "total_invited": 28,
-          "bonus_below_line_count": 13,
-          "total_psych_entries": 41,
+          "bonus_below_line_count": 14,
+          "total_psych_entries": 42,
           "step1_or_2_count": 16,
           "step5_added_count": 12,
           "cutoff_rank": 28,
@@ -56589,8 +56589,8 @@ window.DPU_SWIM_DATA = {
               "time_str": "1:48.12",
               "step": "Step 1",
               "is_above_cutline": true,
-              "entry_tag": "1st Event (Primary Qualifier)",
-              "entry_tag_tone": "blue",
+              "entry_tag": "2nd Event (Also #6 400 IM)",
+              "entry_tag_tone": "cyan",
               "pct_over_b_cut": -1.6,
               "is_depauw": false,
               "estimated_members": []
@@ -56680,7 +56680,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "1:49.39",
               "step": "Step 5",
               "is_above_cutline": true,
-              "entry_tag": "2nd Event (Also #14 400 IM)",
+              "entry_tag": "2nd Event (Also #16 400 IM)",
               "entry_tag_tone": "cyan",
               "pct_over_b_cut": -0.45,
               "is_depauw": false,
@@ -56719,7 +56719,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "1:49.48",
               "step": "Step 5",
               "is_above_cutline": true,
-              "entry_tag": "3rd Event (Also #9 400 IM)",
+              "entry_tag": "3rd Event (Also #10 200 Back)",
               "entry_tag_tone": "cyan",
               "pct_over_b_cut": -0.36,
               "is_depauw": false,
@@ -56745,7 +56745,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "1:49.72",
               "step": "Step 5",
               "is_above_cutline": true,
-              "entry_tag": "2nd Event (Also #18 400 IM)",
+              "entry_tag": "2nd Event (Also #20 400 IM)",
               "entry_tag_tone": "cyan",
               "pct_over_b_cut": -0.15,
               "is_depauw": false,
@@ -56784,7 +56784,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "1:50.09",
               "step": "Step 5",
               "is_above_cutline": true,
-              "entry_tag": "3rd Event (Also #15 400 IM)",
+              "entry_tag": "3rd Event (Also #17 400 IM)",
               "entry_tag_tone": "cyan",
               "pct_over_b_cut": 0.19,
               "is_depauw": false,
@@ -56823,7 +56823,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "1:50.41",
               "step": "Step 5",
               "is_above_cutline": true,
-              "entry_tag": "2nd Event (Also #24 400 IM)",
+              "entry_tag": "2nd Event (Also #25 400 IM)",
               "entry_tag_tone": "cyan",
               "pct_over_b_cut": 0.48,
               "is_depauw": false,
@@ -56940,7 +56940,7 @@ window.DPU_SWIM_DATA = {
               "time_str": "1:51.06",
               "step": "3rd Event (Bonus)",
               "is_above_cutline": false,
-              "entry_tag": "3rd Event (Bonus \u00b7 In via #12 400 IM)",
+              "entry_tag": "3rd Event (Bonus \u00b7 In via #14 400 IM)",
               "entry_tag_tone": "purple",
               "pct_over_b_cut": 1.07,
               "is_depauw": false,
@@ -56956,6 +56956,19 @@ window.DPU_SWIM_DATA = {
               "entry_tag": "3rd Event (Bonus \u00b7 In via #7 100 Breast)",
               "entry_tag_tone": "purple",
               "pct_over_b_cut": 1.23,
+              "is_depauw": false,
+              "estimated_members": []
+            },
+            {
+              "rank": 44,
+              "name": "Matheus Maule",
+              "team": "Kenyon College",
+              "time_str": "1:51.38",
+              "step": "3rd Event (Bonus)",
+              "is_above_cutline": false,
+              "entry_tag": "3rd Event (Bonus \u00b7 In via #27 200 Breast)",
+              "entry_tag_tone": "purple",
+              "pct_over_b_cut": 1.37,
               "is_depauw": false,
               "estimated_members": []
             },
@@ -57007,17 +57020,17 @@ window.DPU_SWIM_DATA = {
           "order": 14,
           "base_rows": 16,
           "total_invited": 27,
-          "bonus_below_line_count": 7,
-          "total_psych_entries": 34,
+          "bonus_below_line_count": 8,
+          "total_psych_entries": 35,
           "step1_or_2_count": 16,
           "step5_added_count": 11,
           "cutoff_rank": 27,
-          "cutoff_sec": 240.65,
-          "cutoff_str": "4:00.65",
-          "cutoff_swimmer": "Honza Zika",
-          "cutoff_team": "Whittier College",
+          "cutoff_sec": 240.54,
+          "cutoff_str": "4:00.54",
+          "cutoff_swimmer": "Sebastien Wenger",
+          "cutoff_team": "New York University",
           "cutoff_step": "Step 5",
-          "cutoff_pct_over_b": 0.91,
+          "cutoff_pct_over_b": 0.86,
           "b_cut_str": "3:58.49",
           "invited_prev_str": "3:54.83",
           "depauw_invited": [],
@@ -57026,7 +57039,7 @@ window.DPU_SWIM_DATA = {
             "name": "Brady Wright",
             "time_str": "4:09.32",
             "d3_rank": null,
-            "delta_str": "+8.67s"
+            "delta_str": "+8.78s"
           },
           "invited_ladder": [
             {
@@ -57096,6 +57109,19 @@ window.DPU_SWIM_DATA = {
             },
             {
               "rank": 6,
+              "name": "Owen Vale",
+              "team": "Amherst College",
+              "time_str": "3:54.17",
+              "step": "Step 1",
+              "is_above_cutline": true,
+              "entry_tag": "1st Event (Primary Qualifier)",
+              "entry_tag_tone": "blue",
+              "pct_over_b_cut": -1.81,
+              "is_depauw": false,
+              "estimated_members": []
+            },
+            {
+              "rank": 7,
               "name": "Carson Kalish",
               "team": "Emory University",
               "time_str": "3:55.50",
@@ -57108,7 +57134,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 7,
+              "rank": 8,
               "name": "Tenzin Wangpo",
               "team": "Carnegie Mellon University",
               "time_str": "3:56.09",
@@ -57121,7 +57147,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 8,
+              "rank": 9,
               "name": "Kale Chow",
               "team": "Denison University",
               "time_str": "3:56.21",
@@ -57134,10 +57160,23 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 9,
+              "rank": 10,
               "name": "Jacob Florio",
               "team": "John Carroll University",
               "time_str": "3:57.74",
+              "step": "Step 1",
+              "is_above_cutline": true,
+              "entry_tag": "2nd Event (Also #10 200 Back)",
+              "entry_tag_tone": "cyan",
+              "pct_over_b_cut": -0.31,
+              "is_depauw": false,
+              "estimated_members": []
+            },
+            {
+              "rank": 11,
+              "name": "Oskar Bauriedel",
+              "team": "Amherst College",
+              "time_str": "3:57.75",
               "step": "Step 1",
               "is_above_cutline": true,
               "entry_tag": "1st Event (Primary Qualifier)",
@@ -57147,20 +57186,20 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 10,
+              "rank": 12,
               "name": "Ethan Wang",
               "team": "University of Chicago",
               "time_str": "3:57.92",
               "step": "Step 1",
               "is_above_cutline": true,
-              "entry_tag": "2nd Event (Also #8 500 Free)",
+              "entry_tag": "3rd Event (Also #8 500 Free)",
               "entry_tag_tone": "cyan",
               "pct_over_b_cut": -0.24,
               "is_depauw": false,
               "estimated_members": []
             },
             {
-              "rank": 11,
+              "rank": 13,
               "name": "Alessandro Pereira",
               "team": "Johns Hopkins University",
               "time_str": "3:58.03",
@@ -57173,7 +57212,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 12,
+              "rank": 14,
               "name": "Cole Radnay",
               "team": "Emory University",
               "time_str": "3:58.14",
@@ -57186,7 +57225,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 13,
+              "rank": 15,
               "name": "Victor Derani",
               "team": "New York University",
               "time_str": "3:58.47",
@@ -57199,7 +57238,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 14,
+              "rank": 16,
               "name": "Matthew Liu",
               "team": "Carnegie Mellon University",
               "time_str": "3:58.57",
@@ -57212,11 +57251,11 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 15,
+              "rank": 17,
               "name": "Matthew Ritchie",
               "team": "New York University",
               "time_str": "3:58.57",
-              "step": "Step 1",
+              "step": "Step 5",
               "is_above_cutline": true,
               "entry_tag": "1st Event (Primary Qualifier)",
               "entry_tag_tone": "blue",
@@ -57225,11 +57264,11 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 16,
+              "rank": 18,
               "name": "Mark Jacobi-Krohn",
               "team": "Denison University",
               "time_str": "3:58.74",
-              "step": "Step 1",
+              "step": "Step 5",
               "is_above_cutline": true,
               "entry_tag": "1st Event (Primary Qualifier)",
               "entry_tag_tone": "blue",
@@ -57238,7 +57277,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 17,
+              "rank": 19,
               "name": "Pierce McShane",
               "team": "Claremont McKenna-Harvey Mudd-Scripps Colleges",
               "time_str": "3:58.77",
@@ -57251,7 +57290,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 18,
+              "rank": 20,
               "name": "Ben Scott",
               "team": "Washington University (Missouri)",
               "time_str": "3:58.92",
@@ -57264,7 +57303,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 19,
+              "rank": 21,
               "name": "Evan Jue",
               "team": "New York University",
               "time_str": "3:58.94",
@@ -57277,7 +57316,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 20,
+              "rank": 22,
               "name": "Luke Wyrick",
               "team": "Hope College",
               "time_str": "3:59.02",
@@ -57290,20 +57329,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 21,
-              "name": "Owen Vale",
-              "team": "Amherst College",
-              "time_str": "3:59.33",
-              "step": "Step 5",
-              "is_above_cutline": true,
-              "entry_tag": "2nd Event (Also #10 200 IM)",
-              "entry_tag_tone": "cyan",
-              "pct_over_b_cut": 0.35,
-              "is_depauw": false,
-              "estimated_members": []
-            },
-            {
-              "rank": 22,
+              "rank": 23,
               "name": "Nick Hardt",
               "team": "U.S. Merchant Marine Academy",
               "time_str": "3:59.40",
@@ -57316,7 +57342,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 23,
+              "rank": 24,
               "name": "Chris Mo",
               "team": "University of Chicago",
               "time_str": "3:59.98",
@@ -57329,7 +57355,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 24,
+              "rank": 25,
               "name": "Larkin Helman",
               "team": "Johns Hopkins University",
               "time_str": "4:00.11",
@@ -57342,7 +57368,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 25,
+              "rank": 26,
               "name": "Vincent Gookin",
               "team": "Emory University",
               "time_str": "4:00.51",
@@ -57355,7 +57381,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 26,
+              "rank": 27,
               "name": "Sebastien Wenger",
               "team": "New York University",
               "time_str": "4:00.54",
@@ -57368,20 +57394,20 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 27,
+              "rank": 28,
               "name": "Honza Zika",
               "team": "Whittier College",
               "time_str": "4:00.65",
-              "step": "Step 5",
-              "is_above_cutline": true,
-              "entry_tag": "2nd Event (Also #23 200 Fly)",
-              "entry_tag_tone": "cyan",
+              "step": "2nd Event (Bonus)",
+              "is_above_cutline": false,
+              "entry_tag": "2nd Event (Bonus \u00b7 In via #23 200 Fly)",
+              "entry_tag_tone": "purple",
               "pct_over_b_cut": 0.91,
               "is_depauw": false,
               "estimated_members": []
             },
             {
-              "rank": 28,
+              "rank": 29,
               "name": "Jimin Chung",
               "team": "Carnegie Mellon University",
               "time_str": "4:00.83",
@@ -57394,7 +57420,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 29,
+              "rank": 30,
               "name": "Hunter Raymer",
               "team": "Denison University",
               "time_str": "4:00.86",
@@ -57407,7 +57433,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 37,
+              "rank": 38,
               "name": "Max Yeoh",
               "team": "Pomona-Pitzer Colleges",
               "time_str": "4:01.82",
@@ -57420,7 +57446,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 38,
+              "rank": 39,
               "name": "Edgar Rutkauskas",
               "team": "Case Western Reserve University",
               "time_str": "4:01.82",
@@ -57433,7 +57459,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 40,
+              "rank": 41,
               "name": "Turner Mitten",
               "team": "Swarthmore College",
               "time_str": "4:02.01",
@@ -57446,7 +57472,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 43,
+              "rank": 44,
               "name": "Gabe Beverini",
               "team": "College of New Jersey, The",
               "time_str": "4:02.61",
@@ -57459,7 +57485,7 @@ window.DPU_SWIM_DATA = {
               "estimated_members": []
             },
             {
-              "rank": 49,
+              "rank": 50,
               "name": "Tyler Klein",
               "team": "John Carroll University",
               "time_str": "4:04.25",
@@ -57715,7 +57741,7 @@ window.DPU_SWIM_DATA = {
                 "Lucas Witham",
                 "Cameron Aryanpour",
                 "Owen Vale",
-                "Amherst College Relay Swimmer #4"
+                "Oskar Bauriedel"
               ]
             },
             {
@@ -58455,7 +58481,7 @@ window.DPU_SWIM_DATA = {
           "depauw_next_closest": {
             "name": "DePauw 'A' Relay",
             "time_str": "1:32.17",
-            "d3_rank": 37,
+            "d3_rank": 38,
             "delta_str": "+2.25s"
           },
           "invited_ladder": [
@@ -59006,10 +59032,10 @@ window.DPU_SWIM_DATA = {
               "pct_over_b_cut": 0.36,
               "is_depauw": false,
               "estimated_members": [
+                "Oskar Bauriedel",
                 "Cameron Aryanpour",
                 "Owen Vale",
-                "Lucas Witham",
-                "Amherst College Relay Swimmer #4"
+                "Lucas Witham"
               ]
             },
             {
@@ -62841,7 +62867,7 @@ window.DPU_SWIM_DATA = {
           "finals_time_str": "1:50.69",
           "time_trial_str": null,
           "faster_in_prelims": false,
-          "d3_rank": 9,
+          "d3_rank": 10,
           "d3_highlight_n": 24,
           "ncac_rank": 2,
           "ncac_top_n": 16,
@@ -62873,7 +62899,7 @@ window.DPU_SWIM_DATA = {
           "badges": [
             {
               "id": "d3_highlight",
-              "label": "NCAA DIII #9 (Top 24)",
+              "label": "NCAA DIII #10 (Top 24)",
               "tone": "blue"
             },
             {
@@ -63263,89 +63289,6 @@ window.DPU_SWIM_DATA = {
           "meet_name": "2026 Total Performance Invitational",
           "gender": "F",
           "gender_label": "Women",
-          "event_id": "100_FLY",
-          "event_label": "100 Fly",
-          "event_order": 11,
-          "is_relay": false,
-          "swimmer_name": "Emily Knott",
-          "relay_members": [],
-          "year": "JR",
-          "place": "6",
-          "best_time_sec": 56.19,
-          "best_time_str": "56.19",
-          "best_round": "Finals",
-          "best_sub_round": "Finals (A-Final)",
-          "prelim_time_str": "56.41",
-          "finals_time_str": "56.19",
-          "time_trial_str": null,
-          "faster_in_prelims": false,
-          "d3_rank": 28,
-          "d3_highlight_n": 24,
-          "ncac_rank": 5,
-          "ncac_top_n": 16,
-          "nationals_b_cut_str": "55.79",
-          "nationals_b_cut_delta_str": "+0.40s",
-          "nationals_b_cut_delta_sec": 0.4,
-          "nationals_invited_str": "55.83",
-          "nationals_delta_str": "+0.36s",
-          "nationals_delta_sec": 0.36,
-          "is_d3_highlight": false,
-          "is_d3_top50": true,
-          "is_ncaa_b_cut": false,
-          "is_nationals_invite": false,
-          "is_ncac_top": true,
-          "is_ncac_a_final": true,
-          "is_on_bubble": true,
-          "pb_time_sec": 56.19,
-          "pb_time_str": "56.19",
-          "pb_delta_sec": 0.0,
-          "pb_delta_str": "PB",
-          "is_pb": true,
-          "sb_time_sec": 56.19,
-          "sb_time_str": "56.19",
-          "sb_delta_sec": 0.0,
-          "sb_delta_str": "SB",
-          "is_sb": true,
-          "is_notable": true,
-          "primary_tier": "D3_TOP50",
-          "badges": [
-            {
-              "id": "d3_top50",
-              "label": "NCAA DIII #28 (Top 50)",
-              "tone": "cyan"
-            },
-            {
-              "id": "ncac_top",
-              "label": "NCAC #5 (Top 8)",
-              "tone": "tiger"
-            },
-            {
-              "id": "bubble",
-              "label": "Bubble: DIII Top 24 (+0.05s)",
-              "tone": "purple"
-            },
-            {
-              "id": "bubble",
-              "label": "Bubble: NCAA B-Cut (+0.40s)",
-              "tone": "purple"
-            },
-            {
-              "id": "bubble",
-              "label": "Bubble: NCAA Qualifier Line (+0.36s)",
-              "tone": "purple"
-            },
-            {
-              "id": "pb",
-              "label": "\u2b50 DePauw PB",
-              "tone": "gold"
-            }
-          ]
-        },
-        {
-          "meet_id": "2026-total-performance",
-          "meet_name": "2026 Total Performance Invitational",
-          "gender": "F",
-          "gender_label": "Women",
           "event_id": "500_FREE",
           "event_label": "500 Free",
           "event_order": 4,
@@ -63565,7 +63508,7 @@ window.DPU_SWIM_DATA = {
             },
             {
               "id": "bubble",
-              "label": "Bubble: DIII Top 16 (+1.33s)",
+              "label": "Bubble: DIII Top 16 (+1.46s)",
               "tone": "purple"
             }
           ]
@@ -63573,68 +63516,83 @@ window.DPU_SWIM_DATA = {
         {
           "meet_id": "2026-total-performance",
           "meet_name": "2026 Total Performance Invitational",
-          "gender": "M",
-          "gender_label": "Men",
-          "event_id": "200_MR_REL",
-          "event_label": "200 Medley Relay",
-          "event_order": 18,
-          "is_relay": true,
-          "swimmer_name": "DePauw 'A' Relay",
-          "relay_members": [
-            "Brady Hinshaw",
-            "Tyler Farkas",
-            "Dniel Schwendinger",
-            "Sam Wolfe"
-          ],
-          "year": "",
-          "place": "10",
-          "best_time_sec": 92.17,
-          "best_time_str": "1:32.17",
+          "gender": "F",
+          "gender_label": "Women",
+          "event_id": "100_FLY",
+          "event_label": "100 Fly",
+          "event_order": 11,
+          "is_relay": false,
+          "swimmer_name": "Emily Knott",
+          "relay_members": [],
+          "year": "JR",
+          "place": "6",
+          "best_time_sec": 56.19,
+          "best_time_str": "56.19",
           "best_round": "Finals",
-          "best_sub_round": "Finals",
-          "prelim_time_str": null,
-          "finals_time_str": "1:32.17",
+          "best_sub_round": "Finals (A-Final)",
+          "prelim_time_str": "56.41",
+          "finals_time_str": "56.19",
           "time_trial_str": null,
           "faster_in_prelims": false,
-          "d3_rank": 37,
-          "d3_highlight_n": 16,
-          "ncac_rank": 4,
-          "ncac_top_n": 8,
-          "nationals_b_cut_str": "1:29.14",
-          "nationals_b_cut_delta_str": "+3.03s",
-          "nationals_b_cut_delta_sec": 3.03,
-          "nationals_invited_str": "1:28.24",
-          "nationals_delta_str": "+3.93s",
-          "nationals_delta_sec": 3.93,
+          "d3_rank": 31,
+          "d3_highlight_n": 24,
+          "ncac_rank": 5,
+          "ncac_top_n": 16,
+          "nationals_b_cut_str": "55.79",
+          "nationals_b_cut_delta_str": "+0.40s",
+          "nationals_b_cut_delta_sec": 0.4,
+          "nationals_invited_str": "55.83",
+          "nationals_delta_str": "+0.36s",
+          "nationals_delta_sec": 0.36,
           "is_d3_highlight": false,
           "is_d3_top50": true,
           "is_ncaa_b_cut": false,
           "is_nationals_invite": false,
           "is_ncac_top": true,
           "is_ncac_a_final": true,
-          "is_on_bubble": false,
-          "pb_time_sec": null,
-          "pb_time_str": "\u2014",
-          "pb_delta_sec": null,
-          "pb_delta_str": "\u2014",
-          "is_pb": false,
-          "sb_time_sec": null,
-          "sb_time_str": "\u2014",
-          "sb_delta_sec": null,
-          "sb_delta_str": "\u2014",
-          "is_sb": false,
+          "is_on_bubble": true,
+          "pb_time_sec": 56.19,
+          "pb_time_str": "56.19",
+          "pb_delta_sec": 0.0,
+          "pb_delta_str": "PB",
+          "is_pb": true,
+          "sb_time_sec": 56.19,
+          "sb_time_str": "56.19",
+          "sb_delta_sec": 0.0,
+          "sb_delta_str": "SB",
+          "is_sb": true,
           "is_notable": true,
           "primary_tier": "D3_TOP50",
           "badges": [
             {
               "id": "d3_top50",
-              "label": "NCAA DIII #37 (Top 50)",
+              "label": "NCAA DIII #31 (Top 50)",
               "tone": "cyan"
             },
             {
               "id": "ncac_top",
-              "label": "NCAC #4 (Top 8)",
+              "label": "NCAC #5 (Top 8)",
               "tone": "tiger"
+            },
+            {
+              "id": "bubble",
+              "label": "Bubble: DIII Top 24 (+0.25s)",
+              "tone": "purple"
+            },
+            {
+              "id": "bubble",
+              "label": "Bubble: NCAA B-Cut (+0.40s)",
+              "tone": "purple"
+            },
+            {
+              "id": "bubble",
+              "label": "Bubble: NCAA Qualifier Line (+0.36s)",
+              "tone": "purple"
+            },
+            {
+              "id": "pb",
+              "label": "\u2b50 DePauw PB",
+              "tone": "gold"
             }
           ]
         },
@@ -63770,6 +63728,74 @@ window.DPU_SWIM_DATA = {
             {
               "id": "ncac_top",
               "label": "NCAC #3 (Top 8)",
+              "tone": "tiger"
+            }
+          ]
+        },
+        {
+          "meet_id": "2026-total-performance",
+          "meet_name": "2026 Total Performance Invitational",
+          "gender": "M",
+          "gender_label": "Men",
+          "event_id": "200_MR_REL",
+          "event_label": "200 Medley Relay",
+          "event_order": 18,
+          "is_relay": true,
+          "swimmer_name": "DePauw 'A' Relay",
+          "relay_members": [
+            "Brady Hinshaw",
+            "Tyler Farkas",
+            "Dniel Schwendinger",
+            "Sam Wolfe"
+          ],
+          "year": "",
+          "place": "10",
+          "best_time_sec": 92.17,
+          "best_time_str": "1:32.17",
+          "best_round": "Finals",
+          "best_sub_round": "Finals",
+          "prelim_time_str": null,
+          "finals_time_str": "1:32.17",
+          "time_trial_str": null,
+          "faster_in_prelims": false,
+          "d3_rank": 38,
+          "d3_highlight_n": 16,
+          "ncac_rank": 4,
+          "ncac_top_n": 8,
+          "nationals_b_cut_str": "1:29.14",
+          "nationals_b_cut_delta_str": "+3.03s",
+          "nationals_b_cut_delta_sec": 3.03,
+          "nationals_invited_str": "1:28.24",
+          "nationals_delta_str": "+3.93s",
+          "nationals_delta_sec": 3.93,
+          "is_d3_highlight": false,
+          "is_d3_top50": true,
+          "is_ncaa_b_cut": false,
+          "is_nationals_invite": false,
+          "is_ncac_top": true,
+          "is_ncac_a_final": true,
+          "is_on_bubble": false,
+          "pb_time_sec": null,
+          "pb_time_str": "\u2014",
+          "pb_delta_sec": null,
+          "pb_delta_str": "\u2014",
+          "is_pb": false,
+          "sb_time_sec": null,
+          "sb_time_str": "\u2014",
+          "sb_delta_sec": null,
+          "sb_delta_str": "\u2014",
+          "is_sb": false,
+          "is_notable": true,
+          "primary_tier": "D3_TOP50",
+          "badges": [
+            {
+              "id": "d3_top50",
+              "label": "NCAA DIII #38 (Top 50)",
+              "tone": "cyan"
+            },
+            {
+              "id": "ncac_top",
+              "label": "NCAC #4 (Top 8)",
               "tone": "tiger"
             }
           ]

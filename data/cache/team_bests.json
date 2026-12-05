@@ -1,5 +1,5 @@
 {
-  "fetched_at": 1796436572.6786392,
+  "fetched_at": 1796507001.9132025,
   "season": "2026-27",
   "pb": {
     "F": {
@@ -12124,6 +12124,14 @@
           "meet_id": 201415,
           "meet_name": "Phoenix Fall Classic"
         },
+        "aaron graff": {
+          "name": "Aaron Graff",
+          "time_sec": 50.52,
+          "time_str": "50.52",
+          "date": "2026-12-04",
+          "meet_id": 415836,
+          "meet_name": "Wabash vs. DePauw"
+        },
         "erich hafling": {
           "name": "Erich Hafling",
           "time_sec": 50.56,
@@ -12196,6 +12204,14 @@
           "meet_id": 201415,
           "meet_name": "Phoenix Fall Classic"
         },
+        "brady wright": {
+          "name": "Brady Wright",
+          "time_sec": 51.08,
+          "time_str": "51.08",
+          "date": "2026-12-04",
+          "meet_id": 415836,
+          "meet_name": "Wabash vs. DePauw"
+        },
         "duncan hughes": {
           "name": "Duncan Hughes",
           "time_sec": 51.11,
@@ -12220,14 +12236,6 @@
           "meet_id": 334528,
           "meet_name": "WashU vs. DePauw"
         },
-        "aaron graff": {
-          "name": "Aaron Graff",
-          "time_sec": 51.16,
-          "time_str": "51.16",
-          "date": "2026-10-17",
-          "meet_id": 404438,
-          "meet_name": "Rose Hulman D3 Invitational"
-        },
         "max hensley": {
           "name": "Max Hensley",
           "time_sec": 51.19,
@@ -12235,14 +12243,6 @@
           "date": "2024-11-24",
           "meet_id": 321865,
           "meet_name": "Gail Moll Pebworth Wabash Invitational"
-        },
-        "brady wright": {
-          "name": "Brady Wright",
-          "time_sec": 51.21,
-          "time_str": "51.21",
-          "date": "2026-10-17",
-          "meet_id": 404438,
-          "meet_name": "Rose Hulman D3 Invitational"
         },
         "brogan runion": {
           "name": "Brogan Runion",
@@ -22364,19 +22364,19 @@
         },
         "aaron graff": {
           "name": "Aaron Graff",
-          "time_sec": 51.16,
-          "time_str": "51.16",
-          "date": "2026-10-17",
-          "meet_id": 404438,
-          "meet_name": "Rose Hulman D3 Invitational"
+          "time_sec": 50.52,
+          "time_str": "50.52",
+          "date": "2026-12-04",
+          "meet_id": 415836,
+          "meet_name": "Wabash vs. DePauw"
         },
         "brady wright": {
           "name": "Brady Wright",
-          "time_sec": 51.21,
-          "time_str": "51.21",
-          "date": "2026-10-17",
-          "meet_id": 404438,
-          "meet_name": "Rose Hulman D3 Invitational"
+          "time_sec": 51.08,
+          "time_str": "51.08",
+          "date": "2026-12-04",
+          "meet_id": 415836,
+          "meet_name": "Wabash vs. DePauw"
         },
         "liam lewis": {
           "name": "Liam Lewis",
@@ -22425,6 +22425,14 @@
           "date": "2026-10-30",
           "meet_id": 408209,
           "meet_name": "Battle in the Bluegrass- Session 2"
+        },
+        "will delio": {
+          "name": "Will Delio",
+          "time_sec": 53.23,
+          "time_str": "53.23",
+          "date": "2026-12-04",
+          "meet_id": 415836,
+          "meet_name": "Wabash vs. DePauw"
         },
         "will gardy": {
           "name": "Will Gardy",
