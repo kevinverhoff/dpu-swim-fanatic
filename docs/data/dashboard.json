@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T05:02:13Z",
-  "generated_at_et": "Dec 06, 2026 at 12:02 AM ET",
+  "generated_at": "2026-12-06T21:39:32Z",
+  "generated_at_et": "Dec 06, 2026 at 04:39 PM ET",
   "team": {
     "name": "DePauw University",
     "short_name": "DePauw",
@@ -30,8 +30,8 @@
   "benchmarks": {
     "season": "2026-27",
     "swimcloud_season_id": 30,
-    "fetched_epoch": 1796533227,
-    "fetched_iso": "2026-12-06T05:00:27Z",
+    "fetched_epoch": 1796593044,
+    "fetched_iso": "2026-12-06T21:37:24Z",
     "events": {
       "F": {
         "50_FREE": {
